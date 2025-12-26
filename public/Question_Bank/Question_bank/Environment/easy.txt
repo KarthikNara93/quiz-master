@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the natural home of a plant or animal called?",
+    "options": ["A. Habitat","B. Community","C. Population","D. Ecosystem"],
+    "answer": "A. Habitat",
+    "explanation": "A habitat is the natural environment where a plant or animal lives."
+},
+{
+    "question": "Which of these is a renewable resource?",
+    "options": ["A. Coal","B. Oil","C. Sunlight","D. Natural Gas"],
+    "answer": "C. Sunlight",
+    "explanation": "Sunlight is constantly replenished and is therefore a renewable resource."
+},
+{
+    "question": "What is it called when the earth's average temperature rises?",
+    "options": ["A. Climate Change","B. Global Warming","C. Acid Rain","D. Ozone Depletion"],
+    "answer": "B. Global Warming",
+    "explanation": "Global warming refers to the increase in Earth's average surface temperature."
+},
+{
+    "question": "Which of these activities helps to conserve water?",
+    "options": ["A. Taking long showers","B. Watering plants during midday","C. Fixing leaky faucets","D. Washing the car every day"],
+    "answer": "C. Fixing leaky faucets",
+    "explanation": "Fixing leaks prevents water waste and helps conserve water resources."
+},
+{
+    "question": "What type of pollution is caused by loud noises?",
+    "options": ["A. Water Pollution","B. Air Pollution","C. Noise Pollution","D. Land Pollution"],
+    "answer": "C. Noise Pollution",
+    "explanation": "Noise pollution is unwanted or disturbing sound that can harm human and animal health."
+},
+{
+    "question": "What is the process of recycling?",
+    "options": ["A. Throwing away trash","B. Burning waste","C. Converting waste into reusable material","D. Burying waste"],
+    "answer": "C. Converting waste into reusable material",
+    "explanation": "Recycling involves processing used materials into new products to prevent waste of potentially useful materials."
+},
+{
+    "question": "Which gas do plants absorb from the atmosphere?",
+    "options": ["A. Oxygen","B. Nitrogen","C. Carbon Dioxide","D. Hydrogen"],
+    "answer": "C. Carbon Dioxide",
+    "explanation": "Plants absorb carbon dioxide during photosynthesis to produce food."
+},
+{
+    "question": "What is the term for protecting and preserving natural resources?",
+    "options": ["A. Pollution","B. Conservation","C. Deforestation","D. Erosion"],
+    "answer": "B. Conservation",
+    "explanation": "Conservation is the act of protecting and preserving natural resources and the environment."
+},
+{
+    "question": "What is a place where garbage is disposed of called?",
+    "options": ["A. Garden","B. Landfill","C. Park","D. Forest"],
+    "answer": "B. Landfill",
+    "explanation": "A landfill is a site for the disposal of waste materials by burial."
+},
+{
+    "question": "Which of the following is a type of fossil fuel?",
+    "options": ["A. Wind energy","B. Solar power","C. Coal","D. Hydroelectric power"],
+    "answer": "C. Coal",
+    "explanation": "Coal is a fossil fuel formed from the remains of ancient vegetation."
+},
+{
+    "question": "What is the importance of trees in the environment?",
+    "options": ["A. Produce oxygen","B. Increase pollution","C. Cause erosion","D. Block sunlight"],
+    "answer": "A. Produce oxygen",
+    "explanation": "Trees produce oxygen through photosynthesis, which is essential for life."
+},
+{
+    "question": "What is a greenhouse gas?",
+    "options": ["A. Oxygen","B. Nitrogen","C. Carbon Dioxide","D. Hydrogen"],
+    "answer": "C. Carbon Dioxide",
+    "explanation": "Carbon dioxide is a greenhouse gas that traps heat in the Earth's atmosphere."
+},
+{
+    "question": "What does 'reduce, reuse, recycle' refer to?",
+    "options": ["A. Waste management","B. Air pollution","C. Water conservation","D. Energy consumption"],
+    "answer": "A. Waste management",
+    "explanation": "'Reduce, reuse, recycle' is a hierarchy for waste management that aims to minimize waste and conserve resources."
+},
+{
+    "question": "What is the main cause of acid rain?",
+    "options": ["A. Water pollution","B. Air pollution","C. Noise pollution","D. Light pollution"],
+    "answer": "B. Air pollution",
+    "explanation": "Acid rain is caused by air pollution, particularly sulfur dioxide and nitrogen oxides."
+},
+{
+    "question": "What is the term for cutting down forests?",
+    "options": ["A. Afforestation","B. Reforestation","C. Deforestation","D. Conservation"],
+    "answer": "C. Deforestation",
+    "explanation": "Deforestation is the clearing of forests for other land uses, such as agriculture or urbanization."
+},
+{
+    "question": "Which of these is a natural disaster?",
+    "options": ["A. Traffic jam","B. Hurricane","C. Construction site","D. Political rally"],
+    "answer": "B. Hurricane",
+    "explanation": "A hurricane is a natural disaster caused by a severe tropical cyclone."
+},
+{
+    "question": "Which of these is a good way to help the environment?",
+    "options": ["A. Littering","B. Using plastic bags","C. Planting trees","D. Wasting water"],
+    "answer": "C. Planting trees",
+    "explanation": "Planting trees helps absorb carbon dioxide and provides habitats for animals."
+},
+{
+    "question": "What is the name for the layer of gas that protects the Earth from the sun's harmful rays?",
+    "options": ["A. Nitrogen Layer","B. Ozone Layer","C. Carbon Layer","D. Hydrogen Layer"],
+    "answer": "B. Ozone Layer",
+    "explanation": "The ozone layer absorbs most of the Sun's harmful ultraviolet radiation."
+},
+{
+    "question": "What is the process of planting new trees in an area where forests have been cut down?",
+    "options": ["A. Deforestation","B. Reforestation","C. Pollution","D. Erosion"],
+    "answer": "B. Reforestation",
+    "explanation": "Reforestation is the process of replanting trees in areas where forests have been cleared."
+},
+{
+    "question": "What is the term for the variety of life on Earth?",
+    "options": ["A. Geology","B. Biology","C. Biodiversity","D. Ecology"],
+    "answer": "C. Biodiversity",
+    "explanation": "Biodiversity refers to the variety of life on Earth at all its levels, from genes to ecosystems."
+},
+{
+    "question": "Which of these is a source of water pollution?",
+    "options": ["A. Solar panels","B. Wind turbines","C. Factory waste","D. Bicycles"],
+    "answer": "C. Factory waste",
+    "explanation": "Factory waste can contain harmful chemicals that pollute water sources."
+},
+{
+    "question": "What is composting?",
+    "options": ["A. Burning trash","B. Burying waste","C. Decomposing organic matter","D. Dumping chemicals"],
+    "answer": "C. Decomposing organic matter",
+    "explanation": "Composting is the process of decomposing organic matter like food scraps and yard waste into a nutrient-rich soil amendment."
+},
+{
+    "question": "Which type of energy comes from the wind?",
+    "options": ["A. Solar energy","B. Wind energy","C. Hydro energy","D. Geothermal energy"],
+    "answer": "B. Wind energy",
+    "explanation": "Wind energy is harnessed from the movement of air using wind turbines."
+},
+{
+    "question": "What is a drought?",
+    "options": ["A. Too much rain","B. A long period with little or no rain","C. A flood","D. A snowstorm"],
+    "answer": "B. A long period with little or no rain",
+    "explanation": "A drought is a prolonged period of abnormally low rainfall, leading to a shortage of water."
+},
+{
+    "question": "What is the study of the relationships between living organisms and their environment called?",
+    "options": ["A. Geology","B. Biology","C. Ecology","D. Chemistry"],
+    "answer": "C. Ecology",
+    "explanation": "Ecology is the study of the interactions between organisms and their environment."
+},
+{
+    "question": "What is the effect of pollution on the environment?",
+    "options": ["A. Improves air quality","B. Harms plants and animals","C. Creates new habitats","D. Cleans the water"],
+    "answer": "B. Harms plants and animals",
+    "explanation": "Pollution can harm plants and animals by contaminating their habitats and food sources."
+},
+{
+    "question": "What is the term for a resource that cannot be easily replaced?",
+    "options": ["A. Renewable resource","B. Inexhaustible resource","C. Non-renewable resource","D. Sustainable resource"],
+    "answer": "C. Non-renewable resource",
+    "explanation": "A non-renewable resource is a resource that cannot be readily replaced by natural means on a level equal to its consumption."
+},
+{
+    "question": "What can you do to save energy at home?",
+    "options": ["A. Leave lights on all the time","B. Use energy-efficient light bulbs","C. Keep the thermostat high","D. Leave appliances plugged in"],
+    "answer": "B. Use energy-efficient light bulbs",
+    "explanation": "Using energy-efficient light bulbs consumes less electricity and saves energy."
+},
+{
+    "question": "Where does solar energy come from?",
+    "options": ["A. Wind","B. Water","C. The sun","D. The Earth"],
+    "answer": "C. The sun",
+    "explanation": "Solar energy is radiant light and heat from the Sun, harnessed using various technologies."
+},
+{
+    "question": "What is the biggest threat to coral reefs?",
+    "options": ["A. Planting Trees","B. Climate Change","C. Riding Bicycles","D. Reading Books"],
+    "answer": "B. Climate Change",
+    "explanation": "Climate change, specifically ocean acidification and rising water temperatures, poses the biggest threat to coral reefs."
+}
+]

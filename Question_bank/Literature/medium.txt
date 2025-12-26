@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which novel opens with the line 'It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife'?",
+    "options": ["Sense and Sensibility","Pride and Prejudice","Emma","Northanger Abbey"],
+    "answer": "Pride and Prejudice",
+    "explanation": "The famous opening line is from Jane Austen's 'Pride and Prejudice'."
+},
+{
+    "question": "Who wrote 'The Handmaid's Tale'?",
+    "options": ["Margaret Atwood","Doris Lessing","Alice Walker","Ursula K. Le Guin"],
+    "answer": "Margaret Atwood",
+    "explanation": "Margaret Atwood is the author of 'The Handmaid's Tale'."
+},
+{
+    "question": "What is the name of the protagonist in 'The Catcher in the Rye'?",
+    "options": ["Holden Caulfield","Jay Gatsby","Atticus Finch","Huckleberry Finn"],
+    "answer": "Holden Caulfield",
+    "explanation": "The protagonist of 'The Catcher in the Rye' is Holden Caulfield."
+},
+{
+    "question": "Which playwright wrote 'Hamlet'?",
+    "options": ["Arthur Miller","Tennessee Williams","William Shakespeare","Eugene O'Neill"],
+    "answer": "William Shakespeare",
+    "explanation": "William Shakespeare is the author of 'Hamlet'."
+},
+{
+    "question": "In 'To Kill a Mockingbird', what is Boo Radley's real first name?",
+    "options": ["Nathan","Arthur","Jeremy","Charles"],
+    "answer": "Arthur",
+    "explanation": "Boo Radley's real first name is Arthur."
+},
+{
+    "question": "Which epic poem tells the story of the Trojan War?",
+    "options": ["The Odyssey","The Aeneid","The Iliad","Beowulf"],
+    "answer": "The Iliad",
+    "explanation": "The Iliad recounts the events of the Trojan War."
+},
+{
+    "question": "Who wrote the novel 'One Hundred Years of Solitude'?",
+    "options": ["Gabriel Garcia Marquez","Jorge Luis Borges","Isabel Allende","Mario Vargas Llosa"],
+    "answer": "Gabriel Garcia Marquez",
+    "explanation": "Gabriel Garcia Marquez is the author of 'One Hundred Years of Solitude'."
+},
+{
+    "question": "What is the name of the ship in Herman Melville's 'Moby Dick'?",
+    "options": ["The Pequod","The Beagle","The Titanic","The Enterprise"],
+    "answer": "The Pequod",
+    "explanation": "The name of the ship in 'Moby Dick' is The Pequod."
+},
+{
+    "question": "Which author is known for creating the detective Hercule Poirot?",
+    "options": ["Agatha Christie","Arthur Conan Doyle","Raymond Chandler","Dashiell Hammett"],
+    "answer": "Agatha Christie",
+    "explanation": "Agatha Christie created the character Hercule Poirot."
+},
+{
+    "question": "What is the setting of George Orwell's '1984'?",
+    "options": ["Oceania","Eurasia","Eastasia","Airstrip One"],
+    "answer": "Oceania",
+    "explanation": "The setting of '1984' is the superstate Oceania."
+},
+{
+    "question": "Which novel features the character of Jay Gatsby?",
+    "options": ["The Great Gatsby","Tender is the Night","This Side of Paradise","The Beautiful and Damned"],
+    "answer": "The Great Gatsby",
+    "explanation": "Jay Gatsby is the titular character in 'The Great Gatsby'."
+},
+{
+    "question": "Who wrote the play 'Death of a Salesman'?",
+    "options": ["Tennessee Williams","Arthur Miller","Edward Albee","Eugene O'Neill"],
+    "answer": "Arthur Miller",
+    "explanation": "Arthur Miller is the author of 'Death of a Salesman'."
+},
+{
+    "question": "What is the name of the protagonist in 'Don Quixote'?",
+    "options": ["Sancho Panza","Rocinante","Don Quixote","Dulcinea"],
+    "answer": "Don Quixote",
+    "explanation": "The protagonist of the novel is Don Quixote."
+},
+{
+    "question": "Which poet wrote 'The Raven'?",
+    "options": ["Walt Whitman","Edgar Allan Poe","Emily Dickinson","Robert Frost"],
+    "answer": "Edgar Allan Poe",
+    "explanation": "Edgar Allan Poe wrote the poem 'The Raven'."
+},
+{
+    "question": "In 'The Lord of the Rings', what is the name of Frodo's gardener?",
+    "options": ["Samwise Gamgee","Peregrin Took","Meriadoc Brandybuck","Bilbo Baggins"],
+    "answer": "Samwise Gamgee",
+    "explanation": "Samwise Gamgee is Frodo's loyal gardener and companion."
+},
+{
+    "question": "Who is the author of 'Beloved'?",
+    "options": ["Toni Morrison","Alice Walker","Maya Angelou","Zora Neale Hurston"],
+    "answer": "Toni Morrison",
+    "explanation": "Toni Morrison wrote 'Beloved'."
+},
+{
+    "question": "Which novel features the March sisters?",
+    "options": ["Little Women","The Secret Garden","Anne of Green Gables","A Little Princess"],
+    "answer": "Little Women",
+    "explanation": "The March sisters are the main characters in 'Little Women'."
+},
+{
+    "question": "What is the genre of 'Frankenstein' by Mary Shelley?",
+    "options": ["Gothic Horror","Romance","Science Fiction","Historical Fiction"],
+    "answer": "Gothic Horror",
+    "explanation": "'Frankenstein' is a classic example of Gothic horror literature."
+},
+{
+    "question": "Which book series is set in Hogwarts School of Witchcraft and Wizardry?",
+    "options": ["The Chronicles of Narnia","Harry Potter","The Hunger Games","Percy Jackson"],
+    "answer": "Harry Potter",
+    "explanation": "Hogwarts is the primary setting for the 'Harry Potter' series."
+},
+{
+    "question": "Who wrote 'The Picture of Dorian Gray'?",
+    "options": ["Oscar Wilde","Bram Stoker","Robert Louis Stevenson","H.G. Wells"],
+    "answer": "Oscar Wilde",
+    "explanation": "Oscar Wilde is the author of 'The Picture of Dorian Gray'."
+},
+{
+    "question": "Which of Shakespeare's plays features the characters Romeo and Juliet?",
+    "options": ["Othello","Macbeth","Romeo and Juliet","King Lear"],
+    "answer": "Romeo and Juliet",
+    "explanation": "'Romeo and Juliet' is a tragedy centered around the titular characters."
+},
+{
+    "question": "What is the name of the farm in 'Animal Farm'?",
+    "options": ["Manor Farm","Animal Farm","Old McDonald's Farm","Green Acres"],
+    "answer": "Manor Farm",
+    "explanation": "Initially, the farm is called Manor Farm before being renamed Animal Farm."
+},
+{
+    "question": "Who wrote 'The Canterbury Tales'?",
+    "options": ["Geoffrey Chaucer","William Langland","Thomas Malory","John Milton"],
+    "answer": "Geoffrey Chaucer",
+    "explanation": "Geoffrey Chaucer is the author of 'The Canterbury Tales'."
+},
+{
+    "question": "In 'Wuthering Heights', who is the owner of Thrushcross Grange?",
+    "options": ["Edgar Linton","Heathcliff","Hindley Earnshaw","Mr. Lockwood"],
+    "answer": "Edgar Linton",
+    "explanation": "Edgar Linton owns Thrushcross Grange in 'Wuthering Heights'."
+},
+{
+    "question": "Which author wrote 'The Call of the Wild'?",
+    "options": ["Jack London","Mark Twain","Stephen Crane","Bret Harte"],
+    "answer": "Jack London",
+    "explanation": "Jack London is the author of 'The Call of the Wild'."
+},
+{
+    "question": "What is the name of the protagonist in 'Invisible Man' by Ralph Ellison?",
+    "options": ["The Narrator","Jack","Stephen","John"],
+    "answer": "The Narrator",
+    "explanation": "The protagonist in 'Invisible Man' remains unnamed, referred to as 'The Narrator'."
+},
+{
+    "question": "Which of these books is part of the 'Dark Tower' series?",
+    "options": ["The Gunslinger","It","Misery","The Shining"],
+    "answer": "The Gunslinger",
+    "explanation": "'The Gunslinger' is the first book in Stephen King's 'Dark Tower' series."
+},
+{
+    "question": "Who wrote the novel 'The Bell Jar'?",
+    "options": ["Sylvia Plath","Virginia Woolf","Charlotte Perkins Gilman","Kate Chopin"],
+    "answer": "Sylvia Plath",
+    "explanation": "Sylvia Plath is the author of 'The Bell Jar'."
+},
+{
+    "question": "Which dystopian novel features a society divided into factions?",
+    "options": ["Divergent","The Hunger Games","The Giver","Uglies"],
+    "answer": "Divergent",
+    "explanation": "'Divergent' features a society divided into five factions: Abnegation, Amity, Candor, Dauntless, and Erudite."
+},
+{
+    "question": "Which book tells the story of a group of boys stranded on a desert island?",
+    "options": ["Lord of the Flies","The Catcher in the Rye","Of Mice and Men","A Separate Peace"],
+    "answer": "Lord of the Flies",
+    "explanation": "'Lord of the Flies' depicts a group of British boys stranded on an uninhabited island and their disastrous attempt to govern themselves."
+}
+]

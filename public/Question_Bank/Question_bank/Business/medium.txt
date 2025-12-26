@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the primary goal of a business's marketing efforts?",
+    "options": ["A. Minimizing expenses","B. Increasing brand awareness and driving sales","C. Maximizing employee satisfaction","D. Improving internal communication"],
+    "answer": "B. Increasing brand awareness and driving sales",
+    "explanation": "The core function of marketing is to make potential customers aware of a product or service and persuade them to purchase it."
+},
+{
+    "question": "Which financial statement reports a company's assets, liabilities, and equity at a specific point in time?",
+    "options": ["A. Income Statement","B. Cash Flow Statement","C. Balance Sheet","D. Statement of Retained Earnings"],
+    "answer": "C. Balance Sheet",
+    "explanation": "The balance sheet provides a snapshot of a company's financial position at a given moment, adhering to the accounting equation: Assets = Liabilities + Equity."
+},
+{
+    "question": "What does SWOT analysis stand for?",
+    "options": ["A. Strengths, Weaknesses, Opportunities, Threats","B. Sales, Wages, Overhead, Taxes","C. Strategy, Wisdom, Observation, Training","D. Structure, Workflow, Output, Talent"],
+    "answer": "A. Strengths, Weaknesses, Opportunities, Threats",
+    "explanation": "SWOT analysis is a strategic planning tool used to evaluate the internal and external factors affecting a business."
+},
+{
+    "question": "In the context of business, what does 'ROI' typically measure?",
+    "options": ["A. Risk of Investment","B. Rate of Inflation","C. Return on Investment","D. Revenue of Income"],
+    "answer": "C. Return on Investment",
+    "explanation": "ROI is a performance measure used to evaluate the efficiency of an investment or to compare the efficiency of a number of different investments."
+},
+{
+    "question": "Which of the following is NOT one of Porter's Five Forces?",
+    "options": ["A. Bargaining Power of Suppliers","B. Threat of New Entrants","C. Intensity of Competitive Rivalry","D. Government Regulations"],
+    "answer": "D. Government Regulations",
+    "explanation": "Porter's Five Forces are: Threat of New Entrants, Bargaining Power of Suppliers, Bargaining Power of Buyers, Threat of Substitute Products or Services, and Intensity of Competitive Rivalry."
+},
+{
+    "question": "What is the purpose of a business plan?",
+    "options": ["A. To track employee performance","B. To secure funding and guide business strategy","C. To manage daily operations","D. To comply with legal regulations"],
+    "answer": "B. To secure funding and guide business strategy",
+    "explanation": "A business plan serves as a roadmap for the company, outlining its goals, strategies, and how it intends to achieve them. It's crucial for attracting investors and lenders."
+},
+{
+    "question": "What is the term for the process of selling goods or services to other countries?",
+    "options": ["A. Importing","B. Exporting","C. Outsourcing","D. Offshoring"],
+    "answer": "B. Exporting",
+    "explanation": "Exporting is the sale of goods or services produced in one country to residents of another country."
+},
+{
+    "question": "What is 'intellectual property'?",
+    "options": ["A. Physical assets like buildings and equipment","B. Intangible assets resulting from creative or intellectual activity","C. Inventory of goods ready for sale","D. Financial resources available to a company"],
+    "answer": "B. Intangible assets resulting from creative or intellectual activity",
+    "explanation": "Intellectual property refers to creations of the mind, such as inventions; literary and artistic works; designs; and symbols, names and images used in commerce."
+},
+{
+    "question": "Which of the following is a key function of Human Resources (HR)?",
+    "options": ["A. Managing the company's finances","B. Overseeing marketing campaigns","C. Recruiting, hiring, and managing employees","D. Developing new products"],
+    "answer": "C. Recruiting, hiring, and managing employees",
+    "explanation": "Human Resources is responsible for managing all aspects of the employee lifecycle, from recruitment to termination."
+},
+{
+    "question": "What is the concept of 'economies of scale'?",
+    "options": ["A. Increased costs due to larger production volumes","B. Decreased costs per unit as production volume increases","C. Fluctuations in the economy affecting business operations","D. The relationship between supply and demand"],
+    "answer": "B. Decreased costs per unit as production volume increases",
+    "explanation": "Economies of scale occur when increased production leads to a decrease in the average cost per unit produced."
+},
+{
+    "question": "What is 'market segmentation'?",
+    "options": ["A. Offering the same product to all consumers","B. Dividing a broad consumer market into sub-groups of consumers based on shared characteristics","C. Focusing solely on international markets","D. Ignoring consumer preferences"],
+    "answer": "B. Dividing a broad consumer market into sub-groups of consumers based on shared characteristics",
+    "explanation": "Market segmentation involves dividing a market into subsets of consumers who have common needs or characteristics."
+},
+{
+    "question": "What is the definition of 'supply chain management'?",
+    "options": ["A. Managing employee schedules","B. Coordinating and managing all activities involved in producing and delivering a product or service","C. Overseeing marketing campaigns","D. Developing new product ideas"],
+    "answer": "B. Coordinating and managing all activities involved in producing and delivering a product or service",
+    "explanation": "Supply chain management encompasses the planning and management of all activities involved in sourcing and procurement, conversion, and all logistics management activities."
+},
+{
+    "question": "What does 'KPI' stand for in business?",
+    "options": ["A. Key Performance Indicator","B. Knowledge Processing Initiative","C. Keeping Profits Increased","D. Kinetic Product Implementation"],
+    "answer": "A. Key Performance Indicator",
+    "explanation": "KPIs are measurable values that demonstrate how effectively a company is achieving key business objectives."
+},
+{
+    "question": "What is 'venture capital'?",
+    "options": ["A. Funding for established, publicly traded companies","B. Financial support for risky startups and small businesses with growth potential","C. Government grants for research and development","D. Personal loans for entrepreneurs"],
+    "answer": "B. Financial support for risky startups and small businesses with growth potential",
+    "explanation": "Venture capital is a form of private equity financing that is provided by venture capital firms or funds to small, early-stage, emerging companies that are deemed to have high growth potential, or which have demonstrated high growth."
+},
+{
+    "question": "What is the purpose of a 'brand audit'?",
+    "options": ["A. To assess the financial health of a company","B. To evaluate the strength and perception of a brand","C. To ensure compliance with legal regulations","D. To improve employee satisfaction"],
+    "answer": "B. To evaluate the strength and perception of a brand",
+    "explanation": "A brand audit assesses a brand's current position in the market, its strengths and weaknesses, and opportunities for improvement."
+},
+{
+    "question": "What is 'corporate social responsibility' (CSR)?",
+    "options": ["A. Maximizing profits for shareholders","B. The legal requirement for companies to pay taxes","C. A company's commitment to ethical and sustainable practices","D. A marketing strategy to improve brand image"],
+    "answer": "C. A company's commitment to ethical and sustainable practices",
+    "explanation": "CSR refers to a company's commitment to operating in an ethical and sustainable manner, considering its impact on society and the environment."
+},
+{
+    "question": "What is the meaning of 'bootstrapping' in business?",
+    "options": ["A. Securing funding from venture capitalists","B. Starting a business with minimal capital, relying on personal savings and revenue","C. Outsourcing key business functions","D. Downsizing a company to reduce costs"],
+    "answer": "B. Starting a business with minimal capital, relying on personal savings and revenue",
+    "explanation": "Bootstrapping involves starting a business using personal finances and the company's generated revenue, avoiding external funding."
+},
+{
+    "question": "Which of the following is a characteristic of a 'competitive advantage'?",
+    "options": ["A. Something easily copied by competitors","B. A feature that allows a company to outperform its rivals","C. A short-term marketing promotion","D. A product with low profit margins"],
+    "answer": "B. A feature that allows a company to outperform its rivals",
+    "explanation": "A competitive advantage is a feature or benefit that allows a company to outperform its competition in the market."
+},
+{
+    "question": "What is the definition of 'market penetration'?",
+    "options": ["A. Entering a completely new market","B. Increasing sales of existing products in existing markets","C. Developing new products for existing markets","D. Expanding into international markets"],
+    "answer": "B. Increasing sales of existing products in existing markets",
+    "explanation": "Market penetration involves increasing sales of current products or services within the current markets, often through increased marketing or promotional efforts."
+},
+{
+    "question": "What is 'brand equity'?",
+    "options": ["A. The financial value of a company's assets","B. The value of a brand based on consumer perception, loyalty, and awareness","C. The cost of developing a new brand","D. The market share of a company's products"],
+    "answer": "B. The value of a brand based on consumer perception, loyalty, and awareness",
+    "explanation": "Brand equity represents the value of a brand, as determined by consumer perceptions and experiences."
+},
+{
+    "question": "What is 'opportunity cost'?",
+    "options": ["A. The cost of missing an opportunity","B. The potential profit lost from choosing one alternative over another","C. The cost of entering a new market","D. The cost of employee training"],
+    "answer": "B. The potential profit lost from choosing one alternative over another",
+    "explanation": "Opportunity cost is the value of the next best alternative that must be forgone as a result of a decision."
+},
+{
+    "question": "What does 'P/E ratio' stand for in finance?",
+    "options": ["A. Profit to Expense Ratio","B. Price to Earnings Ratio","C. Production Efficiency Ratio","D. Project Evaluation Ratio"],
+    "answer": "B. Price to Earnings Ratio",
+    "explanation": "The P/E ratio is the ratio of a company's share price to the company's earnings per share. It is used for valuing companies and to find out whether a stock is overvalued or undervalued."
+},
+{
+    "question": "What is 'outsourcing'?",
+    "options": ["A. Producing goods internally","B. Hiring employees directly","C. Contracting work to an external organization","D. Selling products to consumers"],
+    "answer": "C. Contracting work to an external organization",
+    "explanation": "Outsourcing involves hiring an external company to perform specific business functions or tasks."
+},
+{
+    "question": "What is the purpose of a 'focus group' in market research?",
+    "options": ["A. To conduct statistical analysis","B. To gather in-depth qualitative data from a small group of participants","C. To survey a large sample of the population","D. To test product prototypes"],
+    "answer": "B. To gather in-depth qualitative data from a small group of participants",
+    "explanation": "Focus groups are used to gather insights, opinions, and feedback from a small group of individuals about a product, service, or concept."
+},
+{
+    "question": "What is the difference between 'debt financing' and 'equity financing'?",
+    "options": ["A. Debt financing involves selling ownership shares, while equity financing involves borrowing money.","B. Debt financing involves borrowing money, while equity financing involves selling ownership shares.","C. Debt financing is only for large corporations, while equity financing is only for startups.","D. There is no difference between debt financing and equity financing."],
+    "answer": "B. Debt financing involves borrowing money, while equity financing involves selling ownership shares.",
+    "explanation": "Debt financing requires repayment of borrowed funds, while equity financing involves giving up a portion of ownership in exchange for capital."
+},
+{
+    "question": "What is 'market capitalization'?",
+    "options": ["A. The total assets of a company","B. The total number of employees in a company","C. The total value of a company's outstanding shares","D. The company's annual revenue"],
+    "answer": "C. The total value of a company's outstanding shares",
+    "explanation": "Market capitalization is calculated by multiplying the number of outstanding shares by the current share price."
+},
+{
+    "question": "What is a 'sole proprietorship'?",
+    "options": ["A. A business owned and run by one person","B. A business owned by two or more individuals","C. A business owned by shareholders","D. A government-owned enterprise"],
+    "answer": "A. A business owned and run by one person",
+    "explanation": "A sole proprietorship is a business owned and run by one person, where there is no legal distinction between the owner and the business entity."
+},
+{
+    "question": "What is 'customer relationship management' (CRM)?",
+    "options": ["A. A software used for accounting","B. A strategy for managing a company's interactions with customers","C. A method for employee performance evaluation","D. A legal requirement for businesses"],
+    "answer": "B. A strategy for managing a company's interactions with customers",
+    "explanation": "CRM involves using technology and strategies to manage and analyze customer interactions and data throughout the customer lifecycle, with the goal of improving business relationships."
+},
+{
+    "question": "What does 'liquidity' refer to in finance?",
+    "options": ["A. A company's long-term profitability","B. The ability to convert assets into cash quickly","C. The amount of debt a company has","D. The value of a company's brand"],
+    "answer": "B. The ability to convert assets into cash quickly",
+    "explanation": "Liquidity refers to how easily an asset can be converted into cash without significant loss of value."
+},
+{
+    "question": "What is 'the glass ceiling' in a business context?",
+    "options": ["A. A transparent barrier preventing women and minorities from advancing to higher-level positions","B. The physical ceiling of a company's headquarters","C. A limit on the number of employees a company can hire","D. A government regulation on business operations"],
+    "answer": "A. A transparent barrier preventing women and minorities from advancing to higher-level positions",
+    "explanation": "The glass ceiling is a metaphor used to represent the invisible barriers that prevent certain demographic groups, particularly women and minorities, from rising to senior management positions within an organization."
+}
+]

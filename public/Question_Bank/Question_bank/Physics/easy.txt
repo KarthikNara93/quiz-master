@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the SI unit of mass?",
+    "options": ["Kilogram","Gram","Pound","Ounce"],
+    "answer": "Kilogram",
+    "explanation": "The kilogram is the base unit of mass in the International System of Units (SI)."
+},
+{
+    "question": "What is the property of matter that resists changes in motion?",
+    "options": ["Inertia","Gravity","Momentum","Velocity"],
+    "answer": "Inertia",
+    "explanation": "Inertia is the tendency of an object to resist changes in its state of motion."
+},
+{
+    "question": "Which of the following is a unit of energy?",
+    "options": ["Watt","Joule","Newton","Pascal"],
+    "answer": "Joule",
+    "explanation": "The joule is the SI unit of energy."
+},
+{
+    "question": "What is the acceleration due to gravity on Earth (approximately)?",
+    "options": ["9.8 m/s²","1 m/s²","5 m/s²","15 m/s²"],
+    "answer": "9.8 m/s²",
+    "explanation": "The acceleration due to gravity on Earth is approximately 9.8 m/s²."
+},
+{
+    "question": "What is the process by which heat is transferred through direct contact?",
+    "options": ["Conduction","Convection","Radiation","Insulation"],
+    "answer": "Conduction",
+    "explanation": "Conduction is the transfer of heat through direct contact between objects or substances."
+},
+{
+    "question": "Which color has the longest wavelength in the visible spectrum?",
+    "options": ["Red","Blue","Green","Violet"],
+    "answer": "Red",
+    "explanation": "Red light has the longest wavelength in the visible spectrum."
+},
+{
+    "question": "What is the force that opposes motion between two surfaces in contact?",
+    "options": ["Friction","Gravity","Tension","Buoyancy"],
+    "answer": "Friction",
+    "explanation": "Friction is the force that opposes motion between two surfaces in contact."
+},
+{
+    "question": "What is the rate of change of velocity called?",
+    "options": ["Acceleration","Speed","Displacement","Distance"],
+    "answer": "Acceleration",
+    "explanation": "Acceleration is the rate at which velocity changes over time."
+},
+{
+    "question": "What is the unit of electric current?",
+    "options": ["Ampere","Volt","Ohm","Watt"],
+    "answer": "Ampere",
+    "explanation": "The ampere is the SI unit of electric current."
+},
+{
+    "question": "Which type of lens is thicker in the middle and converges light rays?",
+    "options": ["Convex lens","Concave lens","Prism","Cylinder"],
+    "answer": "Convex lens",
+    "explanation": "A convex lens is thicker in the middle and converges light rays."
+},
+{
+    "question": "What is the law that states energy cannot be created nor destroyed?",
+    "options": ["Conservation of Energy","Newton's First Law","Ohm's Law","Archimedes' Principle"],
+    "answer": "Conservation of Energy",
+    "explanation": "The law of conservation of energy states that energy cannot be created or destroyed, only transformed."
+},
+{
+    "question": "What is the distance traveled by an object per unit of time?",
+    "options": ["Speed","Acceleration","Velocity","Displacement"],
+    "answer": "Speed",
+    "explanation": "Speed is the distance traveled by an object per unit of time."
+},
+{
+    "question": "What is the bending of light as it passes from one medium to another?",
+    "options": ["Refraction","Reflection","Diffraction","Absorption"],
+    "answer": "Refraction",
+    "explanation": "Refraction is the bending of light as it passes from one medium to another."
+},
+{
+    "question": "What is the SI unit of time?",
+    "options": ["Second","Minute","Hour","Day"],
+    "answer": "Second",
+    "explanation": "The second is the base unit of time in the International System of Units (SI)."
+},
+{
+    "question": "What is the measure of the average kinetic energy of the particles in a substance?",
+    "options": ["Temperature","Heat","Specific Heat","Thermal Energy"],
+    "answer": "Temperature",
+    "explanation": "Temperature is a measure of the average kinetic energy of the particles in a substance."
+},
+{
+    "question": "What is the force exerted on an object due to gravity called?",
+    "options": ["Weight","Mass","Volume","Density"],
+    "answer": "Weight",
+    "explanation": "Weight is the force exerted on an object due to gravity."
+},
+{
+    "question": "Which of the following is a good conductor of electricity?",
+    "options": ["Copper","Rubber","Wood","Plastic"],
+    "answer": "Copper",
+    "explanation": "Copper is a good conductor of electricity."
+},
+{
+    "question": "What is the opposition to the flow of electric current?",
+    "options": ["Resistance","Voltage","Current","Power"],
+    "answer": "Resistance",
+    "explanation": "Resistance is the opposition to the flow of electric current."
+},
+{
+    "question": "What is the process by which a liquid changes into a gas?",
+    "options": ["Evaporation","Condensation","Melting","Freezing"],
+    "answer": "Evaporation",
+    "explanation": "Evaporation is the process by which a liquid changes into a gas."
+},
+{
+    "question": "What is the energy possessed by an object due to its motion?",
+    "options": ["Kinetic energy","Potential energy","Thermal energy","Chemical energy"],
+    "answer": "Kinetic energy",
+    "explanation": "Kinetic energy is the energy possessed by an object due to its motion."
+},
+{
+    "question": "What is the SI unit of force?",
+    "options": ["Newton","Joule","Watt","Pascal"],
+    "answer": "Newton",
+    "explanation": "The Newton is the SI unit of force."
+},
+{
+    "question": "What is the transfer of heat by the movement of fluids?",
+    "options": ["Convection","Conduction","Radiation","Insulation"],
+    "answer": "Convection",
+    "explanation": "Convection is the transfer of heat by the movement of fluids (liquids or gases)."
+},
+{
+    "question": "Which of the following is a type of wave that does NOT require a medium to travel?",
+    "options": ["Electromagnetic","Sound","Water","Seismic"],
+    "answer": "Electromagnetic",
+    "explanation": "Electromagnetic waves, like light and radio waves, do not require a medium to travel."
+},
+{
+    "question": "What is the measure of the amount of matter in an object?",
+    "options": ["Mass","Weight","Volume","Density"],
+    "answer": "Mass",
+    "explanation": "Mass is a measure of the amount of matter in an object."
+},
+{
+    "question": "What is the rate at which work is done?",
+    "options": ["Power","Energy","Force","Momentum"],
+    "answer": "Power",
+    "explanation": "Power is the rate at which work is done or energy is transferred."
+},
+{
+    "question": "What is the point at which a liquid turns into a solid?",
+    "options": ["Freezing point","Boiling point","Melting point","Sublimation point"],
+    "answer": "Freezing point",
+    "explanation": "The freezing point is the temperature at which a liquid turns into a solid."
+},
+{
+    "question": "What is the phenomenon where a wave bounces off a surface?",
+    "options": ["Reflection","Refraction","Diffraction","Interference"],
+    "answer": "Reflection",
+    "explanation": "Reflection is the phenomenon where a wave bounces off a surface."
+},
+{
+    "question": "What is the sum of kinetic and potential energy of the molecules in a system?",
+    "options": ["Internal Energy","Heat","Temperature","Work"],
+    "answer": "Internal Energy",
+    "explanation": "Internal energy is the sum of the kinetic and potential energies of the molecules in a system."
+},
+{
+    "question": "What is the type of energy stored in the bonds of atoms and molecules?",
+    "options": ["Chemical energy","Nuclear energy","Mechanical energy","Electrical energy"],
+    "answer": "Chemical energy",
+    "explanation": "Chemical energy is stored in the bonds of atoms and molecules."
+},
+{
+    "question": "What is the circular path of an object around another object in space called?",
+    "options": ["Orbit","Trajectory","Rotation","Revolution"],
+    "answer": "Orbit",
+    "explanation": "An orbit is the curved path of an object around a point in space."
+}
+]

@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which novel employs the unreliable narrator technique most extensively to explore themes of social alienation and existential angst?",
+    "options": ["A. The Catcher in the Rye","B. Lolita","C. Invisible Man","D. The Great Gatsby"],
+    "answer": "B. Lolita",
+    "explanation": "Lolita's Humbert Humbert is a highly unreliable narrator, justifying his pedophilia and distorting reality to fit his narrative, making it a prime example of the unreliable narrator technique."
+},
+{
+    "question": "The concept of 'negative capability,' coined by John Keats, refers to what specific literary quality?",
+    "options": ["A. The ability to maintain a pessimistic outlook throughout a work.","B. The acceptance of uncertainty and doubt without any irritable reaching after fact and reason.","C. The skill of criticizing existing social norms through satirical writing.","D. The capacity to evoke intense emotional responses in the reader."],
+    "answer": "B. The acceptance of uncertainty and doubt without any irritable reaching after fact and reason.",
+    "explanation": "Keats defined negative capability as the ability for a poet to pursue artistic beauty even when it leads them into intellectual confusion and uncertainty."
+},
+{
+    "question": "In what literary movement did stream of consciousness writing become a dominant characteristic, reflecting the inner workings of the human mind?",
+    "options": ["A. Transcendentalism","B. Modernism","C. Realism","D. Romanticism"],
+    "answer": "B. Modernism",
+    "explanation": "Modernism, with writers like James Joyce and Virginia Woolf, fully embraced stream of consciousness as a way to portray the subjective experience of reality."
+},
+{
+    "question": "What is the significance of the motif of the 'green light' in F. Scott Fitzgerald's The Great Gatsby?",
+    "options": ["A. It represents Gatsby's immense wealth and lavish parties.","B. It symbolizes the unattainable nature of the American Dream and Gatsby's yearning for the past.","C. It signifies the moral decay of the Roaring Twenties.","D. It embodies the vibrant energy and optimism of the Jazz Age."],
+    "answer": "B. It symbolizes the unattainable nature of the American Dream and Gatsby's yearning for the past.",
+    "explanation": "The green light represents Gatsby's hopes and dreams, particularly his desire to recapture the past with Daisy, which ultimately proves to be an illusion."
+},
+{
+    "question": "Which philosophical concept, popularized by Jean-Paul Sartre, significantly influenced absurdist literature?",
+    "options": ["A. Utilitarianism","B. Existentialism","C. Deontology","D. Empiricism"],
+    "answer": "B. Existentialism",
+    "explanation": "Existentialism, with its focus on individual freedom, responsibility, and the meaninglessness of existence, deeply influenced absurdist writers like Albert Camus and Samuel Beckett."
+},
+{
+    "question": "What is the primary function of a 'hamartia' in a tragic hero's downfall?",
+    "options": ["A. To elicit sympathy from the audience for the hero's plight.","B. To create suspense and anticipation about the hero's fate.","C. To provide comic relief amidst the tragedy.","D. To represent a tragic flaw or error in judgment that ultimately leads to the hero's demise."],
+    "answer": "D. To represent a tragic flaw or error in judgment that ultimately leads to the hero's demise.",
+    "explanation": "Hamartia is the tragic flaw or error that causes the hero's downfall, such as Oedipus' pride or Macbeth's ambition."
+},
+{
+    "question": "Which author is credited with popularizing the concept of 'magical realism' through their novels set in Latin America?",
+    "options": ["A. Jorge Luis Borges","B. Gabriel García Márquez","C. Julio Cortázar","D. Mario Vargas Llosa"],
+    "answer": "B. Gabriel García Márquez",
+    "explanation": "Gabriel García Márquez's novels, particularly 'One Hundred Years of Solitude,' are iconic examples of magical realism, blending realistic settings with fantastical elements."
+},
+{
+    "question": "What is the literary device called when a character delivers a speech directly to the audience, unheard by other characters on stage?",
+    "options": ["A. Aside","B. Monologue","C. Soliloquy","D. Dialogue"],
+    "answer": "A. Aside",
+    "explanation": "An aside is a brief comment or speech delivered by a character directly to the audience, presumed to be unheard by the other characters on stage, revealing their thoughts or intentions."
+},
+{
+    "question": "The 'pathetic fallacy' is a literary device that attributes human emotions to which of the following?",
+    "options": ["A. Abstract concepts","B. Inanimate objects or nature","C. Animals","D. Deities"],
+    "answer": "B. Inanimate objects or nature",
+    "explanation": "The pathetic fallacy involves attributing human emotions or feelings to inanimate objects, nature, or the weather, such as 'the angry storm' or 'the weeping willows.'"
+},
+{
+    "question": "Which literary movement emphasized the importance of individual experience and intuition over reason and logic?",
+    "options": ["A. Enlightenment","B. Romanticism","C. Realism","D. Naturalism"],
+    "answer": "B. Romanticism",
+    "explanation": "Romanticism prioritized emotion, imagination, and the individual's subjective experience over the rationalism and scientific inquiry of the Enlightenment."
+},
+{
+    "question": "In Shakespearean tragedies, what role does the 'fool' typically play?",
+    "options": ["A. To provide romantic interest for the protagonist.","B. To act as a villain and foil to the hero.","C. To offer comic relief and insightful commentary on the play's themes.","D. To serve as a messenger and relay important information."],
+    "answer": "C. To offer comic relief and insightful commentary on the play's themes.",
+    "explanation": "The fool in Shakespeare's plays often provides comic relief, but also offers astute observations and criticisms of the other characters and the play's themes, often revealing truths that others avoid."
+},
+{
+    "question": "Which novel is considered a foundational text of postcolonial literature, critiquing the effects of British colonialism on African society?",
+    "options": ["A. Heart of Darkness","B. Things Fall Apart","C. A Passage to India","D. Kim"],
+    "answer": "B. Things Fall Apart",
+    "explanation": "Chinua Achebe's 'Things Fall Apart' is a seminal work of postcolonial literature, depicting the clash between Igbo culture and British colonialism in Nigeria."
+},
+{
+    "question": "What is the term for a literary work that imitates another work for the purpose of mockery or satire?",
+    "options": ["A. Parody","B. Allegory","C. Pastoral","D. Elegy"],
+    "answer": "A. Parody",
+    "explanation": "A parody is a literary or artistic work that imitates the style of another work in order to ridicule or satirize it."
+},
+{
+    "question": "Which epic poem recounts the journey of Aeneas from Troy to Italy, establishing the Roman race?",
+    "options": ["A. The Odyssey","B. The Iliad","C. The Aeneid","D. The Epic of Gilgamesh"],
+    "answer": "C. The Aeneid",
+    "explanation": "The Aeneid, written by Virgil, tells the story of Aeneas, a Trojan hero, and his journey to Italy, where he is destined to found Rome."
+},
+{
+    "question": "What is the 'uncanny valley' effect, and how does it relate to literary representations of artificial beings?",
+    "options": ["A. The fear of falling from a great height, often depicted in dystopian literature.","B. The feeling of unease or revulsion evoked by artificial beings that closely resemble humans.","C. A utopian vision of harmony between humans and technology.","D. The psychological phenomenon of feeling nostalgic for a technologically simpler past."],
+    "answer": "B. The feeling of unease or revulsion evoked by artificial beings that closely resemble humans.",
+    "explanation": "The uncanny valley refers to the unsettling feeling people experience when encountering robots or other artificial beings that appear almost human but are not quite convincing."
+},
+{
+    "question": "The literary term 'zeugma' refers to which specific grammatical structure?",
+    "options": ["A. A metaphor that extends throughout an entire work.","B. A rhetorical question used to emphasize a point.","C. A figure of speech in which a word applies to two others in different senses.","D. The repetition of a consonant sound at the beginning of words."],
+    "answer": "C. A figure of speech in which a word applies to two others in different senses.",
+    "explanation": "Zeugma is a figure of speech in which a word, usually a verb or adjective, applies to more than one noun, blending together grammatically and logically different ideas. An example is, “She opened her door and her heart to the homeless boy.”"
+},
+{
+    "question": "What is the 'hermeneutic circle' in literary interpretation?",
+    "options": ["A. The process of analyzing a text by focusing solely on its historical context.","B. The circular argument that all interpretations are equally valid.","C. The understanding of a text as a whole is established by reference to its parts, and the understanding of each part by reference to the whole.","D. The technique of reading a text backwards to uncover hidden meanings."],
+    "answer": "C. The understanding of a text as a whole is established by reference to its parts, and the understanding of each part by reference to the whole.",
+    "explanation": "The hermeneutic circle describes the iterative process of interpretation, where understanding the whole influences the interpretation of the parts, and vice versa."
+},
+{
+    "question": "Which literary theory emphasizes the instability of language and the deconstruction of fixed meanings?",
+    "options": ["A. Structuralism","B. Post-structuralism","C. Marxism","D. Feminism"],
+    "answer": "B. Post-structuralism",
+    "explanation": "Post-structuralism, particularly associated with Jacques Derrida, challenges the idea of fixed meanings and emphasizes the instability and indeterminacy of language."
+},
+{
+    "question": "In what type of novel would you typically find a 'bildungsroman'?",
+    "options": ["A. A detective novel","B. A historical romance","C. A coming-of-age story","D. A science fiction epic"],
+    "answer": "C. A coming-of-age story",
+    "explanation": "A bildungsroman is a novel that focuses on the psychological and moral development of the protagonist from childhood to adulthood, also known as a coming-of-age story."
+},
+{
+    "question": "What is the primary characteristic of 'free verse' poetry?",
+    "options": ["A. Strict adherence to a set rhyme scheme and meter.","B. The absence of a regular rhyme scheme and meter.","C. The use of only one specific poetic form.","D. A focus on traditional subjects and themes."],
+    "answer": "B. The absence of a regular rhyme scheme and meter.",
+    "explanation": "Free verse poetry is characterized by its lack of a consistent rhyme scheme or metrical pattern, allowing for greater freedom of expression."
+},
+{
+    "question": "The concept of the 'gothic double' or 'doppelganger' often explores which psychological theme?",
+    "options": ["A. The fear of death and mortality.","B. The repression and surfacing of a character's dark side or hidden desires.","C. The struggle for social justice and equality.","D. The dangers of scientific experimentation."],
+    "answer": "B. The repression and surfacing of a character's dark side or hidden desires.",
+    "explanation": "The gothic double represents the hidden or repressed aspects of a character's personality, often embodying their dark side or repressed desires."
+},
+{
+    "question": "Which of the following is an example of an 'anachronism' in literature?",
+    "options": ["A. A character experiencing a moment of profound self-realization.","B. The use of foreshadowing to hint at future events.","C. A reference to something that did not exist at the time the story is set.","D. A detailed description of a historical setting."],
+    "answer": "C. A reference to something that did not exist at the time the story is set.",
+    "explanation": "An anachronism is an error of chronology or timeline in a literary piece. This could be something like a character using a cellphone in a story set in the 1800s."
+},
+{
+    "question": "What is the significance of the 'Wanderer' archetype in literature?",
+    "options": ["A. Represents conformity and adherence to societal norms.","B. Symbolizes a character's quest for knowledge, self-discovery, or a higher purpose through travel and exploration.","C. Illustrates the importance of domesticity and stability.","D. Highlights the dangers of isolation and loneliness."],
+    "answer": "B. Symbolizes a character's quest for knowledge, self-discovery, or a higher purpose through travel and exploration.",
+    "explanation": "The Wanderer archetype represents a character who leaves their home or familiar surroundings in search of knowledge, truth, or a deeper understanding of themselves or the world."
+},
+{
+    "question": "The 'stream of consciousness' technique is most closely associated with which literary movement?",
+    "options": ["A. The Enlightenment","B. Victorianism","C. Modernism","D. Postmodernism"],
+    "answer": "C. Modernism",
+    "explanation": "The stream of consciousness technique, which attempts to capture the flow of thoughts and feelings in the mind, is a hallmark of Modernist literature."
+},
+{
+    "question": "What is the 'intentional fallacy' in literary criticism?",
+    "options": ["A. The mistaken belief that all literature should have a clear moral message.","B. The error of assuming that the author's intended meaning is the only valid interpretation of a work.","C. The tendency to overanalyze the symbolic meaning of literary devices.","D. The prejudice against works by authors from marginalized groups."],
+    "answer": "B. The error of assuming that the author's intended meaning is the only valid interpretation of a work.",
+    "explanation": "The intentional fallacy is the belief that an author's intention is the primary or sole criterion for interpreting a literary work. Many critics argue that a text should be interpreted based on its own merits, regardless of the author's stated intentions."
+},
+{
+    "question": "Which literary device involves the juxtaposition of contrasting ideas to create a balanced effect?",
+    "options": ["A. Hyperbole","B. Paradox","C. Antithesis","D. Metonymy"],
+    "answer": "C. Antithesis",
+    "explanation": "Antithesis involves placing two contrasting ideas side by side in parallel structure to create a balanced and impactful statement."
+},
+{
+    "question": "What is the literary term for a story within a story?",
+    "options": ["A. Subtext","B. Frame story","C. Parallel narrative","D. Flashback"],
+    "answer": "B. Frame story",
+    "explanation": "A frame story (also known as a frame narrative) is a literary technique where an overarching story is used to introduce and contain one or more other stories."
+},
+{
+    "question": "Which genre typically employs a 'MacGuffin' as a plot device?",
+    "options": ["A. Romance","B. Tragedy","C. Thriller","D. Epic Poetry"],
+    "answer": "C. Thriller",
+    "explanation": "A MacGuffin is a plot device that motivates the characters and drives the story forward, but its specific nature is often unimportant or irrelevant to the overall theme."
+},
+{
+    "question": "What is the significance of 'ekphrasis' in poetry?",
+    "options": ["A. A poem written in response to nature","B. A poem that is meant to be sung","C. A vivid description of a work of art","D. A poem about the self"],
+    "answer": "C. A vivid description of a work of art",
+    "explanation": "Ekphrasis is a literary device where a work of art is vividly described in detail, often creating a symbolic connection between the artwork and the poem's themes."
+},
+{
+    "question": "Which of Northrop Frye's 'archetypes' represents the tragic hero?",
+    "options": ["A. The Hero","B. The Shadow","C. The Outlaw","D. The High Mimetic"],
+    "answer": "D. The High Mimetic",
+    "explanation": "Northrop Frye's theory of archetypes places the tragic hero within the 'High Mimetic' mode, where the hero is superior to other humans but still subject to limitations and flaws, leading to their downfall."
+}
+]

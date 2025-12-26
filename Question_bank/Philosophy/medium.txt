@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the central argument of the problem of evil against the existence of a benevolent, omnipotent God?",
+    "options": ["Evil is a necessary consequence of free will","God's ways are incomprehensible to humans","The existence of gratuitous suffering is incompatible with such a God","Evil is merely an illusion"],
+    "answer": "The existence of gratuitous suffering is incompatible with such a God",
+    "explanation": "The problem of evil argues that the existence of unnecessary or excessive suffering contradicts the attributes typically ascribed to God: omnipotence, omniscience, and benevolence."
+},
+{
+    "question": "Which philosophical school of thought emphasizes the importance of individual experience and subjectivity?",
+    "options": ["Rationalism","Empiricism","Existentialism","Idealism"],
+    "answer": "Existentialism",
+    "explanation": "Existentialism stresses the freedom and responsibility of the individual, emphasizing subjective experience and the search for meaning in a meaningless world."
+},
+{
+    "question": "What is the 'veil of ignorance' in John Rawls' theory of justice?",
+    "options": ["A barrier to knowledge created by societal biases","A hypothetical condition where individuals are unaware of their future social position","The limitations of human perception in understanding reality","The deliberate suppression of information by those in power"],
+    "answer": "A hypothetical condition where individuals are unaware of their future social position",
+    "explanation": "The veil of ignorance is a thought experiment where individuals choose principles of justice without knowing their own advantages or disadvantages, ensuring fairness."
+},
+{
+    "question": "What is the difference between deductive and inductive reasoning?",
+    "options": ["Deductive reasoning moves from specific to general, inductive from general to specific","Deductive reasoning uses probability, inductive reasoning uses certainty","Deductive reasoning guarantees the conclusion if the premises are true, inductive reasoning does not","Deductive reasoning relies on observation, inductive reasoning relies on logic"],
+    "answer": "Deductive reasoning guarantees the conclusion if the premises are true, inductive reasoning does not",
+    "explanation": "Deductive arguments aim for certainty, while inductive arguments aim for probability based on evidence."
+},
+{
+    "question": "What is the key claim of ethical egoism?",
+    "options": ["Everyone ought to act in their own self-interest","Altruism is always morally wrong","The interests of the majority outweigh the interests of the individual","Moral rules are subjective and vary between cultures"],
+    "answer": "Everyone ought to act in their own self-interest",
+    "explanation": "Ethical egoism is the normative ethical position that moral agents ought to do what is in their own self-interest."
+},
+{
+    "question": "Which philosopher is most associated with the concept of the 'categorical imperative'?",
+    "options": ["John Stuart Mill","Immanuel Kant","Aristotle","Friedrich Nietzsche"],
+    "answer": "Immanuel Kant",
+    "explanation": "The categorical imperative is a central philosophical concept in the moral philosophy of Immanuel Kant. It is a way of evaluating motivations for action."
+},
+{
+    "question": "What is the philosophical definition of 'epistemology'?",
+    "options": ["The study of beauty","The study of knowledge","The study of morality","The study of being"],
+    "answer": "The study of knowledge",
+    "explanation": "Epistemology is the branch of philosophy concerned with the nature and scope of knowledge, its presuppositions and bases, and its general reliability."
+},
+{
+    "question": "What is the 'ship of Theseus' thought experiment designed to illustrate?",
+    "options": ["The importance of naval power","Problems of identity and change over time","The dangers of technological progress","The inevitability of decay"],
+    "answer": "Problems of identity and change over time",
+    "explanation": "The paradox questions whether an object that has had all of its components replaced remains fundamentally the same object."
+},
+{
+    "question": "What is the primary focus of phenomenology?",
+    "options": ["The structure of language","The nature of consciousness and experience","The study of social institutions","The analysis of political power"],
+    "answer": "The nature of consciousness and experience",
+    "explanation": "Phenomenology seeks to understand the structures of consciousness and the phenomena that appear within it."
+},
+{
+    "question": "What is the meaning of 'tabula rasa'?",
+    "options": ["A clean slate","The golden rule","A necessary evil","An unsolvable problem"],
+    "answer": "A clean slate",
+    "explanation": "'Tabula rasa' refers to the idea that individuals are born without built-in mental content and that knowledge comes from experience and perception."
+},
+{
+    "question": "Which philosopher is famous for the statement 'Cogito, ergo sum'?",
+    "options": ["Socrates","Plato","René Descartes","John Locke"],
+    "answer": "René Descartes",
+    "explanation": "'Cogito, ergo sum' translates to 'I think, therefore I am,' and is a foundational element of Descartes' philosophy, establishing the existence of the self through the act of thinking."
+},
+{
+    "question": "What is the central idea behind utilitarianism?",
+    "options": ["Actions are right in proportion as they tend to promote happiness, wrong as they tend to produce the reverse of happiness","Individuals have certain inalienable rights that should never be violated","Moral rules are determined by God's commands","Virtue is the mean between two extremes"],
+    "answer": "Actions are right in proportion as they tend to promote happiness, wrong as they tend to produce the reverse of happiness",
+    "explanation": "Utilitarianism is a consequentialist ethical theory that holds that the best action is the one that maximizes utility, usually defined as happiness or well-being."
+},
+{
+    "question": "What does 'Ockham's Razor' suggest?",
+    "options": ["The simplest explanation is usually the best","Complex problems require complex solutions","Always trust your intuition","Embrace ambiguity"],
+    "answer": "The simplest explanation is usually the best",
+    "explanation": "Ockham's Razor is a principle of parsimony, suggesting that the hypothesis with the fewest assumptions should be selected."
+},
+{
+    "question": "What is the focus of political philosophy?",
+    "options": ["The study of language and meaning","The nature of reality and existence","Theories of government, justice, and the state","The exploration of emotions and feelings"],
+    "answer": "Theories of government, justice, and the state",
+    "explanation": "Political philosophy examines the moral and ethical foundations of political systems, laws, and institutions."
+},
+{
+    "question": "What is the 'tragedy of the commons'?",
+    "options": ["A play by William Shakespeare","A situation where individual self-interest depletes a shared resource","A historical event that led to the downfall of a civilization","A philosophical argument against government regulation"],
+    "answer": "A situation where individual self-interest depletes a shared resource",
+    "explanation": "The tragedy of the commons illustrates how individual users acting independently according to their own self-interest can deplete or spoil a shared resource, even when it is clear that it is not in anyone's long-term interest."
+},
+{
+    "question": "What is the philosophical concept of 'solipsism'?",
+    "options": ["The belief that only one's own mind is sure to exist","The pursuit of solitude and isolation","The rejection of all moral values","The acceptance of multiple perspectives"],
+    "answer": "The belief that only one's own mind is sure to exist",
+    "explanation": "Solipsism is the philosophical idea that only one's own mind is sure to exist. As an epistemological position, solipsism holds that knowledge of anything outside one's own mind is unsure."
+},
+{
+    "question": "What is the problem of induction, as articulated by David Hume?",
+    "options": ["The difficulty of proving mathematical theorems","The challenge of justifying belief in future events based on past experience","The impossibility of knowing the minds of others","The inherent limitations of scientific observation"],
+    "answer": "The challenge of justifying belief in future events based on past experience",
+    "explanation": "Hume argued that there is no rational justification for believing that the future will resemble the past, making inductive inferences problematic."
+},
+{
+    "question": "Which branch of philosophy deals with questions of art and beauty?",
+    "options": ["Metaphysics","Ethics","Aesthetics","Logic"],
+    "answer": "Aesthetics",
+    "explanation": "Aesthetics is the branch of philosophy that deals with the nature of art, beauty, and taste."
+},
+{
+    "question": "What is 'virtue ethics' primarily concerned with?",
+    "options": ["Following rules and duties","Maximizing happiness","Developing good character traits","Achieving social justice"],
+    "answer": "Developing good character traits",
+    "explanation": "Virtue ethics emphasizes the role of character in moral decision-making, focusing on cultivating virtues rather than simply following rules."
+},
+{
+    "question": "What is the 'state of nature' in political philosophy?",
+    "options": ["The ideal form of government","A pre-political condition of humanity","The inevitable decline of civilizations","The role of nature in shaping human behavior"],
+    "answer": "A pre-political condition of humanity",
+    "explanation": "The state of nature is a hypothetical condition of what the lives of people might have been like before societies came into existence."
+},
+{
+    "question": "What is determinism?",
+    "options": ["The belief that all events are ultimately determined by causes external to the will","The belief that humans have complete free will","The belief that the future is unknowable","The belief in a divine plan"],
+    "answer": "The belief that all events are ultimately determined by causes external to the will",
+    "explanation": "Determinism is the philosophical view that all events are determined by pre-existing causes. It suggests that free will may be an illusion."
+},
+{
+    "question": "What does the concept of 'supererogation' refer to?",
+    "options": ["Actions that are morally required but difficult","Actions that are morally wrong but excusable","Actions that are beyond the call of duty","Actions that are morally neutral"],
+    "answer": "Actions that are beyond the call of duty",
+    "explanation": "Supererogation refers to actions that are morally good but not morally required; they go above and beyond what is expected."
+},
+{
+    "question": "What is the focus of metaphysics?",
+    "options": ["The study of morality and ethics","The study of knowledge and belief","The study of the fundamental nature of reality","The study of logical reasoning"],
+    "answer": "The study of the fundamental nature of reality",
+    "explanation": "Metaphysics explores questions about existence, being, time, space, and the relationship between mind and matter."
+},
+{
+    "question": "What is a 'thought experiment' in philosophy?",
+    "options": ["A laboratory experiment involving human subjects","A hypothetical scenario used to explore philosophical ideas","A method of analyzing language and meaning","A historical account of philosophical debates"],
+    "answer": "A hypothetical scenario used to explore philosophical ideas",
+    "explanation": "Thought experiments are devices of the imagination used to investigate the nature of things. They present a scenario and ask what we think about it."
+},
+{
+    "question": "What is the 'is-ought' problem?",
+    "options": ["The difficulty of defining moral terms","The problem of deriving moral claims from factual statements","The challenge of reconciling reason and emotion","The conflict between individual freedom and social order"],
+    "answer": "The problem of deriving moral claims from factual statements",
+    "explanation": "The is-ought problem, articulated by David Hume, questions whether it is possible to logically derive an 'ought' (a moral obligation) from an 'is' (a statement of fact)."
+},
+{
+    "question": "What is the main point of Plato's Allegory of the Cave?",
+    "options": ["The importance of sensory experience","The power of political propaganda","The limitations of human perception and the journey towards enlightenment","The dangers of technological advancement"],
+    "answer": "The limitations of human perception and the journey towards enlightenment",
+    "explanation": "The Allegory of the Cave illustrates how our senses can deceive us and how philosophical inquiry can lead to a deeper understanding of reality."
+},
+{
+    "question": "What is the difference between analytic and synthetic statements?",
+    "options": ["Analytic statements are true by definition, synthetic statements are based on experience","Analytic statements are based on experience, synthetic statements are true by definition","Analytic statements are about the future, synthetic statements are about the past","Analytic statements are moral claims, synthetic statements are factual claims"],
+    "answer": "Analytic statements are true by definition, synthetic statements are based on experience",
+    "explanation": "Analytic statements are true simply by virtue of the meanings of the words involved, while synthetic statements require empirical evidence to determine their truth."
+},
+{
+    "question": "What is 'false consciousness' in Marxist theory?",
+    "options": ["A state of constant anxiety and fear","A mistaken belief held by the ruling class","A distorted understanding of one's own social position","A form of mental illness"],
+    "answer": "A distorted understanding of one's own social position",
+    "explanation": "False consciousness refers to the way in which material, ideological, and institutional processes mislead members of the proletariat and other class actors within capitalist societies, concealing the exploitation being done."
+},
+{
+    "question": "What is the mind-body problem?",
+    "options": ["The difficulty of understanding how physical substances can give rise to mental experiences","The problem of distinguishing between conscious and unconscious states","The challenge of defining the self","The conflict between reason and emotion"],
+    "answer": "The difficulty of understanding how physical substances can give rise to mental experiences",
+    "explanation": "The mind-body problem explores the relationship between the mind (mental states, consciousness) and the body (physical matter), particularly how mental states can arise from physical processes."
+},
+{
+    "question": "Which philosophical tradition is most associated with the concept of 'karma'?",
+    "options": ["Stoicism","Confucianism","Buddhism","Existentialism"],
+    "answer": "Buddhism",
+    "explanation": "Karma is a central concept in Buddhism, referring to the principle of cause and effect, where actions influence future experiences."
+}
+]

@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the theoretical upper limit on the efficiency of a silicon-based solar cell, known as the Shockley-Queisser limit?",
+    "options": ["Approximately 25%","Approximately 33.7%","Approximately 42%","Approximately 50%"],
+    "answer": "Approximately 33.7%",
+    "explanation": "The Shockley-Queisser limit, calculated using detailed balance, determines the maximum theoretical efficiency of a solar cell around 33.7% for a single p-n junction silicon solar cell under 1 sun illumination."
+},
+{
+    "question": "Which of the following best describes the phenomenon of quantum entanglement?",
+    "options": ["Two particles becoming physically connected through a wormhole.","Two particles having their fates intertwined regardless of distance.","A particle existing in multiple states simultaneously.","The spontaneous creation of particle-antiparticle pairs."],
+    "answer": "Two particles having their fates intertwined regardless of distance.",
+    "explanation": "Quantum entanglement is a quantum mechanical phenomenon in which the quantum states of two or more objects are linked together in such a way that one object's state instantly influences the state of the other(s), regardless of the distance separating them."
+},
+{
+    "question": "What is the primary mechanism by which Type Ia supernovae are thought to occur?",
+    "options": ["Core collapse of a massive star.","Accretion onto a white dwarf exceeding the Chandrasekhar limit.","Merger of two neutron stars.","Rapid fusion of helium in a red giant's core."],
+    "answer": "Accretion onto a white dwarf exceeding the Chandrasekhar limit.",
+    "explanation": "Type Ia supernovae are generally believed to occur when a white dwarf star accretes matter from a companion star, eventually exceeding the Chandrasekhar limit (approximately 1.44 solar masses), leading to runaway nuclear fusion and an explosion."
+},
+{
+    "question": "Which of the following is the most accurate description of the role of CRISPR-Cas9 in gene editing?",
+    "options": ["A system for delivering RNA to cells.","An enzyme complex that can be programmed to cut DNA at specific locations.","A method for amplifying specific DNA sequences.","A technique for introducing mutations randomly throughout the genome."],
+    "answer": "An enzyme complex that can be programmed to cut DNA at specific locations.",
+    "explanation": "CRISPR-Cas9 is a gene-editing technology that uses a guide RNA to direct the Cas9 enzyme to a specific DNA sequence, where it cuts the DNA, allowing for the insertion, deletion, or replacement of genes."
+},
+{
+    "question": "What is the approximate age of the universe, as determined by current cosmological models and observations?",
+    "options": ["6.8 billion years","10.4 billion years","13.8 billion years","18.2 billion years"],
+    "answer": "13.8 billion years",
+    "explanation": "Based on measurements of the cosmic microwave background radiation and the expansion rate of the universe, the estimated age of the universe is approximately 13.8 billion years."
+},
+{
+    "question": "Which of the following represents the most significant challenge in achieving controlled nuclear fusion for energy production?",
+    "options": ["Finding suitable fuel sources.","Maintaining plasma stability at extremely high temperatures.","Constructing reactors that can withstand intense radiation.","Efficiently converting fusion energy into electricity."],
+    "answer": "Maintaining plasma stability at extremely high temperatures.",
+    "explanation": "One of the biggest challenges is maintaining a stable plasma at temperatures hot enough for fusion to occur (millions of degrees Celsius). Plasma instabilities can disrupt the fusion process and damage the reactor."
+},
+{
+    "question": "What is the central idea behind the 'many-worlds' interpretation of quantum mechanics?",
+    "options": ["Every quantum measurement causes the universe to split into multiple universes.","Quantum particles can exist in multiple locations simultaneously.","The universe is fundamentally deterministic.","Quantum mechanics is incomplete and requires hidden variables."],
+    "answer": "Every quantum measurement causes the universe to split into multiple universes.",
+    "explanation": "The many-worlds interpretation suggests that every quantum measurement causes the universe to split into multiple universes, each representing a different possible outcome."
+},
+{
+    "question": "What is the primary function of the enzyme telomerase?",
+    "options": ["To repair damaged DNA.","To replicate DNA during cell division.","To add repetitive sequences to the ends of chromosomes.","To regulate gene expression."],
+    "answer": "To add repetitive sequences to the ends of chromosomes.",
+    "explanation": "Telomerase is a reverse transcriptase enzyme that adds repetitive nucleotide sequences called telomeres to the ends of chromosomes. This helps to protect the chromosomes from degradation and maintain genomic stability during cell division."
+},
+{
+    "question": "Which of the following best describes the concept of 'dark energy' in cosmology?",
+    "options": ["A hypothetical form of matter that interacts weakly with light.","A force that is causing the expansion of the universe to accelerate.","The energy associated with black holes.","The energy released during supernovae."],
+    "answer": "A force that is causing the expansion of the universe to accelerate.",
+    "explanation": "Dark energy is a hypothetical form of energy that permeates all of space and is thought to be responsible for the accelerating expansion of the universe. Its nature is still largely unknown."
+},
+{
+    "question": "What is the approximate mass of the Higgs boson, as measured in GeV?",
+    "options": ["12 GeV","85 GeV","125 GeV","200 GeV"],
+    "answer": "125 GeV",
+    "explanation": "The Higgs boson, discovered at the Large Hadron Collider, has a mass of approximately 125 GeV."
+},
+{
+    "question": "What is the primary function of the enzyme reverse transcriptase?",
+    "options": ["To synthesize DNA from an RNA template.","To synthesize RNA from a DNA template.","To break down proteins.","To repair damaged DNA."],
+    "answer": "To synthesize DNA from an RNA template.",
+    "explanation": "Reverse transcriptase is an enzyme that synthesizes DNA from an RNA template. It is primarily found in retroviruses."
+},
+{
+    "question": "Which of the following statements best describes the concept of a 'singularity' in the context of black holes?",
+    "options": ["The event horizon surrounding a black hole.","The point of infinite density at the center of a black hole.","The point at which light cannot escape a black hole.","The region of spacetime where time stops."],
+    "answer": "The point of infinite density at the center of a black hole.",
+    "explanation": "A singularity is a point in spacetime where the density and curvature become infinite, according to general relativity. It is thought to exist at the center of a black hole."
+},
+{
+    "question": "What is the significance of the Cambrian explosion in the history of life on Earth?",
+    "options": ["The first appearance of photosynthetic organisms.","A rapid diversification of multicellular life.","The extinction of the dinosaurs.","The origin of the first cell."],
+    "answer": "A rapid diversification of multicellular life.",
+    "explanation": "The Cambrian explosion was a period of rapid diversification of multicellular life that occurred approximately 541 million years ago, during the Cambrian period."
+},
+{
+    "question": "Which of the following describes the principle behind Magnetic Resonance Imaging (MRI)?",
+    "options": ["Detecting X-ray absorption by different tissues.","Using radio waves and magnetic fields to create images of internal organs.","Measuring the electrical conductivity of the body.","Using ultrasound waves to visualize internal structures."],
+    "answer": "Using radio waves and magnetic fields to create images of internal organs.",
+    "explanation": "MRI uses strong magnetic fields and radio waves to generate images of the organs and tissues in your body. It relies on the principles of nuclear magnetic resonance."
+},
+{
+    "question": "What is the function of the enzyme DNA ligase?",
+    "options": ["To unwind the DNA double helix.","To add nucleotides to a growing DNA strand.","To join DNA fragments together.","To repair damaged DNA bases."],
+    "answer": "To join DNA fragments together.",
+    "explanation": "DNA ligase is an enzyme that catalyzes the formation of a phosphodiester bond between the 3'-hydroxyl and 5'-phosphate ends of DNA strands, effectively joining DNA fragments together."
+},
+{
+    "question": "What is the albedo effect, and how does it impact Earth's climate?",
+    "options": ["The absorption of solar radiation by the atmosphere, warming the planet.","The reflection of solar radiation back into space, cooling the planet.","The trapping of infrared radiation by greenhouse gases, warming the planet.","The process of cloud formation, which can both warm and cool the planet."],
+    "answer": "The reflection of solar radiation back into space, cooling the planet.",
+    "explanation": "The albedo effect refers to the reflectivity of a surface. Surfaces with high albedo (like ice and snow) reflect more solar radiation back into space, leading to a cooling effect. Changes in albedo can have significant impacts on Earth's climate."
+},
+{
+    "question": "What is the difference between absolute zero and the triple point of water?",
+    "options": ["Absolute zero is the lowest possible temperature, while the triple point is the temperature and pressure at which water exists in all three phases.","Absolute zero is the temperature at which water freezes, while the triple point is the temperature at which water boils.","They are the same temperature.","Absolute zero is theoretical, the triple point is experimental."],
+    "answer": "Absolute zero is the lowest possible temperature, while the triple point is the temperature and pressure at which water exists in all three phases.",
+    "explanation": "Absolute zero (0 Kelvin) is the theoretical lowest possible temperature. The triple point of water is the specific temperature and pressure at which water can coexist in equilibrium in its three phases (solid, liquid, and gas)."
+},
+{
+    "question": "What is the concept of 'superfluidity' observed in certain substances at extremely low temperatures?",
+    "options": ["The ability of a substance to conduct electricity without resistance.","The ability of a substance to flow without any viscosity.","The ability of a substance to become superconducting.","The ability of a substance to change directly from a solid to a gas."],
+    "answer": "The ability of a substance to flow without any viscosity.",
+    "explanation": "Superfluidity is a state of matter observed in certain substances, such as helium-4, at extremely low temperatures. It is characterized by the complete absence of viscosity, allowing the substance to flow without any resistance."
+},
+{
+    "question": "What is the role of the enzyme ubiquitin ligase?",
+    "options": ["To degrade proteins.","To add ubiquitin to proteins, targeting them for degradation.","To synthesize proteins.","To repair damaged proteins."],
+    "answer": "To add ubiquitin to proteins, targeting them for degradation.",
+    "explanation": "Ubiquitin ligases are enzymes that attach ubiquitin to proteins, a process called ubiquitination. This often signals the tagged protein for degradation by the proteasome."
+},
+{
+    "question": "What is the significance of the 'Hawking radiation' in the context of black holes?",
+    "options": ["A type of electromagnetic radiation emitted by black holes.","A hypothetical form of energy that prevents black holes from forming.","The process by which black holes evaporate over extremely long periods.","The gravitational waves emitted by black holes."],
+    "answer": "The process by which black holes evaporate over extremely long periods.",
+    "explanation": "Hawking radiation is a theoretical process by which black holes emit thermal radiation due to quantum effects near the event horizon. This radiation causes black holes to slowly lose mass and eventually evaporate over extremely long timescales."
+},
+{
+    "question": "Which of the following is the correct definition of a 'chiral molecule'?",
+    "options": ["A molecule that contains only carbon and hydrogen.","A molecule that is superimposable on its mirror image.","A molecule that is non-superimposable on its mirror image.","A molecule that is symmetrical."],
+    "answer": "A molecule that is non-superimposable on its mirror image.",
+    "explanation": "A chiral molecule is a molecule that is non-superimposable on its mirror image, similar to how your left and right hands are mirror images but not identical."
+},
+{
+    "question": "What is the 'Fermi paradox', and what questions does it raise?",
+    "options": ["The apparent contradiction between the high probability of extraterrestrial civilizations existing and the lack of evidence for them.","The difficulty of achieving faster-than-light travel.","The limitations of current astronomical observation techniques.","The impossibility of communicating with extraterrestrial civilizations."],
+    "answer": "The apparent contradiction between the high probability of extraterrestrial civilizations existing and the lack of evidence for them.",
+    "explanation": "The Fermi paradox is the apparent contradiction between the high probability estimates for the existence of extraterrestrial civilizations and the lack of evidence for such civilizations."
+},
+{
+    "question": "What is the role of the Golgi apparatus in a eukaryotic cell?",
+    "options": ["Protein synthesis.","Energy production.","Lipid synthesis.","Protein modification and sorting."],
+    "answer": "Protein modification and sorting.",
+    "explanation": "The Golgi apparatus is a eukaryotic organelle responsible for modifying, sorting, and packaging proteins and lipids for delivery to other organelles or secretion from the cell."
+},
+{
+    "question": "What does the term 'epigenetics' refer to?",
+    "options": ["Changes in DNA sequence.","Heritable changes in gene expression that do not involve alterations to the DNA sequence itself.","The study of mutations.","The process of protein folding."],
+    "answer": "Heritable changes in gene expression that do not involve alterations to the DNA sequence itself.",
+    "explanation": "Epigenetics is the study of heritable changes in gene expression (active versus inactive genes) that do not involve changes to the underlying DNA sequence — a change in phenotype without a change in genotype."
+},
+{
+    "question": "What is the theoretical basis for 'quantum computing' and how does it differ from classical computing?",
+    "options": ["Quantum computing uses transistors instead of vacuum tubes, leading to smaller and faster computers.","Quantum computing utilizes the principles of superposition and entanglement to perform calculations that are impossible for classical computers.","Quantum computing uses binary code, while classical computing uses analog signals.","Quantum computing is based on the principles of relativity, while classical computing is based on Newtonian mechanics."],
+    "answer": "Quantum computing utilizes the principles of superposition and entanglement to perform calculations that are impossible for classical computers.",
+    "explanation": "Quantum computing leverages quantum-mechanical phenomena like superposition and entanglement to perform computations. Unlike classical computers that use bits representing 0 or 1, quantum computers use qubits, which can represent 0, 1, or a superposition of both, allowing for exponentially more complex calculations."
+},
+{
+    "question": "What is the 'Anthropic Principle' and what are its implications?",
+    "options": ["The belief that humans are the center of the universe.","The universe must have properties that allow life to exist, thus explaining certain physical constants.","The study of human origins.","The theory that all life on Earth originated from a single ancestor."],
+    "answer": "The universe must have properties that allow life to exist, thus explaining certain physical constants.",
+    "explanation": "The Anthropic Principle suggests that the universe's fundamental physical constants and properties are necessarily those that allow for the existence of observers (i.e., life). It implies that the universe may be fine-tuned for life."
+},
+{
+    "question": "What is the primary function of the mitochondria in a eukaryotic cell?",
+    "options": ["Protein synthesis.","Lipid synthesis.","Cellular respiration and energy production.","Waste disposal."],
+    "answer": "Cellular respiration and energy production.",
+    "explanation": "Mitochondria are the powerhouses of the cell, responsible for cellular respiration, a process that converts nutrients into energy in the form of ATP."
+},
+{
+    "question": "Which of the following best describes the function of the 'clathrin' protein in cellular processes?",
+    "options": ["Providing structural support to the cell membrane.","Mediating the transport of molecules across the cell membrane.","Facilitating the formation of vesicles for intracellular transport.","Regulating cell division."],
+    "answer": "Facilitating the formation of vesicles for intracellular transport.",
+    "explanation": "Clathrin is a protein that plays a major role in the formation of coated vesicles, which are used for transporting molecules within cells. Clathrin assembles around the membrane to initiate vesicle budding."
+},
+{
+    "question": "What is the 'Chandrasekhar Limit' and why is it significant in astrophysics?",
+    "options": ["The maximum speed at which an object can travel through space.","The maximum mass of a stable white dwarf star.","The minimum temperature required for nuclear fusion to occur.","The maximum distance that can be observed with current telescopes."],
+    "answer": "The maximum mass of a stable white dwarf star.",
+    "explanation": "The Chandrasekhar Limit is the maximum mass of a stable white dwarf star, approximately 1.44 solar masses. If a white dwarf exceeds this limit, it will collapse, often resulting in a Type Ia supernova."
+},
+{
+    "question": "What is the 'observer effect' in quantum mechanics?",
+    "options": ["The change in the properties of a particle when it is observed.","The illusion that an observer is needed for quantum mechanics to work.","The influence of the observer's intentions on the outcome of an experiment.","The uncertainty in measuring the position and momentum of a particle."],
+    "answer": "The change in the properties of a particle when it is observed.",
+    "explanation": "In quantum mechanics, the observer effect refers to the change in the state of a quantum system that occurs because of measurement. The act of observing affects the system being observed."
+}
+]

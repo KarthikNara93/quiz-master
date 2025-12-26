@@ -1,0 +1,182 @@
+[
+{
+    "question": "Who wrote 'Romeo and Juliet'?",
+    "options": ["Charles Dickens","William Shakespeare","Jane Austen","Mark Twain"],
+    "answer": "William Shakespeare",
+    "explanation": "William Shakespeare is the author of 'Romeo and Juliet'."
+},
+{
+    "question": "What type of story is 'Goldilocks and the Three Bears'?",
+    "options": ["Fable","Myth","Fairy Tale","Legend"],
+    "answer": "Fairy Tale",
+    "explanation": "'Goldilocks and the Three Bears' is a classic fairy tale."
+},
+{
+    "question": "Who is the author of 'The Cat in the Hat'?",
+    "options": ["Roald Dahl","Dr. Seuss","Beatrix Potter","A.A. Milne"],
+    "answer": "Dr. Seuss",
+    "explanation": "Dr. Seuss is the author of 'The Cat in the Hat'."
+},
+{
+    "question": "What is the name of the boy who lived in the jungle in a book by Rudyard Kipling?",
+    "options": ["Tarzan","Simba","Mowgli","Baloo"],
+    "answer": "Mowgli",
+    "explanation": "Mowgli is the name of the boy in Rudyard Kipling's 'The Jungle Book'."
+},
+{
+    "question": "What is the first book of the Old Testament?",
+    "options": ["Exodus","Genesis","Leviticus","Numbers"],
+    "answer": "Genesis",
+    "explanation": "The first book of the Old Testament is Genesis."
+},
+{
+    "question": "Which novel features a white whale named Moby Dick?",
+    "options": ["Twenty Thousand Leagues Under the Sea","The Old Man and the Sea","Moby Dick","Treasure Island"],
+    "answer": "Moby Dick",
+    "explanation": "Moby Dick is the white whale in Herman Melville's novel 'Moby Dick'."
+},
+{
+    "question": "Who wrote 'Pride and Prejudice'?",
+    "options": ["Emily Brontë","Charlotte Brontë","Jane Austen","Louisa May Alcott"],
+    "answer": "Jane Austen",
+    "explanation": "Jane Austen wrote 'Pride and Prejudice'."
+},
+{
+    "question": "Which of these is a play by William Shakespeare?",
+    "options": ["The Picture of Dorian Gray","The Importance of Being Earnest","Hamlet","Animal Farm"],
+    "answer": "Hamlet",
+    "explanation": "'Hamlet' is a tragedy written by William Shakespeare."
+},
+{
+    "question": "What is the last book of the New Testament?",
+    "options": ["Acts","Revelation","Hebrews","John"],
+    "answer": "Revelation",
+    "explanation": "The last book of the New Testament is Revelation."
+},
+{
+    "question": "Who wrote 'Alice's Adventures in Wonderland'?",
+    "options": ["Lewis Carroll","J.M. Barrie","Hans Christian Andersen","The Brothers Grimm"],
+    "answer": "Lewis Carroll",
+    "explanation": "Lewis Carroll wrote 'Alice's Adventures in Wonderland'."
+},
+{
+    "question": "In 'The Wizard of Oz', where does Dorothy live?",
+    "options": ["Nebraska","Kansas","Oklahoma","Iowa"],
+    "answer": "Kansas",
+    "explanation": "Dorothy lives on a farm in Kansas in 'The Wizard of Oz'."
+},
+{
+    "question": "Which author created the character Sherlock Holmes?",
+    "options": ["Agatha Christie","Arthur Conan Doyle","Edgar Allan Poe","Raymond Chandler"],
+    "answer": "Arthur Conan Doyle",
+    "explanation": "Arthur Conan Doyle created the character Sherlock Holmes."
+},
+{
+    "question": "What is the name of Harry Potter's pet owl?",
+    "options": ["Crookshanks","Scabbers","Hedwig","Fang"],
+    "answer": "Hedwig",
+    "explanation": "Harry Potter's pet owl is named Hedwig."
+},
+{
+    "question": "Who wrote 'Little Women'?",
+    "options": ["Louisa May Alcott","Jane Austen","Charlotte Brontë","Emily Brontë"],
+    "answer": "Louisa May Alcott",
+    "explanation": "Louisa May Alcott wrote 'Little Women'."
+},
+{
+    "question": "Which of these is a type of poem?",
+    "options": ["Novel","Biography","Sonnet","Play"],
+    "answer": "Sonnet",
+    "explanation": "A sonnet is a type of poem with 14 lines."
+},
+{
+    "question": "Who wrote 'To Kill a Mockingbird'?",
+    "options": ["Harper Lee","Ernest Hemingway","F. Scott Fitzgerald","John Steinbeck"],
+    "answer": "Harper Lee",
+    "explanation": "Harper Lee wrote 'To Kill a Mockingbird'."
+},
+{
+    "question": "Which book features a character named Bilbo Baggins?",
+    "options": ["The Chronicles of Narnia","The Lord of the Rings","A Tale of Two Cities","The Hobbit"],
+    "answer": "The Hobbit",
+    "explanation": "Bilbo Baggins is a main character in 'The Hobbit'."
+},
+{
+    "question": "Who wrote 'The Adventures of Tom Sawyer'?",
+    "options": ["Mark Twain","Jack London","Herman Melville","Nathaniel Hawthorne"],
+    "answer": "Mark Twain",
+    "explanation": "Mark Twain wrote 'The Adventures of Tom Sawyer'."
+},
+{
+    "question": "What type of literature involves stories passed down through generations?",
+    "options": ["Science Fiction","Historical Fiction","Folklore","Mystery"],
+    "answer": "Folklore",
+    "explanation": "Folklore consists of stories and traditions passed down orally through generations."
+},
+{
+    "question": "What is the name of the boy who wouldn't grow up in a play by J.M. Barrie?",
+    "options": ["Peter Pan","Tom Sawyer","Oliver Twist","Huckleberry Finn"],
+    "answer": "Peter Pan",
+    "explanation": "Peter Pan is the boy who wouldn't grow up."
+},
+{
+    "question": "Which book features a family called the Weasleys?",
+    "options": ["The Hunger Games","The Chronicles of Narnia","Harry Potter","Percy Jackson"],
+    "answer": "Harry Potter",
+    "explanation": "The Weasley family is featured in the Harry Potter series."
+},
+{
+    "question": "Who wrote 'A Christmas Carol'?",
+    "options": ["Charles Dickens","Leo Tolstoy","Fyodor Dostoevsky","Victor Hugo"],
+    "answer": "Charles Dickens",
+    "explanation": "Charles Dickens wrote 'A Christmas Carol'."
+},
+{
+    "question": "What is the name of the main character in 'The Diary of a Young Girl'?",
+    "options": ["Anne Frank","Helen Keller","Rosa Parks","Marie Curie"],
+    "answer": "Anne Frank",
+    "explanation": "The main character in 'The Diary of a Young Girl' is Anne Frank."
+},
+{
+    "question": "Which author is known for writing horror stories and poems?",
+    "options": ["Edgar Allan Poe","Ernest Hemingway","F. Scott Fitzgerald","Jane Austen"],
+    "answer": "Edgar Allan Poe",
+    "explanation": "Edgar Allan Poe is known for writing horror stories and poems."
+},
+{
+    "question": "What is a story with animals as characters that teaches a moral lesson called?",
+    "options": ["Legend","Fable","Myth","Epic"],
+    "answer": "Fable",
+    "explanation": "A fable is a short story, typically with animals as characters, that teaches a moral lesson."
+},
+{
+    "question": "Who wrote 'The Wonderful Wizard of Oz'?",
+    "options": ["L. Frank Baum","J.R.R. Tolkien","C.S. Lewis","Roald Dahl"],
+    "answer": "L. Frank Baum",
+    "explanation": "L. Frank Baum wrote 'The Wonderful Wizard of Oz'."
+},
+{
+    "question": "What is the name of the orphan in the novel by Charles Dickens?",
+    "options": ["David Copperfield","Oliver Twist","Nicholas Nickleby","Great Expectations"],
+    "answer": "Oliver Twist",
+    "explanation": "Oliver Twist is the name of the orphan in the novel by Charles Dickens."
+},
+{
+    "question": "Which book tells the story of a boy who goes to a magic chocolate factory?",
+    "options": ["James and the Giant Peach","Matilda","Charlie and the Chocolate Factory","The BFG"],
+    "answer": "Charlie and the Chocolate Factory",
+    "explanation": "'Charlie and the Chocolate Factory' tells the story of a boy who visits a magic chocolate factory."
+},
+{
+    "question": "What type of book is a biography?",
+    "options": ["Fiction","Non-fiction","Fantasy","Mystery"],
+    "answer": "Non-fiction",
+    "explanation": "A biography is a non-fiction account of someone's life."
+},
+{
+    "question": "Who wrote 'The Call of the Wild'?",
+    "options": ["Jack London","Robert Frost","John Steinbeck","Ernest Hemingway"],
+    "answer": "Jack London",
+    "explanation": "Jack London wrote 'The Call of the Wild'."
+}
+]

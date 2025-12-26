@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the chemical symbol for water?",
+    "options": ["H2O","CO2","NaCl","O2"],
+    "answer": "H2O",
+    "explanation": "Water is made up of two hydrogen atoms and one oxygen atom, hence H2O."
+},
+{
+    "question": "Which of the following is an example of an element?",
+    "options": ["Water","Air","Gold","Salt"],
+    "answer": "Gold",
+    "explanation": "Gold is a pure substance consisting only of gold atoms."
+},
+{
+    "question": "What is the smallest unit of an element that retains its chemical properties?",
+    "options": ["Molecule","Compound","Atom","Ion"],
+    "answer": "Atom",
+    "explanation": "An atom is the basic building block of matter and retains the properties of the element."
+},
+{
+    "question": "What is the name for NaCl?",
+    "options": ["Hydrochloric acid","Sodium chloride","Sodium hydroxide","Nitric acid"],
+    "answer": "Sodium chloride",
+    "explanation": "NaCl is the chemical formula for sodium chloride, commonly known as table salt."
+},
+{
+    "question": "What state of matter has a definite volume but no definite shape?",
+    "options": ["Solid","Liquid","Gas","Plasma"],
+    "answer": "Liquid",
+    "explanation": "Liquids maintain a constant volume but take the shape of their container."
+},
+{
+    "question": "What is the process of a solid changing directly into a gas called?",
+    "options": ["Melting","Boiling","Sublimation","Condensation"],
+    "answer": "Sublimation",
+    "explanation": "Sublimation is the transition of a substance directly from the solid to the gas phase."
+},
+{
+    "question": "What is the pH of a neutral solution?",
+    "options": ["0","7","14","1"],
+    "answer": "7",
+    "explanation": "A neutral solution, like pure water, has a pH of 7."
+},
+{
+    "question": "What type of bond is formed when electrons are shared between atoms?",
+    "options": ["Ionic bond","Covalent bond","Metallic bond","Hydrogen bond"],
+    "answer": "Covalent bond",
+    "explanation": "Covalent bonds involve the sharing of electron pairs between atoms."
+},
+{
+    "question": "What is the chemical symbol for oxygen?",
+    "options": ["O","H","N","C"],
+    "answer": "O",
+    "explanation": "The chemical symbol for oxygen is O."
+},
+{
+    "question": "Which of these is a common acid?",
+    "options": ["Sodium hydroxide","Potassium chloride","Hydrochloric acid","Ammonia"],
+    "answer": "Hydrochloric acid",
+    "explanation": "Hydrochloric acid (HCl) is a strong acid."
+},
+{
+    "question": "What is the name for a substance that speeds up a chemical reaction?",
+    "options": ["Inhibitor","Catalyst","Reactant","Product"],
+    "answer": "Catalyst",
+    "explanation": "A catalyst speeds up a chemical reaction without being consumed in the process."
+},
+{
+    "question": "Which of the following is a base?",
+    "options": ["Lemon juice","Vinegar","Baking soda","Orange juice"],
+    "answer": "Baking soda",
+    "explanation": "Baking soda (sodium bicarbonate) is a common base."
+},
+{
+    "question": "What is the atomic number of hydrogen?",
+    "options": ["0","1","2","3"],
+    "answer": "1",
+    "explanation": "Hydrogen has one proton, so its atomic number is 1."
+},
+{
+    "question": "What is the process of a liquid changing into a gas called?",
+    "options": ["Melting","Freezing","Evaporation","Condensation"],
+    "answer": "Evaporation",
+    "explanation": "Evaporation is the process of a liquid turning into a gas."
+},
+{
+    "question": "Which of these is a noble gas?",
+    "options": ["Hydrogen","Oxygen","Nitrogen","Helium"],
+    "answer": "Helium",
+    "explanation": "Helium is a noble gas, characterized by its inertness."
+},
+{
+    "question": "What is a solution with a high concentration of solute called?",
+    "options": ["Dilute","Saturated","Concentrated","Unsaturated"],
+    "answer": "Concentrated",
+    "explanation": "A concentrated solution has a high amount of solute dissolved in the solvent."
+},
+{
+    "question": "What is the opposite of condensation?",
+    "options": ["Melting","Freezing","Evaporation","Sublimation"],
+    "answer": "Evaporation",
+    "explanation": "Condensation is the changing of a gas to a liquid; evaporation is the changing of a liquid to a gas."
+},
+{
+    "question": "What is the chemical symbol for carbon?",
+    "options": ["Ca","Co","C","Cr"],
+    "answer": "C",
+    "explanation": "The chemical symbol for carbon is C."
+},
+{
+    "question": "What is the name given to positively charged ions?",
+    "options": ["Anions","Cations","Neutrons","Electrons"],
+    "answer": "Cations",
+    "explanation": "Positively charged ions are called cations."
+},
+{
+    "question": "What is the name given to negatively charged ions?",
+    "options": ["Anions","Cations","Neutrons","Protons"],
+    "answer": "Anions",
+    "explanation": "Negatively charged ions are called anions."
+},
+{
+    "question": "What is the formula for methane?",
+    "options": ["CH4","CO2","H2O","NH3"],
+    "answer": "CH4",
+    "explanation": "Methane is a compound with the chemical formula CH4."
+},
+{
+    "question": "Which of the following is not a state of matter?",
+    "options": ["Solid","Liquid","Gas","Energy"],
+    "answer": "Energy",
+    "explanation": "Energy is not a state of matter; the common states of matter are solid, liquid, and gas."
+},
+{
+    "question": "What is the atomic number of iron?",
+    "options": ["22","24","26","28"],
+    "answer": "26",
+    "explanation": "Iron has an atomic number of 26."
+},
+{
+    "question": "What does the symbol 'aq' represent in a chemical equation?",
+    "options": ["Solid","Liquid","Gas","Aqueous"],
+    "answer": "Aqueous",
+    "explanation": "'aq' indicates that the substance is dissolved in water."
+},
+{
+    "question": "Which of the following is a diatomic molecule?",
+    "options": ["Na","He","O2","C"],
+    "answer": "O2",
+    "explanation": "A diatomic molecule consists of two atoms of the same element bonded together, like O2."
+},
+{
+    "question": "What is the name for a change that does not alter the chemical composition of a substance?",
+    "options": ["Chemical change","Nuclear change","Physical change","Ionic change"],
+    "answer": "Physical change",
+    "explanation": "A physical change alters the form of a substance but not its chemical identity."
+},
+{
+    "question": "Which of the following is a heterogeneous mixture?",
+    "options": ["Saltwater","Air","Sugar water","Sand and water"],
+    "answer": "Sand and water",
+    "explanation": "A heterogeneous mixture has visibly different components."
+},
+{
+    "question": "What is the mass number of an atom?",
+    "options": ["Number of protons","Number of neutrons","Number of electrons","Number of protons and neutrons"],
+    "answer": "Number of protons and neutrons",
+    "explanation": "The mass number is the sum of protons and neutrons in the nucleus."
+},
+{
+    "question": "What is the name for a homogeneous mixture?",
+    "options": ["Solution","Compound","Element","Suspension"],
+    "answer": "Solution",
+    "explanation": "A homogeneous mixture is also known as a solution where the components are uniformly distributed."
+},
+{
+    "question": "What is the chemical formula for table sugar (sucrose)?",
+    "options": ["NaCl","H2O","C12H22O11","CO2"],
+    "answer": "C12H22O11",
+    "explanation": "The chemical formula for sucrose (table sugar) is C12H22O11."
+}
+]

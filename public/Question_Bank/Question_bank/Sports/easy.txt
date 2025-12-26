@@ -1,0 +1,182 @@
+[
+{
+    "question": "How many players are on a basketball team?",
+    "options": ["3","4","5","6"],
+    "answer": "5",
+    "explanation": "A basketball team has 5 players on the court at a time."
+},
+{
+    "question": "What sport is played at Wimbledon?",
+    "options": ["Golf","Tennis","Badminton","Squash"],
+    "answer": "Tennis",
+    "explanation": "Wimbledon is a famous tennis tournament."
+},
+{
+    "question": "Which country hosts the summer Olympics in 2024?",
+    "options": ["USA","China","France","Japan"],
+    "answer": "France",
+    "explanation": "The 2024 Summer Olympics will be held in Paris, France."
+},
+{
+    "question": "What is the color of the Olympic rings?",
+    "options": ["Red, Yellow, Green, Blue, Black","Red, Orange, Yellow, Green, Blue","Red, Yellow, Pink, Blue, Purple","Red, White, Blue, Green, Black"],
+    "answer": "Red, Yellow, Green, Blue, Black",
+    "explanation": "The Olympic rings are red, yellow, green, blue, and black."
+},
+{
+    "question": "What is the name of the stadium where the New York Yankees play baseball?",
+    "options": ["Fenway Park","Dodger Stadium","Yankee Stadium","Wrigley Field"],
+    "answer": "Yankee Stadium",
+    "explanation": "The New York Yankees play at Yankee Stadium."
+},
+{
+    "question": "Which sport uses a net and a shuttlecock?",
+    "options": ["Tennis","Badminton","Volleyball","Pickleball"],
+    "answer": "Badminton",
+    "explanation": "Badminton uses a net and a shuttlecock."
+},
+{
+    "question": "How many innings are there in a standard baseball game?",
+    "options": ["7","8","9","10"],
+    "answer": "9",
+    "explanation": "A standard baseball game lasts 9 innings."
+},
+{
+    "question": "What is the term for a tied game in baseball?",
+    "options": ["Draw","Stalemate","Tie","Deadlock"],
+    "answer": "Tie",
+    "explanation": "A tied game in baseball is called a tie."
+},
+{
+    "question": "What is the object hit in the sport of golf?",
+    "options": ["Ball","Puck","Shuttlecock","Sphere"],
+    "answer": "Ball",
+    "explanation": "In golf, the players hit a ball."
+},
+{
+    "question": "What is the name of the ring used in boxing?",
+    "options": ["Arena","Court","Ring","Field"],
+    "answer": "Ring",
+    "explanation": "Boxing matches take place in a ring."
+},
+{
+    "question": "Which of these sports uses goals to score?",
+    "options": ["Tennis","Baseball","Soccer","Golf"],
+    "answer": "Soccer",
+    "explanation": "Goals are used to score in soccer."
+},
+{
+    "question": "What is the term for a score of zero in tennis?",
+    "options": ["Love","Zero","Nothing","Goose Egg"],
+    "answer": "Love",
+    "explanation": "In tennis, a score of zero is called love."
+},
+{
+    "question": "What is the name for a strike in bowling?",
+    "options": ["Knockdown","Perfect Throw","Strike","Ace"],
+    "answer": "Strike",
+    "explanation": "A strike is when all pins are knocked down on the first ball."
+},
+{
+    "question": "What piece of equipment is used to hit a baseball?",
+    "options": ["Club","Racket","Bat","Stick"],
+    "answer": "Bat",
+    "explanation": "A baseball bat is used to hit a baseball."
+},
+{
+    "question": "What is the color of a standard billiard table?",
+    "options": ["Blue","Red","Green","Yellow"],
+    "answer": "Green",
+    "explanation": "Billiard tables are typically green."
+},
+{
+    "question": "What sport is Michael Jordan famous for?",
+    "options": ["Baseball","Basketball","Football","Soccer"],
+    "answer": "Basketball",
+    "explanation": "Michael Jordan is a famous basketball player."
+},
+{
+    "question": "How many points is a touchdown worth in American football?",
+    "options": ["3","4","6","7"],
+    "answer": "6",
+    "explanation": "A touchdown is worth 6 points in American football."
+},
+{
+    "question": "What is the sport of fencing typically played with?",
+    "options": ["Swords","Sticks","Bats","Clubs"],
+    "answer": "Swords",
+    "explanation": "Fencing uses swords."
+},
+{
+    "question": "Which sport involves riding waves?",
+    "options": ["Swimming","Surfing","Diving","Sailing"],
+    "answer": "Surfing",
+    "explanation": "Surfing involves riding waves on a surfboard."
+},
+{
+    "question": "What is the name of the object used in ice hockey?",
+    "options": ["Ball","Puck","Sphere","Stone"],
+    "answer": "Puck",
+    "explanation": "Ice hockey players use a puck."
+},
+{
+    "question": "In what sport would you use a pommel horse?",
+    "options": ["Swimming","Gymnastics","Weightlifting","Track"],
+    "answer": "Gymnastics",
+    "explanation": "The pommel horse is used in gymnastics."
+},
+{
+    "question": "What is the name of the game played on ice with stones and brooms?",
+    "options": ["Curling","Shuffleboard","Bocce","Bowling"],
+    "answer": "Curling",
+    "explanation": "Curling is played on ice with stones and brooms."
+},
+{
+    "question": "Which sport is often called the 'king of sports'?",
+    "options": ["Soccer","Tennis","Golf","Cricket"],
+    "answer": "Soccer",
+    "explanation": "Soccer is often referred to as the king of sports."
+},
+{
+    "question": "What is a 'birdie' in golf?",
+    "options": ["One over par","One under par","Two over par","Two under par"],
+    "answer": "One under par",
+    "explanation": "A birdie in golf is scoring one stroke under par on a hole."
+},
+{
+    "question": "What does NFL stand for?",
+    "options": ["National Football League","National Federation League","New Football League","National Football List"],
+    "answer": "National Football League",
+    "explanation": "NFL stands for National Football League."
+},
+{
+    "question": "What is the name of the event where athletes compete in ten different track and field events?",
+    "options": ["Triathlon","Pentathlon","Decathlon","Marathon"],
+    "answer": "Decathlon",
+    "explanation": "A decathlon is a track and field event with ten different events."
+},
+{
+    "question": "In which sport do athletes compete on a velodrome?",
+    "options": ["Cycling","Swimming","Running","Skating"],
+    "answer": "Cycling",
+    "explanation": "A velodrome is a banked track for cycling."
+},
+{
+    "question": "How many holes are there typically on a golf course?",
+    "options": ["9","12","18","21"],
+    "answer": "18",
+    "explanation": "There are typically 18 holes on a golf course."
+},
+{
+    "question": "What is the sport of repeatedly lifting weights called?",
+    "options": ["Powerlifting","Weightlifting","Bodybuilding","Crossfit"],
+    "answer": "Weightlifting",
+    "explanation": "Lifting weights is called Weightlifting."
+},
+{
+    "question": "Which sport involves paddling a canoe or kayak?",
+    "options": ["Rowing","Sailing","Canoeing","Surfing"],
+    "answer": "Canoeing",
+    "explanation": "Canoeing or Kayaking involves paddling a small boat."
+}
+]

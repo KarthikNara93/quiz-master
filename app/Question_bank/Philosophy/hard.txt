@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which philosophical problem explores the difficulty of justifying inductive reasoning?",
+    "options": ["The Problem of Induction","The Problem of Other Minds","The Mind-Body Problem","The Gettier Problem"],
+    "answer": "The Problem of Induction",
+    "explanation": "The Problem of Induction questions the validity of using past experiences to predict future events."
+},
+{
+    "question": "What is the central tenet of philosophical solipsism?",
+    "options": ["The external world is all that exists.","Only one's own mind is sure to exist.","Reality is a social construct.","Knowledge is impossible to attain."],
+    "answer": "Only one's own mind is sure to exist.",
+    "explanation": "Solipsism posits that the individual self is the only thing that can be known to exist."
+},
+{
+    "question": "Which philosopher is most associated with the concept of the 'categorical imperative'?",
+    "options": ["John Stuart Mill","Immanuel Kant","Friedrich Nietzsche","Soren Kierkegaard"],
+    "answer": "Immanuel Kant",
+    "explanation": "Immanuel Kant developed the categorical imperative as a central concept in his deontological ethical theory."
+},
+{
+    "question": "What is the 'veil of ignorance' in John Rawls' theory of justice?",
+    "options": ["A state of complete ignorance about the world.","A method for choosing principles of justice impartially.","A barrier preventing access to knowledge of the past.","A metaphor for the limitations of human understanding."],
+    "answer": "A method for choosing principles of justice impartially.",
+    "explanation": "The veil of ignorance is a thought experiment used to determine fair principles of justice by imagining individuals choosing them without knowing their own social position or advantages."
+},
+{
+    "question": "What is the 'ship of Theseus' a thought experiment about?",
+    "options": ["The nature of personal identity.","The morality of naval warfare.","The importance of historical preservation.","The limits of technological advancement."],
+    "answer": "The nature of personal identity.",
+    "explanation": "The Ship of Theseus explores whether an object that has had all of its components replaced remains the same object."
+},
+{
+    "question": "Which branch of philosophy deals with the nature of knowledge and justification?",
+    "options": ["Ethics","Metaphysics","Epistemology","Aesthetics"],
+    "answer": "Epistemology",
+    "explanation": "Epistemology is the study of knowledge, its nature, sources, and limits."
+},
+{
+    "question": "What does the philosophical concept of 'qualia' refer to?",
+    "options": ["Objective, measurable properties of objects.","The subjective, qualitative feel of experiences.","The logical structure of arguments.","The ethical implications of actions."],
+    "answer": "The subjective, qualitative feel of experiences.",
+    "explanation": "Qualia are the individual instances of subjective, conscious experience (e.g., the redness of red)."
+},
+{
+    "question": "What is the central argument of Pascal's Wager?",
+    "options": ["It is rational to believe in God because the potential rewards outweigh the risks.","It is impossible to know whether God exists.","Religious belief is inherently irrational.","The existence of God can be proven through reason."],
+    "answer": "It is rational to believe in God because the potential rewards outweigh the risks.",
+    "explanation": "Pascal's Wager argues that believing in God is a better bet than not believing, as the potential gain (eternal reward) outweighs the potential loss (nothing)."
+},
+{
+    "question": "Which philosophical school of thought emphasizes individual freedom and responsibility?",
+    "options": ["Utilitarianism","Existentialism","Stoicism","Hedonism"],
+    "answer": "Existentialism",
+    "explanation": "Existentialism emphasizes individual existence, freedom, and choice. It posits that individuals are responsible for creating their own meaning."
+},
+{
+    "question": "What is the 'trolley problem' designed to illustrate?",
+    "options": ["The dangers of public transportation.","The complexities of moral decision-making.","The limitations of consequentialism.","The importance of following rules."],
+    "answer": "The complexities of moral decision-making.",
+    "explanation": "The trolley problem is a thought experiment that highlights the conflict between different moral principles, such as saving the most lives versus not actively causing harm."
+},
+{
+    "question": "What does Occam's Razor suggest?",
+    "options": ["The simplest explanation is usually the best.","Complex systems are more likely to be accurate.","All knowledge is based on observation.","Intuition is a reliable source of knowledge."],
+    "answer": "The simplest explanation is usually the best.",
+    "explanation": "Occam's Razor is a principle that favors the hypothesis with the fewest assumptions when faced with multiple explanations."
+},
+{
+    "question": "What is the 'Chinese Room' argument intended to refute?",
+    "options": ["The possibility of artificial intelligence.","The existence of consciousness.","The importance of language.","The validity of the Turing test as a measure of machine intelligence."],
+    "answer": "The validity of the Turing test as a measure of machine intelligence.",
+    "explanation": "The Chinese Room argument suggests that a machine can pass the Turing test without actually understanding the language it's processing."
+},
+{
+    "question": "Which philosopher articulated the concept of 'the will to power'?",
+    "options": ["Jean-Paul Sartre","Michel Foucault","Friedrich Nietzsche","Arthur Schopenhauer"],
+    "answer": "Friedrich Nietzsche",
+    "explanation": "Friedrich Nietzsche developed the concept of 'the will to power' as a fundamental driving force in human beings and all life."
+},
+{
+    "question": "What is the primary focus of virtue ethics?",
+    "options": ["The consequences of actions.","The rules and duties that guide behavior.","The character and moral virtues of the agent.","The maximization of happiness."],
+    "answer": "The character and moral virtues of the agent.",
+    "explanation": "Virtue ethics emphasizes the development of good character traits as the foundation for ethical behavior."
+},
+{
+    "question": "What is the problem of evil?",
+    "options": ["The difficulty of understanding natural disasters.","The challenge of reconciling the existence of evil and suffering with an omnipotent, omniscient, and omnibenevolent God.","The struggle against temptation and sin.","The problem of defining what constitutes evil."],
+    "answer": "The challenge of reconciling the existence of evil and suffering with an omnipotent, omniscient, and omnibenevolent God.",
+    "explanation": "The problem of evil questions how a perfect God could allow evil and suffering to exist in the world."
+},
+{
+    "question": "What is the central claim of philosophical determinism?",
+    "options": ["All events are causally determined by prior events.","Human beings have free will.","The future is unpredictable.","Chance plays a significant role in the universe."],
+    "answer": "All events are causally determined by prior events.",
+    "explanation": "Determinism posits that every event is the necessary consequence of antecedent causes."
+},
+{
+    "question": "Which philosopher is famous for the dictum 'Cogito, ergo sum' ('I think, therefore I am')?",
+    "options": ["John Locke","René Descartes","David Hume","Baruch Spinoza"],
+    "answer": "René Descartes",
+    "explanation": "René Descartes used 'Cogito, ergo sum' as a foundational principle in his philosophical system."
+},
+{
+    "question": "What is the 'Prisoner's Dilemma' in game theory?",
+    "options": ["A situation where cooperation leads to the best outcome for all involved, but individual self-interest leads to a worse outcome.","A game where one player always wins and the other always loses.","A scenario where communication is impossible.","A situation where all players have perfect information."],
+    "answer": "A situation where cooperation leads to the best outcome for all involved, but individual self-interest leads to a worse outcome.",
+    "explanation": "The Prisoner's Dilemma illustrates the tension between cooperation and competition, where individual rationality can lead to collectively suboptimal results."
+},
+{
+    "question": "What does the term 'noumenon' refer to in Kantian philosophy?",
+    "options": ["The world as it appears to our senses.","The world as it is in itself, independent of our perception.","A purely subjective experience.","A logical contradiction."],
+    "answer": "The world as it is in itself, independent of our perception.",
+    "explanation": "In Kant's philosophy, the noumenon is the unknowable thing-in-itself, as opposed to the phenomenon, which is the world as we experience it."
+},
+{
+    "question": "Which philosopher developed the concept of 'the absurd'?",
+    "options": ["Albert Camus","Martin Heidegger","Simone de Beauvoir","Jean-Paul Sartre"],
+    "answer": "Albert Camus",
+    "explanation": "Albert Camus explored 'the absurd' as the conflict between humanity's search for meaning and the meaningless universe."
+},
+{
+    "question": "What is the central idea behind 'compatibilism'?",
+    "options": ["Free will and determinism are incompatible.","Free will and determinism can coexist.","Free will is an illusion.","Determinism is irrelevant to moral responsibility."],
+    "answer": "Free will and determinism can coexist.",
+    "explanation": "Compatibilism attempts to reconcile free will with determinism, arguing that free will is possible even if all events are causally determined."
+},
+{
+    "question": "What is the focus of the philosophical field of aesthetics?",
+    "options": ["The study of morality and ethics.","The nature of knowledge and belief.","The study of beauty and art.","The structure of reality."],
+    "answer": "The study of beauty and art.",
+    "explanation": "Aesthetics deals with the nature of beauty, art, taste, and aesthetic experience."
+},
+{
+    "question": "What is the 'Euthyphro dilemma'?",
+    "options": ["Is morality based on reason or emotion?","Is something good because God commands it, or does God command it because it is good?","Is knowledge innate or acquired?","Is the mind distinct from the body?"],
+    "answer": "Is something good because God commands it, or does God command it because it is good?",
+    "explanation": "The Euthyphro dilemma poses a challenge to divine command theory, questioning the basis of morality."
+},
+{
+    "question": "What is the 'brain in a vat' thought experiment?",
+    "options": ["A way to test the limits of human consciousness.","A scenario used to explore the nature of reality, knowledge, and skepticism.","An argument for the existence of God.","A demonstration of the power of artificial intelligence."],
+    "answer": "A scenario used to explore the nature of reality, knowledge, and skepticism.",
+    "explanation": "The brain in a vat thought experiment questions whether we can be sure that our experiences correspond to an external reality."
+},
+{
+    "question": "Which philosopher is known for his concept of 'difference' and his critique of logocentrism?",
+    "options": ["Gilles Deleuze","Jacques Derrida","Michel Foucault","Jean Baudrillard"],
+    "answer": "Jacques Derrida",
+    "explanation": "Jacques Derrida's concept of 'différance' challenges the idea of a stable, central meaning (logocentrism) in language and thought."
+},
+{
+    "question": "What is 'moral luck'?",
+    "options": ["The belief that morality is determined by chance.","The phenomenon where moral judgments are influenced by factors beyond the agent's control.","The idea that good deeds are always rewarded.","The absence of ethical responsibility."],
+    "answer": "The phenomenon where moral judgments are influenced by factors beyond the agent's control.",
+    "explanation": "Moral luck refers to situations where external factors influence the outcome of an action and consequently affect our moral judgment of the actor, even though the actor's intention was the same regardless of the outcome."
+},
+{
+    "question": "What is panpsychism?",
+    "options": ["The belief that only humans have consciousness.","The view that all matter has some form of consciousness or mental aspect.","The denial of the existence of the mind.","The theory that the universe is governed by a single, all-powerful mind."],
+    "answer": "The view that all matter has some form of consciousness or mental aspect.",
+    "explanation": "Panpsychism proposes that consciousness is a fundamental and ubiquitous feature of reality, present to some degree in all matter."
+},
+{
+    "question": "What does the concept of 'supervenience' generally imply?",
+    "options": ["One set of properties logically necessitates another.","One set of properties causally precedes another.","A higher-level property is determined by lower-level properties.","Properties are independent of each other."],
+    "answer": "A higher-level property is determined by lower-level properties.",
+    "explanation": "Supervenience means that changes in higher-level properties are dependent on changes in lower-level properties; the higher-level properties are 'fixed' by the lower-level properties."
+},
+{
+    "question": "What is the 'Hard Problem of Consciousness'?",
+    "options": ["Understanding the physical basis of consciousness.","Explaining subjective experience from a purely physical perspective.","Defining consciousness in a clear and precise way.","Determining whether animals have consciousness."],
+    "answer": "Explaining subjective experience from a purely physical perspective.",
+    "explanation": "The Hard Problem of Consciousness concerns the difficulty of explaining how physical processes in the brain give rise to subjective, qualitative experiences (qualia)."
+},
+{
+    "question": "What is the 'is-ought problem' (also known as Hume's Law)?",
+    "options": ["The problem of distinguishing between facts and values.","The difficulty of deriving moral statements from factual statements.","The challenge of reconciling individual desires with social norms.","The impossibility of knowing objective truth."],
+    "answer": "The difficulty of deriving moral statements from factual statements.",
+    "explanation": "Hume's Law states that one cannot logically derive statements about what *ought* to be from statements about what *is*."
+}
+]

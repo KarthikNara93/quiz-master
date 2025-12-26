@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the name of the world's largest desert (excluding polar deserts)?",
+    "options": ["Sahara Desert","Arabian Desert","Gobi Desert","Australian Desert"],
+    "answer": "Sahara Desert",
+    "explanation": "The Sahara Desert in North Africa is the largest hot desert in the world."
+},
+{
+    "question": "Which major river flows through the Grand Canyon?",
+    "options": ["Colorado River","Missouri River","Columbia River","Rio Grande"],
+    "answer": "Colorado River",
+    "explanation": "The Colorado River carved out the Grand Canyon over millions of years."
+},
+{
+    "question": "What is the capital city of Australia?",
+    "options": ["Sydney","Melbourne","Canberra","Brisbane"],
+    "answer": "Canberra",
+    "explanation": "Canberra was specifically designed as the capital city to resolve rivalry between Sydney and Melbourne."
+},
+{
+    "question": "The Alps mountain range is primarily located in which continent?",
+    "options": ["Asia","Europe","North America","South America"],
+    "answer": "Europe",
+    "explanation": "The Alps stretch across several European countries, including Switzerland, France, Italy, and Austria."
+},
+{
+    "question": "What is the name of the largest island in the world?",
+    "options": ["Australia","Greenland","Borneo","Madagascar"],
+    "answer": "Greenland",
+    "explanation": "Greenland, despite being geographically part of North America, is a territory of Denmark."
+},
+{
+    "question": "Which country is known as the 'Land of the Rising Sun'?",
+    "options": ["China","South Korea","Japan","Vietnam"],
+    "answer": "Japan",
+    "explanation": "Japan is located east of the Asian continent and was given this name due to its relative position to China."
+},
+{
+    "question": "What is the deepest point in the Earth's oceans?",
+    "options": ["Mariana Trench","Puerto Rico Trench","Java Trench","South Sandwich Trench"],
+    "answer": "Mariana Trench",
+    "explanation": "The Mariana Trench is located in the western Pacific Ocean."
+},
+{
+    "question": "The Amazon rainforest is primarily located in which country?",
+    "options": ["Colombia","Brazil","Peru","Venezuela"],
+    "answer": "Brazil",
+    "explanation": "Although the Amazon rainforest spans several countries, the largest portion is within Brazil."
+},
+{
+    "question": "What is the capital city of Canada?",
+    "options": ["Toronto","Montreal","Vancouver","Ottawa"],
+    "answer": "Ottawa",
+    "explanation": "Ottawa is located in the province of Ontario."
+},
+{
+    "question": "Which sea is located between Europe and Africa?",
+    "options": ["Black Sea","Caspian Sea","Mediterranean Sea","Red Sea"],
+    "answer": "Mediterranean Sea",
+    "explanation": "The Mediterranean Sea connects to the Atlantic Ocean and separates Europe from Africa."
+},
+{
+    "question": "What is the longest mountain range in the world?",
+    "options": ["Himalayas","Andes","Rocky Mountains","Great Dividing Range"],
+    "answer": "Andes",
+    "explanation": "The Andes Mountains stretch along the western coast of South America."
+},
+{
+    "question": "Which U.S. state is an island?",
+    "options": ["Florida","Hawaii","Louisiana","Maryland"],
+    "answer": "Hawaii",
+    "explanation": "Hawaii is the only U.S. state that is entirely made up of islands."
+},
+{
+    "question": "What is the name of the largest lake in Africa?",
+    "options": ["Lake Victoria","Lake Tanganyika","Lake Malawi","Lake Chad"],
+    "answer": "Lake Victoria",
+    "explanation": "Lake Victoria is bordered by Uganda, Kenya, and Tanzania."
+},
+{
+    "question": "What is the capital city of Argentina?",
+    "options": ["Rio de Janeiro","Santiago","Buenos Aires","Montevideo"],
+    "answer": "Buenos Aires",
+    "explanation": "Buenos Aires is located on the eastern coast of Argentina."
+},
+{
+    "question": "Which country is known as the 'Emerald Isle'?",
+    "options": ["Scotland","Ireland","Iceland","New Zealand"],
+    "answer": "Ireland",
+    "explanation": "Ireland is known as the Emerald Isle due to its lush green landscape."
+},
+{
+    "question": "What is the capital city of Egypt?",
+    "options": ["Alexandria","Cairo","Giza","Luxor"],
+    "answer": "Cairo",
+    "explanation": "Cairo is located near the Nile Delta."
+},
+{
+    "question": "Which desert is located in southern Africa?",
+    "options": ["Sahara Desert","Kalahari Desert","Namib Desert","Arabian Desert"],
+    "answer": "Kalahari Desert",
+    "explanation": "The Kalahari Desert is located in Botswana, Namibia, and South Africa."
+},
+{
+    "question": "What is the highest mountain in North America?",
+    "options": ["Mount Logan","Mount Whitney","Pikes Peak","Denali"],
+    "answer": "Denali",
+    "explanation": "Denali, also known as Mount McKinley, is located in Alaska."
+},
+{
+    "question": "Which country is bordered by both the Atlantic and Pacific Oceans?",
+    "options": ["Brazil","Argentina","United States","Mexico"],
+    "answer": "United States",
+    "explanation": "The United States has coastlines on both the east and west coasts."
+},
+{
+    "question": "What is the name of the strait that separates Russia from Alaska?",
+    "options": ["Strait of Gibraltar","Bering Strait","Bosporus Strait","Strait of Magellan"],
+    "answer": "Bering Strait",
+    "explanation": "The Bering Strait connects the Arctic Ocean to the Bering Sea."
+},
+{
+    "question": "Which European country is famous for its fjords?",
+    "options": ["Sweden","Denmark","Norway","Finland"],
+    "answer": "Norway",
+    "explanation": "Fjords are common features of the Norwegian coastline."
+},
+{
+    "question": "What is the capital city of Brazil?",
+    "options": ["Sao Paulo","Rio de Janeiro","Brasília","Salvador"],
+    "answer": "Brasília",
+    "explanation": "Brasília became the capital in 1960, replacing Rio de Janeiro."
+},
+{
+    "question": "Which continent is also a country?",
+    "options": ["Europe","Asia","Australia","Antarctica"],
+    "answer": "Australia",
+    "explanation": "Australia is the smallest continent and is also a single country."
+},
+{
+    "question": "What is the name of the largest coral reef system in the world?",
+    "options": ["Great Barrier Reef","Belize Barrier Reef","New Caledonia Barrier Reef","Florida Reef"],
+    "answer": "Great Barrier Reef",
+    "explanation": "The Great Barrier Reef is located off the coast of Queensland, Australia."
+},
+{
+    "question": "Which country is known as the 'Spice Island'?",
+    "options": ["Madagascar","Sri Lanka","Indonesia","Grenada"],
+    "answer": "Grenada",
+    "explanation": "Grenada is well-known for its production of spices, particularly nutmeg and mace."
+},
+{
+    "question": "What is the capital city of South Africa?",
+    "options": ["Johannesburg","Cape Town","Pretoria","Durban"],
+    "answer": "Pretoria",
+    "explanation": "Pretoria is the administrative capital of South Africa. Cape Town is the legislative capital, and Bloemfontein is the judicial capital."
+},
+{
+    "question": "Which river is the longest in the world?",
+    "options": ["Amazon River","Nile River","Yangtze River","Mississippi River"],
+    "answer": "Nile River",
+    "explanation": "The Nile River flows through several countries in northeastern Africa."
+},
+{
+    "question": "What is the name of the largest city in Turkey?",
+    "options": ["Ankara","Istanbul","Izmir","Bursa"],
+    "answer": "Istanbul",
+    "explanation": "Istanbul is a major city in Turkey and is located on both sides of the Bosphorus Strait."
+},
+{
+    "question": "Which sea is bordered by Ukraine, Russia, and Georgia?",
+    "options": ["Baltic Sea","Black Sea","Aegean Sea","Adriatic Sea"],
+    "answer": "Black Sea",
+    "explanation": "The Black Sea is a marginal sea of the Atlantic Ocean, lying between Europe and Asia."
+},
+{
+    "question": "What is the capital city of Vietnam?",
+    "options": ["Ho Chi Minh City","Da Nang","Hanoi","Hue"],
+    "answer": "Hanoi",
+    "explanation": "Hanoi is located in the northern part of Vietnam."
+}
+]

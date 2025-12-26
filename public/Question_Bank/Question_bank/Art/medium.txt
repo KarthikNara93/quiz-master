@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which art movement is known for its emphasis on dreams and the subconscious?",
+    "options": ["A. Impressionism","B. Surrealism","C. Cubism","D. Expressionism"],
+    "answer": "B. Surrealism",
+    "explanation": "Surrealism, beginning in the 1920s, focused on the realm of dreams and the irrational."
+},
+{
+    "question": "What is the technique of applying paint in thick layers called?",
+    "options": ["A. Glazing","B. Sgraffito","C. Impasto","D. Scumbling"],
+    "answer": "C. Impasto",
+    "explanation": "Impasto is characterized by thick, visible brushstrokes, creating a textured surface."
+},
+{
+    "question": "Who painted the Sistine Chapel ceiling?",
+    "options": ["A. Leonardo da Vinci","B. Raphael","C. Michelangelo","D. Donatello"],
+    "answer": "C. Michelangelo",
+    "explanation": "Michelangelo painted the Sistine Chapel ceiling between 1508 and 1512."
+},
+{
+    "question": "Which famous painting features a woman with a mysterious smile?",
+    "options": ["A. The Starry Night","B. Guernica","C. Mona Lisa","D. The Scream"],
+    "answer": "C. Mona Lisa",
+    "explanation": "The Mona Lisa, painted by Leonardo da Vinci, is famous for the enigmatic smile of the subject."
+},
+{
+    "question": "What is the term for a sculpture that projects slightly from a background?",
+    "options": ["A. Round Sculpture","B. Bas-Relief","C. High-Relief","D. Kinetic Sculpture"],
+    "answer": "B. Bas-Relief",
+    "explanation": "Bas-relief is a sculpture in which the figures project slightly from the background."
+},
+{
+    "question": "Which artist is known for his soup can paintings?",
+    "options": ["A. Jackson Pollock","B. Andy Warhol","C. Roy Lichtenstein","D. Jasper Johns"],
+    "answer": "B. Andy Warhol",
+    "explanation": "Andy Warhol was a leading figure in the Pop Art movement and famously painted soup cans."
+},
+{
+    "question": "What art movement uses geometric shapes and primary colors?",
+    "options": ["A. Dadaism","B. Fauvism","C. De Stijl","D. Minimalism"],
+    "answer": "C. De Stijl",
+    "explanation": "De Stijl, also known as Neoplasticism, was characterized by the use of geometric shapes and primary colors."
+},
+{
+    "question": "What is the name for the art of beautiful handwriting?",
+    "options": ["A. Typography","B. Calligraphy","C. Graffiti","D. Etching"],
+    "answer": "B. Calligraphy",
+    "explanation": "Calligraphy is the art of elegant and decorative handwriting."
+},
+{
+    "question": "Who painted 'The Starry Night'?",
+    "options": ["A. Claude Monet","B. Vincent van Gogh","C. Paul Cézanne","D. Edgar Degas"],
+    "answer": "B. Vincent van Gogh",
+    "explanation": "'The Starry Night' is one of Vincent van Gogh's most famous paintings."
+},
+{
+    "question": "What is the process of creating a print by using a metal plate etched with acid?",
+    "options": ["A. Lithography","B. Silkscreen","C. Etching","D. Woodcut"],
+    "answer": "C. Etching",
+    "explanation": "Etching involves using acid to corrode the uncovered parts of a metal plate to create a design."
+},
+{
+    "question": "Which period in art history is known for its ornate and extravagant style?",
+    "options": ["A. Renaissance","B. Baroque","C. Rococo","D. Neoclassical"],
+    "answer": "B. Baroque",
+    "explanation": "The Baroque period (roughly 1600-1750) is known for its drama, grandeur, and elaborate ornamentation."
+},
+{
+    "question": "What is the name of the technique of painting on fresh, wet plaster?",
+    "options": ["A. Tempera","B. Fresco","C. Oil Painting","D. Gouache"],
+    "answer": "B. Fresco",
+    "explanation": "Fresco is a technique where pigments are applied to wet lime plaster, becoming part of the wall itself."
+},
+{
+    "question": "Who created the sculpture 'David'?",
+    "options": ["A. Donatello","B. Michelangelo","C. Raphael","D. Leonardo da Vinci"],
+    "answer": "B. Michelangelo",
+    "explanation": "Michelangelo's 'David' is a masterpiece of Renaissance sculpture."
+},
+{
+    "question": "Which art movement aimed to depict the optical sensations of light and color?",
+    "options": ["A. Fauvism","B. Impressionism","C. Expressionism","D. Cubism"],
+    "answer": "B. Impressionism",
+    "explanation": "Impressionism focused on capturing the fleeting effects of light and color on objects."
+},
+{
+    "question": "What is a preparatory drawing or study called?",
+    "options": ["A. Sketch","B. Cartoon","C. Fresco","D. Mosaic"],
+    "answer": "A. Sketch",
+    "explanation": "A sketch is a rough drawing used to explore ideas and plan a finished work."
+},
+{
+    "question": "Which artist is known for his use of pointillism?",
+    "options": ["A. Paul Cézanne","B. Georges Seurat","C. Henri Matisse","D. Paul Gauguin"],
+    "answer": "B. Georges Seurat",
+    "explanation": "Georges Seurat developed pointillism, a technique of painting with small, distinct dots of color."
+},
+{
+    "question": "What is the name of the artwork that consists of arranging found objects?",
+    "options": ["A. Assemblage","B. Collage","C. Installation","D. Mixed Media"],
+    "answer": "A. Assemblage",
+    "explanation": "Assemblage is a three-dimensional artistic composition made from putting together found objects."
+},
+{
+    "question": "Which color scheme uses colors that are adjacent to each other on the color wheel?",
+    "options": ["A. Complementary","B. Monochromatic","C. Analogous","D. Triadic"],
+    "answer": "C. Analogous",
+    "explanation": "An analogous color scheme uses colors that are next to each other on the color wheel, creating a harmonious effect."
+},
+{
+    "question": "Who painted 'Guernica'?",
+    "options": ["A. Salvador Dalí","B. Pablo Picasso","C. Joan Miró","D. Francisco Goya"],
+    "answer": "B. Pablo Picasso",
+    "explanation": "'Guernica' is one of Pablo Picasso's most famous works, depicting the bombing of Guernica during the Spanish Civil War."
+},
+{
+    "question": "What is the term for a print made from a carved block of wood?",
+    "options": ["A. Lithograph","B. Etching","C. Woodcut","D. Engraving"],
+    "answer": "C. Woodcut",
+    "explanation": "A woodcut is a relief printing technique in which an image is carved into the surface of a block of wood."
+},
+{
+    "question": "Which artistic style is associated with distorted forms and strong emotional impact?",
+    "options": ["A. Impressionism","B. Cubism","C. Expressionism","D. Surrealism"],
+    "answer": "C. Expressionism",
+    "explanation": "Expressionism aims to present the world from a subjective perspective, distorting it radically for emotional effect."
+},
+{
+    "question": "What is the technique of creating an image by assembling small pieces of colored glass, stone, or other materials?",
+    "options": ["A. Fresco","B. Mosaic","C. Tempera","D. Collage"],
+    "answer": "B. Mosaic",
+    "explanation": "A mosaic is a picture or pattern produced by arranging together small colored pieces of hard material, such as stone, tile, or glass."
+},
+{
+    "question": "Who is known for painting water lilies?",
+    "options": ["A. Edgar Degas","B. Claude Monet","C. Édouard Manet","D. Pierre-Auguste Renoir"],
+    "answer": "B. Claude Monet",
+    "explanation": "Claude Monet is renowned for his series of paintings depicting water lilies at his garden in Giverny."
+},
+{
+    "question": "What is the term for a painting that depicts an arrangement of inanimate objects?",
+    "options": ["A. Portrait","B. Landscape","C. Still Life","D. Genre Painting"],
+    "answer": "C. Still Life",
+    "explanation": "A still life is a work of art depicting mostly inanimate subject matter, typically commonplace objects."
+},
+{
+    "question": "Which art movement is characterized by its use of industrial materials and minimalist forms?",
+    "options": ["A. Dadaism","B. Surrealism","C. Minimalism","D. Pop Art"],
+    "answer": "C. Minimalism",
+    "explanation": "Minimalism is characterized by extreme simplicity of form and a deliberate lack of expressive content."
+},
+{
+    "question": "What is the name of the technique used to create the illusion of depth on a flat surface?",
+    "options": ["A. Chiaroscuro","B. Linear Perspective","C. Sfumato","D. Glazing"],
+    "answer": "B. Linear Perspective",
+    "explanation": "Linear perspective is a system for creating an illusion of depth on a flat surface using converging lines."
+},
+{
+    "question": "Which artist is famous for his drip painting technique?",
+    "options": ["A. Mark Rothko","B. Barnett Newman","C. Jackson Pollock","D. Willem de Kooning"],
+    "answer": "C. Jackson Pollock",
+    "explanation": "Jackson Pollock developed a technique of dripping and splattering paint onto a canvas laid on the floor."
+},
+{
+    "question": "What type of sculpture is meant to be viewed from all sides?",
+    "options": ["A. Relief Sculpture","B. Freestanding Sculpture","C. Kinetic Sculpture","D. Mobile"],
+    "answer": "B. Freestanding Sculpture",
+    "explanation": "Freestanding sculpture is designed to be viewed from all angles and is not attached to a background."
+},
+{
+    "question": "What art movement was heavily influenced by Sigmund Freud's theories?",
+    "options": ["A. Fauvism","B. Cubism","C. Surrealism","D. Futurism"],
+    "answer": "C. Surrealism",
+    "explanation": "Surrealism was profoundly influenced by Sigmund Freud's theories about the unconscious mind."
+},
+{
+    "question": "Who painted 'The Scream'?",
+    "options": ["A. Edvard Munch","B. Gustav Klimt","C. Egon Schiele","D. Ernst Ludwig Kirchner"],
+    "answer": "A. Edvard Munch",
+    "explanation": "'The Scream' is the most famous composition by Edvard Munch."
+}
+]

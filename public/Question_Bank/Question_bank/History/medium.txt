@@ -1,0 +1,182 @@
+[
+{
+    "question": "What was the main goal of the Lewis and Clark expedition?",
+    "options": ["A. To map the Oregon Trail","B. To explore the Louisiana Purchase","C. To establish trade with Canada","D. To conquer Spanish territories"],
+    "answer": "B. To explore the Louisiana Purchase",
+    "explanation": "President Jefferson commissioned the expedition to map and explore the newly acquired Louisiana Purchase."
+},
+{
+    "question": "Which event is considered the start of the American Civil War?",
+    "options": ["A. The Battle of Gettysburg","B. The attack on Fort Sumter","C. The Emancipation Proclamation","D. The Battle of Antietam"],
+    "answer": "B. The attack on Fort Sumter",
+    "explanation": "Confederate forces attacked Fort Sumter in Charleston, South Carolina, marking the beginning of the war."
+},
+{
+    "question": "Who painted the Sistine Chapel ceiling?",
+    "options": ["A. Leonardo da Vinci","B. Raphael","C. Michelangelo","D. Donatello"],
+    "answer": "C. Michelangelo",
+    "explanation": "Michelangelo painted the Sistine Chapel ceiling in Vatican City between 1508 and 1512."
+},
+{
+    "question": "What was the purpose of the Berlin Wall?",
+    "options": ["A. To promote trade between East and West Berlin","B. To prevent East Germans from fleeing to West Berlin","C. To beautify the city of Berlin","D. To serve as a military defense against invasion"],
+    "answer": "B. To prevent East Germans from fleeing to West Berlin",
+    "explanation": "The Berlin Wall was erected by East Germany to stop the flow of people escaping to West Berlin."
+},
+{
+    "question": "Which ancient civilization is credited with inventing concrete?",
+    "options": ["A. Greeks","B. Egyptians","C. Romans","D. Persians"],
+    "answer": "C. Romans",
+    "explanation": "The Romans are widely credited with developing and utilizing concrete extensively in their construction projects."
+},
+{
+    "question": "What was the name of the ship that Charles Darwin sailed on for his voyage of discovery?",
+    "options": ["A. The Santa Maria","B. The Beagle","C. The Discovery","D. The Endeavour"],
+    "answer": "B. The Beagle",
+    "explanation": "Charles Darwin sailed on the HMS Beagle for a five-year voyage around the world, which heavily influenced his theory of evolution."
+},
+{
+    "question": "Which empire was ruled by emperors who claimed to be descended from the sun goddess Amaterasu?",
+    "options": ["A. Chinese Empire","B. Korean Empire","C. Japanese Empire","D. Vietnamese Empire"],
+    "answer": "C. Japanese Empire",
+    "explanation": "Japanese Emperors claimed descent from Amaterasu, the sun goddess, legitimizing their rule."
+},
+{
+    "question": "What was the name of the first artificial satellite to orbit the Earth?",
+    "options": ["A. Explorer 1","B. Sputnik 1","C. Vanguard 1","D. Apollo 1"],
+    "answer": "B. Sputnik 1",
+    "explanation": "Sputnik 1, launched by the Soviet Union in 1957, was the first artificial satellite to orbit the Earth."
+},
+{
+    "question": "Which country was formerly known as Persia?",
+    "options": ["A. Iraq","B. Afghanistan","C. Iran","D. Pakistan"],
+    "answer": "C. Iran",
+    "explanation": "Persia was the former name of Iran, officially changed in 1935."
+},
+{
+    "question": "What was the Manhattan Project?",
+    "options": ["A. A plan to rebuild New York City","B. The code name for the American effort to develop the atomic bomb","C. A financial recovery program during the Great Depression","D. A secret mission to explore Antarctica"],
+    "answer": "B. The code name for the American effort to develop the atomic bomb",
+    "explanation": "The Manhattan Project was a research and development undertaking during World War II that produced the first nuclear weapons."
+},
+{
+    "question": "Who was the first President of the United States?",
+    "options": ["A. Thomas Jefferson","B. John Adams","C. George Washington","D. Benjamin Franklin"],
+    "answer": "C. George Washington",
+    "explanation": "George Washington was unanimously elected as the first President of the United States in 1789."
+},
+{
+    "question": "In what year did World War I begin?",
+    "options": ["A. 1914","B. 1917","C. 1939","D. 1941"],
+    "answer": "A. 1914",
+    "explanation": "World War I began in 1914 with the assassination of Archduke Franz Ferdinand."
+},
+{
+    "question": "What was the Edict of Nantes?",
+    "options": ["A. A declaration of war against England","B. A decree granting religious freedom to Huguenots in France","C. A law establishing a new system of weights and measures","D. A treaty ending the Thirty Years' War"],
+    "answer": "B. A decree granting religious freedom to Huguenots in France",
+    "explanation": "The Edict of Nantes, issued in 1598, granted religious freedoms to Protestants (Huguenots) in France."
+},
+{
+    "question": "Who is known as the 'Father of Medicine'?",
+    "options": ["A. Aristotle","B. Galen","C. Hippocrates","D. Avicenna"],
+    "answer": "C. Hippocrates",
+    "explanation": "Hippocrates is considered the 'Father of Medicine' due to his contributions to the field, including the Hippocratic Oath."
+},
+{
+    "question": "What was the name given to the period of renewed interest in classical art and learning in Europe?",
+    "options": ["A. The Dark Ages","B. The Renaissance","C. The Enlightenment","D. The Reformation"],
+    "answer": "B. The Renaissance",
+    "explanation": "The Renaissance was a period in European history marking the transition from the Middle Ages to modernity and characterized by a revival of interest in classical art and learning."
+},
+{
+    "question": "Which country was ruled by Pol Pot and the Khmer Rouge?",
+    "options": ["A. Vietnam","B. Thailand","C. Cambodia","D. Laos"],
+    "answer": "C. Cambodia",
+    "explanation": "Pol Pot and the Khmer Rouge ruled Cambodia during a period of extreme violence and social upheaval."
+},
+{
+    "question": "What was the Magna Carta?",
+    "options": ["A. A declaration of independence from Spain","B. A peace treaty ending the Crusades","C. A charter of rights agreed to by King John of England","D. A religious text of ancient Egypt"],
+    "answer": "C. A charter of rights agreed to by King John of England",
+    "explanation": "The Magna Carta was a charter of rights agreed to by King John of England in 1215, limiting royal power."
+},
+{
+    "question": "Who developed the theory of general relativity?",
+    "options": ["A. Isaac Newton","B. Galileo Galilei","C. Albert Einstein","D. Stephen Hawking"],
+    "answer": "C. Albert Einstein",
+    "explanation": "Albert Einstein developed the theory of general relativity, published in 1915."
+},
+{
+    "question": "Which war is also known as the 'War of 1812'?",
+    "options": ["A. The American Revolutionary War","B. The Crimean War","C. The Napoleonic Wars","D. The Second Anglo-American War"],
+    "answer": "D. The Second Anglo-American War",
+    "explanation": "The War of 1812 is also known as the Second Anglo-American War, fought between the United States and Great Britain."
+},
+{
+    "question": "What was the purpose of the Silk Road?",
+    "options": ["A. A route for religious pilgrimages","B. A trade route connecting East and West","C. A military route for conquering new territories","D. A sea route for exploring the Americas"],
+    "answer": "B. A trade route connecting East and West",
+    "explanation": "The Silk Road was an ancient network of trade routes that connected the East and West, facilitating the exchange of goods, ideas, and culture."
+},
+{
+    "question": "Who led the Bolshevik Revolution in Russia?",
+    "options": ["A. Joseph Stalin","B. Leon Trotsky","C. Vladimir Lenin","D. Nikita Khrushchev"],
+    "answer": "C. Vladimir Lenin",
+    "explanation": "Vladimir Lenin was the leader of the Bolshevik Revolution in Russia in 1917."
+},
+{
+    "question": "Which country was the first to grant women the right to vote?",
+    "options": ["A. United States","B. United Kingdom","C. New Zealand","D. Australia"],
+    "answer": "C. New Zealand",
+    "explanation": "New Zealand granted women the right to vote in 1893."
+},
+{
+    "question": "What was the Cold War?",
+    "options": ["A. A war fought primarily in cold climates","B. A conflict fought through proxy wars and ideological struggle","C. A war fought over access to natural resources in Antarctica","D. A period of peace and cooperation between the United States and the Soviet Union"],
+    "answer": "B. A conflict fought through proxy wars and ideological struggle",
+    "explanation": "The Cold War was a period of geopolitical tension between the United States and the Soviet Union and their respective allies, characterized by proxy wars, an arms race, and ideological struggle."
+},
+{
+    "question": "Which pharaoh is believed to have been buried in the Valley of the Kings?",
+    "options": ["A. Cleopatra","B. Ramses II","C. Tutankhamun","D. Akhenaten"],
+    "answer": "C. Tutankhamun",
+    "explanation": "Tutankhamun, also known as King Tut, is one of the most famous pharaohs buried in the Valley of the Kings."
+},
+{
+    "question": "What was the name of the ship that the Pilgrims sailed on to America?",
+    "options": ["A. The Santa Maria","B. The Mayflower","C. The Discovery","D. The Nina"],
+    "answer": "B. The Mayflower",
+    "explanation": "The Pilgrims sailed to America on the Mayflower in 1620."
+},
+{
+    "question": "What was the Zimmerman Telegram?",
+    "options": ["A. A declaration of war against Germany","B. A secret message from Germany to Mexico","C. A peace treaty between the Allies and Central Powers","D. A trade agreement between the United States and Japan"],
+    "answer": "B. A secret message from Germany to Mexico",
+    "explanation": "The Zimmerman Telegram was a secret diplomatic communication issued from the German Foreign Office in January 1917 that proposed a military alliance between Germany and Mexico."
+},
+{
+    "question": "Who wrote 'The Prince'?",
+    "options": ["A. Thomas More","B. Niccolo Machiavelli","C. Dante Alighieri","D. Geoffrey Chaucer"],
+    "answer": "B. Niccolo Machiavelli",
+    "explanation": "Niccolo Machiavelli wrote 'The Prince' in the early 16th century as a political treatise."
+},
+{
+    "question": "What was the name of the dynasty that ruled China when Marco Polo visited?",
+    "options": ["A. Ming Dynasty","B. Qing Dynasty","C. Yuan Dynasty","D. Tang Dynasty"],
+    "answer": "C. Yuan Dynasty",
+    "explanation": "Marco Polo visited China during the Yuan Dynasty, which was ruled by Kublai Khan."
+},
+{
+    "question": "What was the name of the series of religious wars during the Middle Ages?",
+    "options": ["A. The Punic Wars","B. The Peloponnesian Wars","C. The Crusades","D. The Hundred Years' War"],
+    "answer": "C. The Crusades",
+    "explanation": "The Crusades were a series of religious wars sanctioned by the Latin Church in the medieval period."
+},
+{
+    "question": "Who gave the 'I Have a Dream' speech?",
+    "options": ["A. Malcolm X","B. Rosa Parks","C. Martin Luther King Jr.","D. John Lewis"],
+    "answer": "C. Martin Luther King Jr.",
+    "explanation": "Martin Luther King Jr. delivered his famous 'I Have a Dream' speech during the March on Washington for Jobs and Freedom in 1963."
+}
+]

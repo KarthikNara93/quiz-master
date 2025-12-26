@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the main goal of a business?",
+    "options": ["To lose money","To make a profit","To donate all earnings","To break even"],
+    "answer": "To make a profit",
+    "explanation": "Businesses aim to generate more revenue than expenses, resulting in a profit."
+},
+{
+    "question": "What does 'CEO' stand for?",
+    "options": ["Chief Education Officer","Chief Executive Officer","Chief Engineering Officer","Chief Experience Officer"],
+    "answer": "Chief Executive Officer",
+    "explanation": "CEO stands for Chief Executive Officer, the highest-ranking executive in a company."
+},
+{
+    "question": "What is marketing?",
+    "options": ["Selling products directly","Promoting and selling products or services","Ignoring customer needs","Producing goods"],
+    "answer": "Promoting and selling products or services",
+    "explanation": "Marketing involves activities related to advertising, selling, and distributing products or services."
+},
+{
+    "question": "What is a budget?",
+    "options": ["A detailed plan for spending money","A type of loan","A savings account","A tax form"],
+    "answer": "A detailed plan for spending money",
+    "explanation": "A budget is a financial plan that estimates income and expenses for a specific period."
+},
+{
+    "question": "What is a customer?",
+    "options": ["A business competitor","Someone who provides funding","Someone who buys goods or services","A company employee"],
+    "answer": "Someone who buys goods or services",
+    "explanation": "A customer is an individual or business that purchases products or services from a company."
+},
+{
+    "question": "What is a business plan?",
+    "options": ["A list of employees","A document outlining a company's goals and strategies","A tax return","A marketing brochure"],
+    "answer": "A document outlining a company's goals and strategies",
+    "explanation": "A business plan is a formal document detailing a company's objectives, strategies, and how it plans to achieve them."
+},
+{
+    "question": "What is revenue?",
+    "options": ["The cost of goods sold","The total income generated from sales","Expenses minus profit","The company's debt"],
+    "answer": "The total income generated from sales",
+    "explanation": "Revenue is the total amount of money a company receives from selling its goods or services."
+},
+{
+    "question": "What is a competitor?",
+    "options": ["A business that sells similar products or services","A company's biggest customer","A business partner","A government regulator"],
+    "answer": "A business that sells similar products or services",
+    "explanation": "A competitor is a company that operates in the same market and offers similar products or services."
+},
+{
+    "question": "What does 'SME' stand for?",
+    "options": ["Small and Medium Enterprises","Sales and Marketing Experts","Senior Management Executives","Standard Monetary Earnings"],
+    "answer": "Small and Medium Enterprises",
+    "explanation": "SME stands for Small and Medium Enterprises, referring to businesses that maintain modest revenue, assets, or a number of employees."
+},
+{
+    "question": "What is 'supply and demand'?",
+    "options": ["A legal contract","An economic model that determines prices","A marketing strategy","A type of insurance"],
+    "answer": "An economic model that determines prices",
+    "explanation": "Supply and demand is an economic model that explains how the price and quantity of a good are determined in a market."
+},
+{
+    "question": "What is a brand?",
+    "options": ["A type of packaging","A company's logo","A name, term, design, or symbol that identifies a seller's product","A legal document"],
+    "answer": "A name, term, design, or symbol that identifies a seller's product",
+    "explanation": "A brand is a marketing concept that helps people identify a company, product, or individual."
+},
+{
+    "question": "What is customer service?",
+    "options": ["Ignoring customer complaints","Assisting customers before, during, and after a purchase","Only handling returns","Refusing refunds"],
+    "answer": "Assisting customers before, during, and after a purchase",
+    "explanation": "Customer service involves providing assistance and support to customers to ensure their satisfaction."
+},
+{
+    "question": "What is a target market?",
+    "options": ["All potential customers","A specific group of customers a business aims to serve","A competitor's customer base","A random selection of people"],
+    "answer": "A specific group of customers a business aims to serve",
+    "explanation": "A target market is a specific group of consumers at which a company aims its products and services."
+},
+{
+    "question": "What is a product?",
+    "options": ["A type of advertisement","Anything offered to a market to satisfy a want or need","A company's mission statement","A financial report"],
+    "answer": "Anything offered to a market to satisfy a want or need",
+    "explanation": "A product is any item or service that is offered for sale to satisfy a customer's wants or needs."
+},
+{
+    "question": "What is networking?",
+    "options": ["Sleeping during work hours","Building relationships with other professionals","Avoiding social events","Ignoring emails"],
+    "answer": "Building relationships with other professionals",
+    "explanation": "Networking involves building and maintaining relationships with other professionals for mutual benefit."
+},
+{
+    "question": "What is an invoice?",
+    "options": ["A bill for goods or services","A receipt","A marketing flyer","A business card"],
+    "answer": "A bill for goods or services",
+    "explanation": "An invoice is a document that lists the goods or services provided, along with the amount due for payment."
+},
+{
+    "question": "What does 'ROI' stand for?",
+    "options": ["Return of Investment","Rate of Interest","Result of Inquiry","Reason of Income"],
+    "answer": "Return of Investment",
+    "explanation": "ROI stands for Return on Investment, a performance measure used to evaluate the efficiency of an investment."
+},
+{
+    "question": "What is inventory?",
+    "options": ["The amount of debt a company has","The raw materials and finished goods a company holds","A list of employees","A company's cash reserves"],
+    "answer": "The raw materials and finished goods a company holds",
+    "explanation": "Inventory refers to the goods and materials a business holds for the ultimate goal of resale or production."
+},
+{
+    "question": "What is a logo?",
+    "options": ["A type of legal contract","A visual symbol representing a company or brand","A financial statement","A marketing plan"],
+    "answer": "A visual symbol representing a company or brand",
+    "explanation": "A logo is a graphic mark, emblem, or symbol used to aid and promote public identification and recognition of a company, product, brand, or service."
+},
+{
+    "question": "What is profit?",
+    "options": ["Revenue minus expenses","Total revenue","Total expenses","Debt plus expenses"],
+    "answer": "Revenue minus expenses",
+    "explanation": "Profit is the financial benefit realized when revenue exceeds expenses, costs, and taxes."
+},
+{
+    "question": "What is a loss?",
+    "options": ["When revenue is greater than expenses","When expenses are greater than revenue","When revenue equals expenses","When a company breaks even"],
+    "answer": "When expenses are greater than revenue",
+    "explanation": "A loss occurs when a business's expenses exceed its revenues."
+},
+{
+    "question": "What is a mission statement?",
+    "options": ["A company's financial report","A company's long-term goals","A short statement of a company's purpose","A list of employees"],
+    "answer": "A short statement of a company's purpose",
+    "explanation": "A mission statement is a brief description of a company's fundamental purpose, outlining what it wants to accomplish in the larger environment."
+},
+{
+    "question": "What is a vision statement?",
+    "options": ["A statement of desired future state","A list of current employees","A daily schedule","A record of past sales"],
+    "answer": "A statement of desired future state",
+    "explanation": "A vision statement describes the desired future position of the company."
+},
+{
+    "question": "What are ethics in business?",
+    "options": ["Ignoring laws","Following moral principles and values","Cheating customers","Exploiting workers"],
+    "answer": "Following moral principles and values",
+    "explanation": "Business ethics are the moral principles that guide the way a business behaves."
+},
+{
+    "question": "What is a shareholder?",
+    "options": ["A customer","An employee","Someone who owns stock in a company","A government regulator"],
+    "answer": "Someone who owns stock in a company",
+    "explanation": "A shareholder is an individual or institution that legally owns one or more shares of stock in a public or private corporation."
+},
+{
+    "question": "What is a brand ambassador?",
+    "options": ["A company lawyer","Someone who promotes a brand","The company accountant","The delivery driver"],
+    "answer": "Someone who promotes a brand",
+    "explanation": "A brand ambassador is a person who is hired by a company to represent its brand in a positive light."
+},
+{
+    "question": "What is a negotiation?",
+    "options": ["A legal battle","A discussion to reach an agreement","Ignoring the other party","Dictating terms"],
+    "answer": "A discussion to reach an agreement",
+    "explanation": "Negotiation is a dialogue between two or more people or parties intended to reach a beneficial outcome over one or more issues where a conflict exists."
+},
+{
+    "question": "What is a salary?",
+    "options": ["Payment after each sale","A fixed regular payment","Hourly wages","Tips from customers"],
+    "answer": "A fixed regular payment",
+    "explanation": "A salary is a fixed regular payment, typically paid on a monthly or bi-weekly basis."
+},
+{
+    "question": "What is franchising?",
+    "options": ["Buying supplies","Opening multiple locations","Licensing a business model","Creating a new product"],
+    "answer": "Licensing a business model",
+    "explanation": "Franchising involves licensing a business's brand, operating model, and systems to a third party."
+},
+{
+    "question": "What is a startup?",
+    "options": ["A large corporation","A new business venture","A government agency","A non-profit organization"],
+    "answer": "A new business venture",
+    "explanation": "A startup is a newly established business, typically innovative and scalable, seeking to disrupt an existing market."
+}
+]

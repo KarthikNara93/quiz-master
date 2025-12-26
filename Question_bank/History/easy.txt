@@ -1,0 +1,182 @@
+[
+{
+    "question": "What country was Adolf Hitler the leader of?",
+    "options": ["Austria","Germany","Italy","Spain"],
+    "answer": "Germany",
+    "explanation": "Adolf Hitler was the leader of Nazi Germany from 1934 to 1945."
+},
+{
+    "question": "In what year did World War II begin?",
+    "options": ["1935","1939","1941","1945"],
+    "answer": "1939",
+    "explanation": "World War II began in September 1939 with the invasion of Poland."
+},
+{
+    "question": "Who was the first President of the United States?",
+    "options": ["Thomas Jefferson","John Adams","George Washington","Benjamin Franklin"],
+    "answer": "George Washington",
+    "explanation": "George Washington served as the first President of the United States from 1789 to 1797."
+},
+{
+    "question": "Which ancient civilization built the pyramids of Giza?",
+    "options": ["Roman","Greek","Egyptian","Persian"],
+    "answer": "Egyptian",
+    "explanation": "The pyramids of Giza were built by the ancient Egyptians as tombs for pharaohs."
+},
+{
+    "question": "What year did the Titanic sink?",
+    "options": ["1910","1912","1915","1920"],
+    "answer": "1912",
+    "explanation": "The Titanic sank in the North Atlantic Ocean on April 15, 1912."
+},
+{
+    "question": "Who painted the Mona Lisa?",
+    "options": ["Michelangelo","Leonardo da Vinci","Raphael","Donatello"],
+    "answer": "Leonardo da Vinci",
+    "explanation": "The Mona Lisa was painted by Leonardo da Vinci during the Renaissance."
+},
+{
+    "question": "What was the name of the ship that carried the Pilgrims to America?",
+    "options": ["The Nina","The Pinta","The Santa Maria","The Mayflower"],
+    "answer": "The Mayflower",
+    "explanation": "The Mayflower was the ship that transported the Pilgrims from England to America in 1620."
+},
+{
+    "question": "Which country was Marie Antoinette from?",
+    "options": ["England","Spain","Austria","Italy"],
+    "answer": "Austria",
+    "explanation": "Marie Antoinette was born in Austria and became the Queen of France through her marriage to Louis XVI."
+},
+{
+    "question": "What war was fought between the North and South in America?",
+    "options": ["World War I","World War II","Civil War","Revolutionary War"],
+    "answer": "Civil War",
+    "explanation": "The American Civil War was fought between the Union (North) and the Confederacy (South) from 1861 to 1865."
+},
+{
+    "question": "Who invented the telephone?",
+    "options": ["Thomas Edison","Alexander Graham Bell","Nikola Tesla","Guglielmo Marconi"],
+    "answer": "Alexander Graham Bell",
+    "explanation": "Alexander Graham Bell is credited with inventing the telephone in 1876."
+},
+{
+    "question": "Which Roman Emperor legalized Christianity?",
+    "options": ["Nero","Caligula","Constantine","Augustus"],
+    "answer": "Constantine",
+    "explanation": "Emperor Constantine I legalized Christianity in the Roman Empire with the Edict of Milan in 313 AD."
+},
+{
+    "question": "What is the name given to the period of rebirth of art and literature in Europe?",
+    "options": ["Enlightenment","Renaissance","Reformation","Industrial Revolution"],
+    "answer": "Renaissance",
+    "explanation": "The Renaissance was a period in European history marking the transition from the Middle Ages to modernity and covering the 14th to 17th centuries, characterized by a revival of interest in classical art and literature."
+},
+{
+    "question": "Who was the leader of the Soviet Union during World War II?",
+    "options": ["Vladimir Lenin","Leon Trotsky","Joseph Stalin","Nikita Khrushchev"],
+    "answer": "Joseph Stalin",
+    "explanation": "Joseph Stalin was the leader of the Soviet Union during World War II."
+},
+{
+    "question": "Which country gifted the Statue of Liberty to the United States?",
+    "options": ["England","France","Spain","Italy"],
+    "answer": "France",
+    "explanation": "France gifted the Statue of Liberty to the United States in 1886 as a symbol of friendship."
+},
+{
+    "question": "What was the name of the first permanent English settlement in North America?",
+    "options": ["Plymouth","Jamestown","Roanoke","Boston"],
+    "answer": "Jamestown",
+    "explanation": "Jamestown, founded in 1607, was the first permanent English settlement in North America."
+},
+{
+    "question": "Who was the first woman to fly solo across the Atlantic Ocean?",
+    "options": ["Amelia Earhart","Bessie Coleman","Harriet Quimby","Ruth Elder"],
+    "answer": "Amelia Earhart",
+    "explanation": "Amelia Earhart was the first woman to fly solo across the Atlantic Ocean in 1932."
+},
+{
+    "question": "In what year did the French Revolution begin?",
+    "options": ["1776","1789","1812","1848"],
+    "answer": "1789",
+    "explanation": "The French Revolution began in 1789 with the storming of the Bastille."
+},
+{
+    "question": "What country was Mahatma Gandhi from?",
+    "options": ["Pakistan","India","Sri Lanka","Bangladesh"],
+    "answer": "India",
+    "explanation": "Mahatma Gandhi was from India and was a leader of the Indian independence movement."
+},
+{
+    "question": "What was the Cold War?",
+    "options": ["War between France and England","War between USA and Mexico","War between USA and Canada","A period of geopolitical tension between the United States and the Soviet Union"],
+    "answer": "A period of geopolitical tension between the United States and the Soviet Union",
+    "explanation": "The Cold War was a period of geopolitical tension between the United States and the Soviet Union and their respective allies, the Western Bloc and the Eastern Bloc, which began following World War II."
+},
+{
+    "question": "Who wrote 'Romeo and Juliet'?",
+    "options": ["Charles Dickens","Jane Austen","William Shakespeare","Mark Twain"],
+    "answer": "William Shakespeare",
+    "explanation": "William Shakespeare wrote 'Romeo and Juliet'."
+},
+{
+    "question": "What empire was overthrown in the Russian Revolution?",
+    "options": ["Austro-Hungarian Empire","Ottoman Empire","Russian Empire","British Empire"],
+    "answer": "Russian Empire",
+    "explanation": "The Russian Revolution overthrew the Russian Empire and led to the establishment of the Soviet Union."
+},
+{
+    "question": "Which event is considered the start of the American Revolutionary War?",
+    "options": ["Boston Tea Party","Signing of the Declaration of Independence","Battle of Bunker Hill","Battles of Lexington and Concord"],
+    "answer": "Battles of Lexington and Concord",
+    "explanation": "The Battles of Lexington and Concord in 1775 are considered the start of the American Revolutionary War."
+},
+{
+    "question": "What was the name of the route used to transport enslaved Africans to the Americas?",
+    "options": ["The Silk Road","The Oregon Trail","The Middle Passage","The Underground Railroad"],
+    "answer": "The Middle Passage",
+    "explanation": "The Middle Passage was the part of the trade where Africans, densely packed onto ships, were transported across the Atlantic to the Americas."
+},
+{
+    "question": "Who is known as the 'Father of Medicine'?",
+    "options": ["Aristotle","Hippocrates","Galen","Plato"],
+    "answer": "Hippocrates",
+    "explanation": "Hippocrates is considered the 'Father of Medicine' for his lasting contributions to the field."
+},
+{
+    "question": "Which country was divided by the Berlin Wall?",
+    "options": ["Austria","Poland","Germany","Czechoslovakia"],
+    "answer": "Germany",
+    "explanation": "The Berlin Wall divided East and West Germany from 1961 to 1989."
+},
+{
+    "question": "What was the name of the period in the 1920s known for its jazz music and cultural changes?",
+    "options": ["The Gilded Age","The Roaring Twenties","The Great Depression","The Victorian Era"],
+    "answer": "The Roaring Twenties",
+    "explanation": "The 1920s were known as the Roaring Twenties, a period of economic prosperity and cultural change, including the rise of jazz music."
+},
+{
+    "question": "Who developed the theory of relativity?",
+    "options": ["Isaac Newton","Albert Einstein","Stephen Hawking","Galileo Galilei"],
+    "answer": "Albert Einstein",
+    "explanation": "Albert Einstein developed the theory of relativity."
+},
+{
+    "question": "Which U.S. president made the Louisiana Purchase?",
+    "options": ["George Washington","Thomas Jefferson","James Madison","John Adams"],
+    "answer": "Thomas Jefferson",
+    "explanation": "Thomas Jefferson, as the third President of the United States, oversaw the Louisiana Purchase in 1803."
+},
+{
+    "question": "What event triggered World War I?",
+    "options": ["Sinking of the Lusitania","Attack on Pearl Harbor","Assassination of Archduke Franz Ferdinand","Invasion of Poland"],
+    "answer": "Assassination of Archduke Franz Ferdinand",
+    "explanation": "The assassination of Archduke Franz Ferdinand of Austria-Hungary was the immediate trigger for World War I."
+},
+{
+    "question": "Who was the first man to walk on the moon?",
+    "options": ["Buzz Aldrin","Yuri Gagarin","Neil Armstrong","Alan Shepard"],
+    "answer": "Neil Armstrong",
+    "explanation": "Neil Armstrong was the first man to walk on the moon in 1969 during the Apollo 11 mission."
+}
+]

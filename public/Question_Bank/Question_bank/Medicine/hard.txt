@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which of the following is the MOST accurate method for determining gestational age in the first trimester?",
+    "options": ["Last menstrual period","Fundal height measurement","Serum hCG levels","Crown-rump length via ultrasound"],
+    "answer": "Crown-rump length via ultrasound",
+    "explanation": "Crown-rump length (CRL) measurement via ultrasound is the most accurate method for determining gestational age in the first trimester, with an accuracy of +/- 3-5 days. LMP can be unreliable, fundal height is not applicable in the first trimester, and hCG levels are variable."
+},
+{
+    "question": "A patient presents with fatigue, weight gain, constipation, and cold intolerance. Lab results show elevated TSH and low free T4. Which of the following antibodies is MOST likely to be elevated in this patient?",
+    "options": ["Anti-thyroglobulin antibodies","Anti-TSH receptor antibodies","Anti-smooth muscle antibodies","Anti-parietal cell antibodies"],
+    "answer": "Anti-thyroglobulin antibodies",
+    "explanation": "The patient's symptoms and lab results are indicative of hypothyroidism, most likely Hashimoto's thyroiditis, an autoimmune disorder. Anti-thyroglobulin antibodies are commonly elevated in Hashimoto's thyroiditis."
+},
+{
+    "question": "Which of the following mechanisms is MOST directly responsible for the development of ascites in a patient with cirrhosis?",
+    "options": ["Increased hepatic lymphatic flow","Decreased oncotic pressure due to hypoalbuminemia","Increased renal sodium retention","Portal hypertension"],
+    "answer": "Portal hypertension",
+    "explanation": "Portal hypertension is the key mechanism. While hypoalbuminemia and sodium retention contribute, the increased hydrostatic pressure within the portal system is the primary driver of fluid transudation into the peritoneal cavity."
+},
+{
+    "question": "A patient with a history of ulcerative colitis develops sudden-onset severe abdominal pain, fever, and tachycardia. Abdominal X-ray reveals colonic dilation. Which of the following is the MOST likely diagnosis?",
+    "options": ["Toxic megacolon","Appendicitis","Perforated diverticulitis","Small bowel obstruction"],
+    "answer": "Toxic megacolon",
+    "explanation": "The patient's history of ulcerative colitis, coupled with the acute onset of severe symptoms and colonic dilation on X-ray, strongly suggests toxic megacolon, a severe complication of inflammatory bowel disease."
+},
+{
+    "question": "Which of the following medications is MOST likely to cause drug-induced lupus erythematosus?",
+    "options": ["Amlodipine","Hydralazine","Lisinopril","Metformin"],
+    "answer": "Hydralazine",
+    "explanation": "Hydralazine is a known cause of drug-induced lupus erythematosus. Other medications like procainamide and isoniazid are also common causes. Amlodipine, Lisinopril and Metformin are not typically associated with drug induced lupus."
+},
+{
+    "question": "A 60-year-old male with a long history of smoking presents with hemoptysis and weight loss. Chest CT reveals a mass in the right hilum. Bronchoscopy reveals poorly differentiated cells with neuroendocrine markers. Which of the following is the MOST likely diagnosis?",
+    "options": ["Adenocarcinoma","Small cell lung carcinoma","Squamous cell carcinoma","Large cell carcinoma"],
+    "answer": "Small cell lung carcinoma",
+    "explanation": "The combination of smoking history, hilar mass, hemoptysis, and neuroendocrine markers strongly suggests small cell lung carcinoma. This type of lung cancer is often centrally located and aggressive."
+},
+{
+    "question": "Which of the following is the MOST sensitive and specific test for diagnosing acute primary HIV infection?",
+    "options": ["ELISA antibody test","Western blot assay","HIV-1 RNA viral load","CD4+ T cell count"],
+    "answer": "HIV-1 RNA viral load",
+    "explanation": "HIV-1 RNA viral load testing can detect the virus very early in the infection, before antibodies develop, making it the most sensitive and specific test for acute primary HIV infection. Antibody tests take longer to become positive."
+},
+{
+    "question": "A patient presents with progressive muscle weakness, fatigue, and dysphagia. EMG reveals decremental response on repetitive nerve stimulation. Which of the following autoantibodies is MOST likely to be detected?",
+    "options": ["Anti-acetylcholine receptor antibodies","Anti-MuSK antibodies","Anti-VGCC antibodies","Anti-Hu antibodies"],
+    "answer": "Anti-acetylcholine receptor antibodies",
+    "explanation": "The clinical presentation and EMG findings are highly suggestive of myasthenia gravis. Anti-acetylcholine receptor antibodies are the most common autoantibodies found in myasthenia gravis."
+},
+{
+    "question": "Which of the following is the MOST common cause of congenital hypothyroidism worldwide?",
+    "options": ["Iodine deficiency","Thyroid dysgenesis","Hashimoto's thyroiditis","Pituitary adenoma"],
+    "answer": "Thyroid dysgenesis",
+    "explanation": "Worldwide, the most common cause of congenital hypothyroidism is thyroid dysgenesis (abnormal development of the thyroid gland), which includes agenesis, hypoplasia, or ectopia. Iodine deficiency is also a significant cause, but thyroid dysgenesis is more prevalent globally."
+},
+{
+    "question": "A patient with end-stage renal disease is receiving hemodialysis. He develops pericarditis. Which of the following is the MOST appropriate initial treatment?",
+    "options": ["Nonsteroidal anti-inflammatory drugs (NSAIDs)","Colchicine","Increased intensity of hemodialysis","Corticosteroids"],
+    "answer": "Increased intensity of hemodialysis",
+    "explanation": "In patients with end-stage renal disease, pericarditis is often uremic in origin. The initial treatment should be to increase the intensity of hemodialysis to remove uremic toxins. Other treatments may be considered if this is not effective."
+},
+{
+    "question": "Which of the following is the MOST common cause of nephrotic syndrome in adults?",
+    "options": ["Focal segmental glomerulosclerosis","Membranous nephropathy","Minimal change disease","IgA nephropathy"],
+    "answer": "Membranous nephropathy",
+    "explanation": "Membranous nephropathy is the most common cause of nephrotic syndrome in adults. Focal segmental glomerulosclerosis is also common, but less frequent than membranous nephropathy in adults. Minimal change disease is more common in children."
+},
+{
+    "question": "A patient with diabetes mellitus develops persistent albuminuria and declining glomerular filtration rate. Which of the following medications is MOST effective in slowing the progression of diabetic nephropathy?",
+    "options": ["Atenolol","Amlodipine","Lisinopril","Hydrochlorothiazide"],
+    "answer": "Lisinopril",
+    "explanation": "Angiotensin-converting enzyme (ACE) inhibitors, such as Lisinopril, are the most effective medications in slowing the progression of diabetic nephropathy. They reduce proteinuria and protect kidney function."
+},
+{
+    "question": "Which of the following is the MOST likely cause of a transudative pleural effusion?",
+    "options": ["Pneumonia","Pulmonary embolism","Congestive heart failure","Malignancy"],
+    "answer": "Congestive heart failure",
+    "explanation": "Transudative pleural effusions are typically caused by systemic factors that alter hydrostatic or oncotic pressures. Congestive heart failure is a common cause of transudative effusions due to increased hydrostatic pressure in the pulmonary capillaries."
+},
+{
+    "question": "A patient presents with fever, cough, and pleuritic chest pain. Sputum Gram stain shows gram-positive cocci in clusters. Which of the following is the MOST likely causative organism?",
+    "options": ["Streptococcus pneumoniae","Haemophilus influenzae","Staphylococcus aureus","Klebsiella pneumoniae"],
+    "answer": "Staphylococcus aureus",
+    "explanation": "Gram-positive cocci in clusters on sputum Gram stain are characteristic of Staphylococcus aureus. While Streptococcus pneumoniae is a common cause of pneumonia, it typically appears as gram-positive diplococci."
+},
+{
+    "question": "Which of the following is the MOST common cause of secondary hypertension?",
+    "options": ["Primary aldosteronism","Renovascular disease","Obstructive sleep apnea","Pheochromocytoma"],
+    "answer": "Primary aldosteronism",
+    "explanation": "Primary aldosteronism is the most common identifiable cause of secondary hypertension. This condition leads to increased sodium retention and potassium excretion, resulting in elevated blood pressure."
+},
+{
+    "question": "A patient with rheumatoid arthritis is treated with methotrexate. Which of the following supplements is MOST important to prescribe concurrently to reduce the risk of methotrexate toxicity?",
+    "options": ["Vitamin B12","Folic acid","Vitamin D","Calcium"],
+    "answer": "Folic acid",
+    "explanation": "Folic acid supplementation is essential when using methotrexate to reduce the risk of methotrexate toxicity, such as mucositis, liver damage, and bone marrow suppression. Methotrexate inhibits folate metabolism."
+},
+{
+    "question": "Which of the following cardiac biomarkers is the MOST specific for myocardial injury?",
+    "options": ["Creatine kinase-MB (CK-MB)","Myoglobin","Troponin I","Lactate dehydrogenase (LDH)"],
+    "answer": "Troponin I",
+    "explanation": "Troponin I is the most specific cardiac biomarker for myocardial injury. While CK-MB can be elevated in cardiac events, it can also be elevated in skeletal muscle injury. Troponin I is highly specific to cardiac tissue."
+},
+{
+    "question": "A patient develops angioedema after starting an ACE inhibitor. Which of the following mediators is MOST likely responsible for this reaction?",
+    "options": ["Histamine","Bradykinin","Complement C3a","Prostaglandins"],
+    "answer": "Bradykinin",
+    "explanation": "ACE inhibitors prevent the breakdown of bradykinin. Increased bradykinin levels can lead to angioedema by increasing vascular permeability."
+},
+{
+    "question": "Which of the following is the MOST common cause of hypercalcemia in the outpatient setting?",
+    "options": ["Primary hyperparathyroidism","Malignancy","Vitamin D toxicity","Thiazide diuretics"],
+    "answer": "Primary hyperparathyroidism",
+    "explanation": "Primary hyperparathyroidism is the most common cause of hypercalcemia in the outpatient setting. It is characterized by excessive secretion of parathyroid hormone, leading to increased calcium levels."
+},
+{
+    "question": "A patient with known Crohn's disease presents with fatigue and pallor. Laboratory results reveal microcytic anemia. Which of the following is the MOST likely cause of the anemia?",
+    "options": ["Iron deficiency","Vitamin B12 deficiency","Folate deficiency","Anemia of chronic disease"],
+    "answer": "Iron deficiency",
+    "explanation": "In patients with Crohn's disease, iron deficiency is a common cause of microcytic anemia due to impaired absorption in the inflamed small intestine. Chronic inflammation can also contribute, but iron deficiency is more likely with microcytic anemia."
+},
+{
+    "question": "Which of the following is the MOST appropriate initial treatment for a patient with acute angle-closure glaucoma?",
+    "options": ["Topical corticosteroids","Topical beta-blockers","Intravenous mannitol","Oral acetazolamide"],
+    "answer": "Intravenous mannitol",
+    "explanation": "Intravenous mannitol is used to rapidly lower intraocular pressure in acute angle-closure glaucoma. Topical medications are often used as adjuncts but are not sufficient as initial therapy."
+},
+{
+    "question": "A patient presents with a pruritic rash characterized by tense vesicles and bullae on an erythematous base. Direct immunofluorescence shows linear deposition of IgG along the basement membrane. Which of the following is the MOST likely diagnosis?",
+    "options": ["Bullous pemphigoid","Pemphigus vulgaris","Dermatitis herpetiformis","Erythema multiforme"],
+    "answer": "Bullous pemphigoid",
+    "explanation": "The clinical presentation of tense bullae and linear IgG deposition along the basement membrane is characteristic of bullous pemphigoid. Pemphigus vulgaris shows intercellular IgG deposition."
+},
+{
+    "question": "Which of the following is the MOST common cause of community-acquired pneumonia in adults?",
+    "options": ["Streptococcus pneumoniae","Mycoplasma pneumoniae","Haemophilus influenzae","Chlamydophila pneumoniae"],
+    "answer": "Streptococcus pneumoniae",
+    "explanation": "Streptococcus pneumoniae (pneumococcus) is the most common cause of community-acquired pneumonia in adults."
+},
+{
+    "question": "A patient presents with acute onset of severe headache, neck stiffness, and fever. Lumbar puncture reveals cloudy cerebrospinal fluid, elevated protein, and decreased glucose. Gram stain shows gram-negative diplococci. Which of the following is the MOST likely causative organism?",
+    "options": ["Streptococcus pneumoniae","Neisseria meningitidis","Haemophilus influenzae","Listeria monocytogenes"],
+    "answer": "Neisseria meningitidis",
+    "explanation": "The presentation is classic for bacterial meningitis. Gram-negative diplococci in cerebrospinal fluid strongly suggests Neisseria meningitidis as the causative organism."
+},
+{
+    "question": "Which of the following is the MOST common cause of sensorineural hearing loss?",
+    "options": ["Ototoxicity","Presbycusis","Meniere's disease","Acoustic neuroma"],
+    "answer": "Presbycusis",
+    "explanation": "Presbycusis, or age-related hearing loss, is the most common cause of sensorineural hearing loss. It typically affects higher frequencies."
+},
+{
+    "question": "A patient with a history of intravenous drug use presents with fever and a new heart murmur. Blood cultures are positive for Staphylococcus aureus. Transthoracic echocardiogram reveals a vegetation on the tricuspid valve. Which of the following is the MOST likely diagnosis?",
+    "options": ["Left-sided endocarditis","Right-sided endocarditis","Pericarditis","Myocarditis"],
+    "answer": "Right-sided endocarditis",
+    "explanation": "In intravenous drug users, Staphylococcus aureus endocarditis is most commonly located on the tricuspid valve, which is on the right side of the heart."
+},
+{
+    "question": "Which of the following is the MOST common inherited cause of hypercoagulability?",
+    "options": ["Factor V Leiden mutation","Prothrombin G20210A mutation","Antithrombin deficiency","Protein C deficiency"],
+    "answer": "Factor V Leiden mutation",
+    "explanation": "Factor V Leiden mutation is the most common inherited cause of hypercoagulability. It leads to resistance to activated protein C, impairing the anticoagulant pathway."
+},
+{
+    "question": "A patient is diagnosed with atrial fibrillation and has a CHA2DS2-VASc score of 3. Which of the following is the MOST appropriate long-term anticoagulation strategy?",
+    "options": ["Aspirin alone","Clopidogrel alone","Warfarin","Direct oral anticoagulant (DOAC)"],
+    "answer": "Direct oral anticoagulant (DOAC)",
+    "explanation": "With a CHA2DS2-VASc score of 3, the patient has a significant risk of stroke and requires anticoagulation. Direct oral anticoagulants (DOACs) are generally preferred over warfarin due to their ease of use and lower risk of intracranial hemorrhage."
+},
+{
+    "question": "Which of the following is the MOST common presenting symptom of multiple myeloma?",
+    "options": ["Bone pain","Fatigue","Weight loss","Recurrent infections"],
+    "answer": "Bone pain",
+    "explanation": "Bone pain, particularly in the back and ribs, is the most common presenting symptom of multiple myeloma due to lytic bone lesions."
+},
+{
+    "question": "A patient presents with proximal muscle weakness and elevated creatine kinase. Muscle biopsy reveals endomysial inflammation and perifascicular atrophy. Which of the following is the MOST likely diagnosis?",
+    "options": ["Dermatomyositis","Polymyositis","Inclusion body myositis","Muscular dystrophy"],
+    "answer": "Polymyositis",
+    "explanation": "The presentation of proximal muscle weakness, elevated creatine kinase, and muscle biopsy findings of endomysial inflammation and perifascicular atrophy are characteristic of polymyositis. Dermatomyositis involves perimysial inflammation."
+}
+]

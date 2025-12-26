@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the study of knowledge called?",
+    "options": ["Metaphysics","Epistemology","Ethics","Aesthetics"],
+    "answer": "Epistemology",
+    "explanation": "Epistemology is the branch of philosophy concerned with the nature and scope of knowledge."
+},
+{
+    "question": "Which branch of philosophy deals with moral principles?",
+    "options": ["Logic","Ethics","Metaphysics","Politics"],
+    "answer": "Ethics",
+    "explanation": "Ethics explores concepts of right and wrong, good and bad."
+},
+{
+    "question": "What is the study of the nature of reality?",
+    "options": ["Epistemology","Metaphysics","Aesthetics","Logic"],
+    "answer": "Metaphysics",
+    "explanation": "Metaphysics investigates fundamental questions about existence and reality."
+},
+{
+    "question": "The branch of philosophy dealing with beauty and art is called:",
+    "options": ["Epistemology","Ethics","Aesthetics","Logic"],
+    "answer": "Aesthetics",
+    "explanation": "Aesthetics explores the nature of beauty, art, and taste."
+},
+{
+    "question": "What is a statement that is always true called?",
+    "options": ["Contradiction","Paradox","Tautology","Fallacy"],
+    "answer": "Tautology",
+    "explanation": "A tautology is a statement that is true by its logical form alone."
+},
+{
+    "question": "Who famously said, 'I think, therefore I am'?",
+    "options": ["Plato","Aristotle","Descartes","Socrates"],
+    "answer": "Descartes",
+    "explanation": "René Descartes, a French philosopher, articulated this famous statement."
+},
+{
+    "question": "What is the term for a belief that is accepted without proof?",
+    "options": ["Axiom","Hypothesis","Theorem","Theory"],
+    "answer": "Axiom",
+    "explanation": "An axiom is a statement that is taken to be true as a basis for reasoning."
+},
+{
+    "question": "What is the opposite of altruism?",
+    "options": ["Egoism","Hedonism","Stoicism","Utilitarianism"],
+    "answer": "Egoism",
+    "explanation": "Egoism is acting in one's own self-interest, the opposite of altruism."
+},
+{
+    "question": "What is the study of correct reasoning?",
+    "options": ["Metaphysics","Ethics","Logic","Aesthetics"],
+    "answer": "Logic",
+    "explanation": "Logic is concerned with the principles of valid inference and demonstration."
+},
+{
+    "question": "What is the belief that all events are predetermined called?",
+    "options": ["Determinism","Fatalism","Existentialism","Idealism"],
+    "answer": "Determinism",
+    "explanation": "Determinism is the view that all events are causally determined by prior events."
+},
+{
+    "question": "The concept of 'tabula rasa' is often associated with which philosopher?",
+    "options": ["John Locke","Immanuel Kant","David Hume","Plato"],
+    "answer": "John Locke",
+    "explanation": "John Locke argued that the mind is a 'blank slate' at birth."
+},
+{
+    "question": "What is the philosophical study of government and the state?",
+    "options": ["Ethics","Politics","Metaphysics","Epistemology"],
+    "answer": "Politics",
+    "explanation": "Political philosophy examines topics such as justice, rights, and the legitimacy of government."
+},
+{
+    "question": "What is the name for a false argument that appears to be true?",
+    "options": ["Paradox","Fallacy","Dilemma","Syllogism"],
+    "answer": "Fallacy",
+    "explanation": "A fallacy is an error in reasoning that makes an argument invalid."
+},
+{
+    "question": "What is the pursuit of pleasure as the highest good?",
+    "options": ["Stoicism","Hedonism","Cynicism","Altruism"],
+    "answer": "Hedonism",
+    "explanation": "Hedonism is the ethical theory that pleasure is the ultimate good and proper aim of human life."
+},
+{
+    "question": "Which philosopher is known for his concept of the 'categorical imperative'?",
+    "options": ["John Stuart Mill","Immanuel Kant","Friedrich Nietzsche","Socrates"],
+    "answer": "Immanuel Kant",
+    "explanation": "Immanuel Kant formulated the categorical imperative as a supreme principle of morality."
+},
+{
+    "question": "What is the belief that only one god exists?",
+    "options": ["Polytheism","Monotheism","Atheism","Agnosticism"],
+    "answer": "Monotheism",
+    "explanation": "Monotheism is the belief in the existence of only one god."
+},
+{
+    "question": "The 'Allegory of the Cave' is a famous concept from which philosopher?",
+    "options": ["Aristotle","Plato","Socrates","Epicurus"],
+    "answer": "Plato",
+    "explanation": "Plato used the Allegory of the Cave to illustrate the difference between appearance and reality."
+},
+{
+    "question": "What is the philosophical position that knowledge comes primarily from sensory experience?",
+    "options": ["Rationalism","Empiricism","Idealism","Existentialism"],
+    "answer": "Empiricism",
+    "explanation": "Empiricism emphasizes the role of experience and evidence in forming knowledge."
+},
+{
+    "question": "What is the belief that there is no god?",
+    "options": ["Atheism","Agnosticism","Theism","Deism"],
+    "answer": "Atheism",
+    "explanation": "Atheism is the disbelief in the existence of deities."
+},
+{
+    "question": "Which ethical theory focuses on the greatest good for the greatest number?",
+    "options": ["Deontology","Virtue Ethics","Utilitarianism","Egoism"],
+    "answer": "Utilitarianism",
+    "explanation": "Utilitarianism promotes actions that maximize happiness and well-being for the majority."
+},
+{
+    "question": "What is the term for a self-evident truth?",
+    "options": ["Hypothesis","Axiom","Theorem","Corollary"],
+    "answer": "Axiom",
+    "explanation": "An axiom is a statement that is considered to be self-evidently true and serves as a starting point for reasoning."
+},
+{
+    "question": "What is the study of being?",
+    "options": ["Epistemology","Ontology","Axiology","Cosmology"],
+    "answer": "Ontology",
+    "explanation": "Ontology is a branch of metaphysics dealing with the nature of being."
+},
+{
+    "question": "Which philosopher developed the concept of the 'social contract'?",
+    "options": ["Aristotle","Plato","Jean-Jacques Rousseau","Socrates"],
+    "answer": "Jean-Jacques Rousseau",
+    "explanation": "Jean-Jacques Rousseau is famous for his theory of the social contract, which addresses the questions of the origin of society and the legitimacy of the authority of the state over the individual."
+},
+{
+    "question": "What is the term for the study of values?",
+    "options": ["Ethics","Axiology","Epistemology","Ontology"],
+    "answer": "Axiology",
+    "explanation": "Axiology is the philosophical study of value. It includes ethics and aesthetics."
+},
+{
+    "question": "The philosophical view that denies the possibility of certain knowledge is called:",
+    "options": ["Skepticism","Rationalism","Empiricism","Idealism"],
+    "answer": "Skepticism",
+    "explanation": "Skepticism questions the possibility of attaining certain knowledge."
+},
+{
+    "question": "What is the idea that knowledge is primarily innate?",
+    "options": ["Empiricism","Rationalism","Existentialism","Pragmatism"],
+    "answer": "Rationalism",
+    "explanation": "Rationalism emphasizes the role of reason as the primary source of knowledge."
+},
+{
+    "question": "What is the philosophical school emphasizing the importance of lived experience and individual freedom?",
+    "options": ["Stoicism","Existentialism","Hedonism","Cynicism"],
+    "answer": "Existentialism",
+    "explanation": "Existentialism emphasizes individual existence, freedom, and choice."
+},
+{
+    "question": "What is the study of the universe's origin and structure?",
+    "options": ["Cosmology","Theology","Anthropology","Eschatology"],
+    "answer": "Cosmology",
+    "explanation": "Cosmology explores the origin, evolution, and structure of the universe."
+},
+{
+    "question": "Which philosopher is known for his concept of 'forms'?",
+    "options": ["Aristotle","Plato","Socrates","Epicurus"],
+    "answer": "Plato",
+    "explanation": "Plato's Theory of Forms asserts that non-material abstract forms (or ideas), and not the material world of change known to us through sensation, possess the highest and most fundamental kind of reality."
+},
+{
+    "question": "What is the belief in multiple gods?",
+    "options": ["Monotheism","Polytheism","Atheism","Agnosticism"],
+    "answer": "Polytheism",
+    "explanation": "Polytheism is the belief in or worship of more than one god."
+}
+]

@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the term for a legal document that outlines a person's wishes regarding their assets after death?",
+    "options": ["Contract","Will","Deed","Mortgage"],
+    "answer": "Will",
+    "explanation": "A will is a legal document that specifies how a person's assets and property should be distributed after their death."
+},
+{
+    "question": "Which of the following is considered a basic human right?",
+    "options": ["Right to drive","Right to free speech","Right to own a pet","Right to unlimited wealth"],
+    "answer": "Right to free speech",
+    "explanation": "The right to free speech is a fundamental human right recognized in many international declarations and constitutions."
+},
+{
+    "question": "What is the role of a judge in a court of law?",
+    "options": ["To prosecute the defendant","To defend the defendant","To interpret the law and oversee proceedings","To write the laws"],
+    "answer": "To interpret the law and oversee proceedings",
+    "explanation": "A judge's role is to ensure fairness, interpret the law, and oversee the legal proceedings in a courtroom."
+},
+{
+    "question": "What is the term for unlawfully entering a building with the intent to commit a crime?",
+    "options": ["Trespassing","Burglary","Vandalism","Arson"],
+    "answer": "Burglary",
+    "explanation": "Burglary specifically involves unlawful entry into a structure with the intent to commit a crime inside."
+},
+{
+    "question": "What is the purpose of a contract?",
+    "options": ["To create a social gathering","To establish legally binding agreements","To write a story","To design a building"],
+    "answer": "To establish legally binding agreements",
+    "explanation": "A contract creates obligations that are enforceable by law. If one party breaches the contract, the other party can seek legal remedies."
+},
+{
+    "question": "What is the standard of proof required in a criminal trial?",
+    "options": ["Balance of probabilities","Beyond a reasonable doubt","Preponderance of the evidence","Clear and convincing evidence"],
+    "answer": "Beyond a reasonable doubt",
+    "explanation": "In a criminal trial, the prosecution must prove the defendant's guilt beyond a reasonable doubt, meaning there should be no other logical explanation based on the facts."
+},
+{
+    "question": "What is the term for taking something that doesn't belong to you without permission?",
+    "options": ["Borrowing","Theft","Gifting","Sharing"],
+    "answer": "Theft",
+    "explanation": "Theft is the act of taking someone else's property without their consent and with the intent to permanently deprive them of it."
+},
+{
+    "question": "What is the legal age to vote in most countries?",
+    "options": ["16","18","21","25"],
+    "answer": "18",
+    "explanation": "The legal voting age in most countries is 18 years old."
+},
+{
+    "question": "What is the difference between a misdemeanor and a felony?",
+    "options": ["Misdemeanors are more serious than felonies","Felonies are more serious than misdemeanors","They are the same thing","Misdemeanors involve violence, felonies don't"],
+    "answer": "Felonies are more serious than misdemeanors",
+    "explanation": "Felonies are generally considered more serious crimes and carry harsher penalties than misdemeanors."
+},
+{
+    "question": "What is the name of the legal process for ending a marriage?",
+    "options": ["Separation","Divorce","Annulment","Dissolution"],
+    "answer": "Divorce",
+    "explanation": "Divorce is the legal process of terminating a marriage."
+},
+{
+    "question": "What does 'pleading the Fifth' mean in a legal context?",
+    "options": ["Pleading guilty","Remaining silent to avoid self-incrimination","Requesting a lawyer","Demanding a jury trial"],
+    "answer": "Remaining silent to avoid self-incrimination",
+    "explanation": "Pleading the Fifth refers to invoking the Fifth Amendment of the U.S. Constitution, which protects individuals from being forced to incriminate themselves."
+},
+{
+    "question": "What is a 'tort' in law?",
+    "options": ["A type of dessert","A civil wrong","A criminal offense","A type of tax"],
+    "answer": "A civil wrong",
+    "explanation": "A tort is a civil wrong that causes someone else to suffer loss or harm resulting in legal liability for the person who commits the tortious act."
+},
+{
+    "question": "What is the purpose of copyright law?",
+    "options": ["To protect inventions","To protect trademarks","To protect authors' original works","To protect property rights"],
+    "answer": "To protect authors' original works",
+    "explanation": "Copyright law protects the rights of authors and creators of original works, such as books, music, and artwork."
+},
+{
+    "question": "What is a 'subpoena'?",
+    "options": ["A type of sandwich","A court order to appear in court","A type of musical instrument","A type of flower"],
+    "answer": "A court order to appear in court",
+    "explanation": "A subpoena is a legal document that requires a person to appear in court to testify or produce evidence."
+},
+{
+    "question": "What is 'hearsay' in legal terms?",
+    "options": ["Direct evidence","Secondhand information","Circumstantial evidence","Expert testimony"],
+    "answer": "Secondhand information",
+    "explanation": "Hearsay is typically defined as an out-of-court statement offered in court to prove the truth of the matter asserted, and it's often inadmissible as evidence."
+},
+{
+    "question": "What does 'due process' refer to?",
+    "options": ["A fast trial","Fair treatment through the normal judicial system","A secret trial","A trial without a jury"],
+    "answer": "Fair treatment through the normal judicial system",
+    "explanation": "Due process ensures that individuals are treated fairly and justly within the legal system."
+},
+{
+    "question": "What is a 'lease'?",
+    "options": ["A type of exercise","An agreement to rent property","A type of bird","A legal form of protest"],
+    "answer": "An agreement to rent property",
+    "explanation": "A lease is a contract between a landlord and a tenant that outlines the terms and conditions for renting a property."
+},
+{
+    "question": "What is the role of a prosecutor?",
+    "options": ["To defend the accused","To present the case against the accused","To judge the case","To write the laws"],
+    "answer": "To present the case against the accused",
+    "explanation": "A prosecutor is a lawyer who represents the government and presents the case against a defendant in a criminal trial."
+},
+{
+    "question": "What is 'assault'?",
+    "options": ["Physical harm","Threat of physical harm","Murder","Kidnapping"],
+    "answer": "Threat of physical harm",
+    "explanation": "Assault is the threat of physical harm that causes a reasonable fear of imminent danger. Battery is the actual physical harm."
+},
+{
+    "question": "What is 'defamation'?",
+    "options": ["Damage to property","Damage to reputation","Physical injury","Emotional distress"],
+    "answer": "Damage to reputation",
+    "explanation": "Defamation is the act of harming someone's reputation through false and malicious statements."
+},
+{
+    "question": "What is a 'verdict'?",
+    "options": ["The judge's opening statement","The jury's decision","The prosecutor's closing argument","The defendant's alibi"],
+    "answer": "The jury's decision",
+    "explanation": "A verdict is the formal decision or finding made by a jury in a trial."
+},
+{
+    "question": "What is 'negligence'?",
+    "options": ["Intentional harm","Carelessness causing harm","A lawful action","An accident"],
+    "answer": "Carelessness causing harm",
+    "explanation": "Negligence is a failure to exercise the standard of care that a reasonably prudent person would have exercised in a similar situation."
+},
+{
+    "question": "What is 'probate'?",
+    "options": ["A type of tax","The legal process of distributing an estate","A type of loan","A government program"],
+    "answer": "The legal process of distributing an estate",
+    "explanation": "Probate is the legal process of administering and distributing a deceased person's estate."
+},
+{
+    "question": "What is 'mediation'?",
+    "options": ["A formal court trial","A method of alternative dispute resolution","A type of medication","A political debate"],
+    "answer": "A method of alternative dispute resolution",
+    "explanation": "Mediation is a process where a neutral third party helps disputing parties reach a mutually agreeable resolution."
+},
+{
+    "question": "What is 'arbitration'?",
+    "options": ["A court proceeding","A type of investment","A form of alternative dispute resolution","A type of protest"],
+    "answer": "A form of alternative dispute resolution",
+    "explanation": "Arbitration is a form of alternative dispute resolution where a neutral third party makes a binding decision."
+},
+{
+    "question": "What is 'intellectual property'?",
+    "options": ["Real estate","Physical possessions","Creations of the mind","Financial assets"],
+    "answer": "Creations of the mind",
+    "explanation": "Intellectual property refers to creations of the mind, such as inventions, literary and artistic works, designs, and symbols, names, and images used in commerce."
+},
+{
+    "question": "What is a 'ward' in legal terms?",
+    "options": ["A district in a city","Someone under the protection of a guardian","A type of prison","A military rank"],
+    "answer": "Someone under the protection of a guardian",
+    "explanation": "A ward is a person, typically a minor or someone with a disability, who is under the protection of a legal guardian."
+},
+{
+    "question": "What is 'eminent domain'?",
+    "options": ["The right of the government to take private property for public use","A type of building","A form of government","A religious doctrine"],
+    "answer": "The right of the government to take private property for public use",
+    "explanation": "Eminent domain is the power of the government to take private property for public use, even if the owner does not want to sell it."
+},
+{
+    "question": "What is 'parole'?",
+    "options": ["Early release from prison","A meeting with a lawyer","A type of evidence","A court fee"],
+    "answer": "Early release from prison",
+    "explanation": "Parole is the conditional release of a prisoner from imprisonment before the expiry of their sentence."
+},
+{
+    "question": "What is 'statute of limitations'?",
+    "options": ["A law limiting free speech","A law setting a time limit for filing a lawsuit","A law restricting immigration","A law governing international trade"],
+    "answer": "A law setting a time limit for filing a lawsuit",
+    "explanation": "A statute of limitations sets a deadline for filing a lawsuit. If the deadline passes, the case cannot be brought to court."
+}
+]

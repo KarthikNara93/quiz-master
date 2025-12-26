@@ -1,0 +1,182 @@
+[
+{
+    "question": "What does the Gini coefficient measure?",
+    "options": ["Economic growth","Income inequality","Inflation rate","Unemployment rate"],
+    "answer": "Income inequality",
+    "explanation": "The Gini coefficient measures the income distribution of a country's residents, and it condenses the entire income distribution into a single number between 0 and 1."
+},
+{
+    "question": "What is the crowding-out effect?",
+    "options": ["Increased private investment due to government borrowing","Decreased private investment due to government borrowing","Increased government spending due to tax cuts","Decreased government spending due to tax increases"],
+    "answer": "Decreased private investment due to government borrowing",
+    "explanation": "The crowding-out effect refers to the reduction in private investment that occurs when government borrowing increases interest rates, making it more expensive for businesses to borrow money."
+},
+{
+    "question": "What is meant by 'moral hazard' in economics?",
+    "options": ["Lack of information about a product","Risky behavior because someone else bears the cost","Adverse selection in insurance markets","A decline in ethical standards in business"],
+    "answer": "Risky behavior because someone else bears the cost",
+    "explanation": "Moral hazard arises when one party takes on more risk because someone else bears the cost of that risk."
+},
+{
+    "question": "Which of the following is an example of a normative economic statement?",
+    "options": ["The unemployment rate is 5%.","Inflation is currently at 2%.","The government should increase the minimum wage.","Interest rates have been lowered."],
+    "answer": "The government should increase the minimum wage.",
+    "explanation": "Normative statements express opinions or value judgments about what 'should' be, rather than objective facts."
+},
+{
+    "question": "What is the Laffer Curve?",
+    "options": ["A curve showing the relationship between inflation and unemployment","A curve showing the relationship between tax rates and tax revenue","A curve showing the relationship between interest rates and investment","A curve showing the relationship between government spending and economic growth"],
+    "answer": "A curve showing the relationship between tax rates and tax revenue",
+    "explanation": "The Laffer Curve illustrates the theoretical relationship between tax rates and the resulting levels of government tax revenue. It suggests that there is an optimal tax rate that maximizes government revenue."
+},
+{
+    "question": "What is opportunity cost?",
+    "options": ["The monetary cost of a good or service","The cost of production","The value of the next best alternative foregone","The cost of raw materials"],
+    "answer": "The value of the next best alternative foregone",
+    "explanation": "Opportunity cost represents the potential benefits an individual, investor, or business misses out on when choosing one alternative over another."
+},
+{
+    "question": "What does GDP measure?",
+    "options": ["The total income of everyone in the economy","The total expenditure on the economy's output of goods and services","The market value of all final goods and services produced within a country in a given period","All of the above"],
+    "answer": "All of the above",
+    "explanation": "GDP (Gross Domestic Product) measures the total value of goods and services produced in a country within a specific timeframe, representing both income and expenditure."
+},
+{
+    "question": "What is the Phillips Curve?",
+    "options": ["A curve showing the relationship between inflation and unemployment","A curve showing the relationship between interest rates and investment","A curve showing the relationship between government spending and economic growth","A curve showing the relationship between tax rates and tax revenue"],
+    "answer": "A curve showing the relationship between inflation and unemployment",
+    "explanation": "The Phillips Curve illustrates the inverse relationship between inflation and unemployment. Lower unemployment is associated with higher inflation, and vice versa."
+},
+{
+    "question": "What is fiscal policy?",
+    "options": ["Government spending and taxation policies","Interest rate adjustments by the central bank","Regulations on financial institutions","Trade agreements with other countries"],
+    "answer": "Government spending and taxation policies",
+    "explanation": "Fiscal policy involves the use of government spending and taxation to influence the economy."
+},
+{
+    "question": "What is monetary policy?",
+    "options": ["Government spending and taxation policies","Actions undertaken by a central bank to manipulate the money supply and credit conditions","Regulations on financial institutions","Trade agreements with other countries"],
+    "answer": "Actions undertaken by a central bank to manipulate the money supply and credit conditions",
+    "explanation": "Monetary policy refers to actions undertaken by a central bank to manipulate the money supply and credit conditions to stimulate or restrain economic activity."
+},
+{
+    "question": "What is comparative advantage?",
+    "options": ["The ability to produce a good or service at a lower absolute cost than another producer","The ability to produce a good or service at a lower opportunity cost than another producer","The ability to produce a greater quantity of a good or service than another producer","The ability to sell a good or service at a higher price than another producer"],
+    "answer": "The ability to produce a good or service at a lower opportunity cost than another producer",
+    "explanation": "Comparative advantage refers to the ability of a party to produce a particular good or service at a lower opportunity cost than another."
+},
+{
+    "question": "What is inflation?",
+    "options": ["A general decrease in the price level","A general increase in the price level","A decrease in the unemployment rate","An increase in the interest rate"],
+    "answer": "A general increase in the price level",
+    "explanation": "Inflation is a general increase in the prices of goods and services in an economy over a period of time."
+},
+{
+    "question": "What is deflation?",
+    "options": ["A general decrease in the price level","A general increase in the price level","A decrease in the unemployment rate","An increase in the interest rate"],
+    "answer": "A general decrease in the price level",
+    "explanation": "Deflation is a general decline in prices for goods and services, typically associated with a contraction in the supply of money and credit in the economy."
+},
+{
+    "question": "What is a recession?",
+    "options": ["A period of economic growth","A significant decline in economic activity spread across the economy, lasting more than a few months","A period of high inflation","A period of low unemployment"],
+    "answer": "A significant decline in economic activity spread across the economy, lasting more than a few months",
+    "explanation": "A recession is a significant decline in economic activity spread across the economy, lasting more than a few months, normally visible in real GDP, real income, employment, industrial production, and wholesale-retail sales."
+},
+{
+    "question": "What is a tariff?",
+    "options": ["A tax on imported goods","A subsidy on exported goods","A quota on imported goods","A ban on imported goods"],
+    "answer": "A tax on imported goods",
+    "explanation": "A tariff is a tax imposed by a government on goods and services imported from other countries that serves to increase the price of imports and make them less competitive compared to domestic goods."
+},
+{
+    "question": "What is a quota?",
+    "options": ["A tax on imported goods","A subsidy on exported goods","A limit on the quantity of goods that can be imported","A ban on imported goods"],
+    "answer": "A limit on the quantity of goods that can be imported",
+    "explanation": "A quota is a government-imposed trade restriction that limits the number or monetary value of goods that can be imported or exported during a particular time period."
+},
+{
+    "question": "What is the law of diminishing returns?",
+    "options": ["As more resources are added, output always increases at a constant rate","As more of one input is added to a fixed quantity of other inputs, eventually the marginal product of the variable input declines","As price increases, demand increases","As income increases, demand for all goods increases"],
+    "answer": "As more of one input is added to a fixed quantity of other inputs, eventually the marginal product of the variable input declines",
+    "explanation": "The law of diminishing returns states that at some point, adding an additional factor of production results in smaller increases in output."
+},
+{
+    "question": "What is consumer surplus?",
+    "options": ["The difference between the price consumers are willing to pay and the price they actually pay","The difference between the cost of production and the price at which the good is sold","The profit earned by producers","The amount of tax revenue collected by the government"],
+    "answer": "The difference between the price consumers are willing to pay and the price they actually pay",
+    "explanation": "Consumer surplus is the difference between what consumers are willing to pay for a good or service and what they actually pay."
+},
+{
+    "question": "What is producer surplus?",
+    "options": ["The difference between the price consumers are willing to pay and the price they actually pay","The difference between the cost of production and the price at which the good is sold","The profit earned by consumers","The amount of tax revenue collected by the government"],
+    "answer": "The difference between the cost of production and the price at which the good is sold",
+    "explanation": "Producer surplus is the difference between the amount a producer of a good receives and the minimum amount they are willing to accept for the good."
+},
+{
+    "question": "What is a public good?",
+    "options": ["A good that is excludable and rivalrous","A good that is non-excludable and non-rivalrous","A good that is excludable but non-rivalrous","A good that is non-excludable but rivalrous"],
+    "answer": "A good that is non-excludable and non-rivalrous",
+    "explanation": "A public good is a good that is non-excludable (difficult to prevent people from using it) and non-rivalrous (one person's use of the good does not diminish another person's use)."
+},
+{
+    "question": "What is an externality?",
+    "options": ["The internal costs of production","The external benefits of consumption","The impact of one person's actions on the well-being of a bystander","The price elasticity of demand"],
+    "answer": "The impact of one person's actions on the well-being of a bystander",
+    "explanation": "An externality is the impact of one person's actions on the well-being of a bystander."
+},
+{
+    "question": "What is the natural rate of unemployment?",
+    "options": ["Zero unemployment","The unemployment rate that exists when the economy is at full employment","The highest possible unemployment rate","The lowest possible unemployment rate"],
+    "answer": "The unemployment rate that exists when the economy is at full employment",
+    "explanation": "The natural rate of unemployment is the unemployment rate that prevails in an economy that is operating at its full potential."
+},
+{
+    "question": "What is the difference between nominal and real GDP?",
+    "options": ["Nominal GDP is adjusted for inflation, while real GDP is not","Real GDP is adjusted for inflation, while nominal GDP is not","Nominal GDP measures the quantity of goods and services, while real GDP measures the quality","There is no difference between nominal and real GDP"],
+    "answer": "Real GDP is adjusted for inflation, while nominal GDP is not",
+    "explanation": "Nominal GDP is measured in current prices, while real GDP is adjusted for inflation to reflect the actual quantity of goods and services produced."
+},
+{
+    "question": "What is the Keynesian school of economics?",
+    "options": ["An economic school of thought that emphasizes the role of government intervention to stabilize the economy","An economic school of thought that emphasizes free markets and limited government intervention","An economic school of thought that focuses on the supply side of the economy","An economic school of thought that studies individual decision making"],
+    "answer": "An economic school of thought that emphasizes the role of government intervention to stabilize the economy",
+    "explanation": "Keynesian economics advocates for government intervention in the economy, especially during recessions, through fiscal and monetary policies."
+},
+{
+    "question": "What is the Austrian school of economics?",
+    "options": ["An economic school of thought that emphasizes the role of government intervention to stabilize the economy","An economic school of thought that emphasizes free markets and limited government intervention","An economic school of thought that focuses on the supply side of the economy","An economic school of thought that studies individual decision making"],
+    "answer": "An economic school of thought that emphasizes free markets and limited government intervention",
+    "explanation": "The Austrian School of Economics emphasizes free markets, limited government intervention, and the importance of individual action in driving economic outcomes."
+},
+{
+    "question": "What is a progressive tax?",
+    "options": ["A tax where the tax rate decreases as income increases","A tax where everyone pays the same amount","A tax where the tax rate increases as income increases","A tax on property"],
+    "answer": "A tax where the tax rate increases as income increases",
+    "explanation": "A progressive tax is a tax in which the tax rate increases as the taxable base amount increases."
+},
+{
+    "question": "What is a regressive tax?",
+    "options": ["A tax where the tax rate decreases as income increases","A tax where everyone pays the same amount","A tax where the tax rate increases as income increases","A tax on property"],
+    "answer": "A tax where the tax rate decreases as income increases",
+    "explanation": "A regressive tax is a tax in which the tax rate decreases as income increases."
+},
+{
+    "question": "What is a proportional tax?",
+    "options": ["A tax where the tax rate decreases as income increases","A tax where everyone pays the same percentage of their income","A tax where the tax rate increases as income increases","A tax on property"],
+    "answer": "A tax where everyone pays the same percentage of their income",
+    "explanation": "A proportional tax is a tax in which everyone pays the same percentage of their income, regardless of income level."
+},
+{
+    "question": "What is a price ceiling?",
+    "options": ["A legal maximum on the price at which a good can be sold","A legal minimum on the price at which a good can be sold","A tax on a good","A subsidy on a good"],
+    "answer": "A legal maximum on the price at which a good can be sold",
+    "explanation": "A price ceiling is a government-imposed limit on how high a price is charged for a product. It is set below the equilibrium price, creating a shortage."
+},
+{
+    "question": "What is a price floor?",
+    "options": ["A legal maximum on the price at which a good can be sold","A legal minimum on the price at which a good can be sold","A tax on a good","A subsidy on a good"],
+    "answer": "A legal minimum on the price at which a good can be sold",
+    "explanation": "A price floor is a government-imposed limit on how low a price can be charged for a product. It is set above the equilibrium price, creating a surplus."
+}
+]

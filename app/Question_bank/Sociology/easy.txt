@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is sociology the study of?",
+    "options": ["Individual minds","Animal behavior","Human society","Planetary systems"],
+    "answer": "Human society",
+    "explanation": "Sociology focuses on the study of social behavior and human society."
+},
+{
+    "question": "What is a group of people living in a defined territory and sharing a common culture called?",
+    "options": ["An organization","A society","An institution","A population"],
+    "answer": "A society",
+    "explanation": "A society is a group of people who share a culture and territory."
+},
+{
+    "question": "Which of the following is an example of a social institution?",
+    "options": ["A library","A park","The family","A swimming pool"],
+    "answer": "The family",
+    "explanation": "Social institutions are established sets of norms and subsystems that support each society's survival, and family is one of them."
+},
+{
+    "question": "What is culture?",
+    "options": ["The study of plants","The beliefs, customs, and arts of a particular society","The study of animals","The study of the human body"],
+    "answer": "The beliefs, customs, and arts of a particular society",
+    "explanation": "Culture includes the shared values, beliefs, norms, and practices of a group of people."
+},
+{
+    "question": "What is socialization?",
+    "options": ["The process of learning to play sports","The process of learning to cook","The process of learning the norms and values of a society","The process of learning a new language"],
+    "answer": "The process of learning the norms and values of a society",
+    "explanation": "Socialization is how individuals learn and internalize the norms and values of their society."
+},
+{
+    "question": "What is a norm?",
+    "options": ["A type of plant","A rule or expectation for behavior","A famous person","A type of animal"],
+    "answer": "A rule or expectation for behavior",
+    "explanation": "Norms are the accepted standards of behavior in a society."
+},
+{
+    "question": "What is a value?",
+    "options": ["A type of currency","A deeply held belief about what is good or bad","A type of food","A type of clothing"],
+    "answer": "A deeply held belief about what is good or bad",
+    "explanation": "Values are general ideas about what is right or wrong, good or bad, desirable or undesirable in a culture."
+},
+{
+    "question": "What is deviance?",
+    "options": ["Behavior that conforms to social norms","Behavior that violates social norms","Studying very hard","Eating healthy food"],
+    "answer": "Behavior that violates social norms",
+    "explanation": "Deviance is any behavior that departs from societal or group norms."
+},
+{
+    "question": "What is social stratification?",
+    "options": ["The process of making friends","The ranking of individuals into social classes","The study of rocks","The study of stars"],
+    "answer": "The ranking of individuals into social classes",
+    "explanation": "Social stratification refers to a system by which a society ranks categories of people in a hierarchy."
+},
+{
+    "question": "What is social mobility?",
+    "options": ["The movement of people between social classes","The study of insects","The ability to fly","The ability to swim"],
+    "answer": "The movement of people between social classes",
+    "explanation": "Social mobility refers to the movement of individuals or groups between different social positions."
+},
+{
+    "question": "What is a stereotype?",
+    "options": ["A balanced and fair assessment of someone","A generalized belief about a group of people","A friendly greeting","A type of sandwich"],
+    "answer": "A generalized belief about a group of people",
+    "explanation": "A stereotype is a generalized (often oversimplified) belief about a group of people."
+},
+{
+    "question": "What is prejudice?",
+    "options": ["A liking for someone","A pre-judgment about someone or a group of people","Fair treatment of others","Scientific research"],
+    "answer": "A pre-judgment about someone or a group of people",
+    "explanation": "Prejudice is a pre-judgment or attitude, usually negative, towards a group of people."
+},
+{
+    "question": "What is discrimination?",
+    "options": ["Treating people equally","Unfair treatment based on group membership","Studying diligently","Exercising regularly"],
+    "answer": "Unfair treatment based on group membership",
+    "explanation": "Discrimination is the unequal treatment of individuals based on their group membership."
+},
+{
+    "question": "What is a social role?",
+    "options": ["A type of dance","The behavior expected of someone occupying a particular status","A type of food","A kind of plant"],
+    "answer": "The behavior expected of someone occupying a particular status",
+    "explanation": "A social role is a set of expectations for people who occupy a given social position or status."
+},
+{
+    "question": "What is social control?",
+    "options": ["The study of plants","Ways to encourage conformity to social norms","The ability to fly","The process of making friends"],
+    "answer": "Ways to encourage conformity to social norms",
+    "explanation": "Social control refers to the ways in which society tries to prevent and sanction behavior that violates norms."
+},
+{
+    "question": "What is a social group?",
+    "options": ["A single individual","Two or more people who identify and interact with one another","A type of rock","A type of tree"],
+    "answer": "Two or more people who identify and interact with one another",
+    "explanation": "A social group consists of two or more people who identify and interact with one another."
+},
+{
+    "question": "What is social change?",
+    "options": ["The study of insects","Transformation of culture and social institutions over time","The weather","A type of sport"],
+    "answer": "Transformation of culture and social institutions over time",
+    "explanation": "Social change refers to the alteration of social structures and cultural patterns over time."
+},
+{
+    "question": "What is the sociological imagination?",
+    "options": ["The ability to write well","The ability to see the connection between personal experiences and larger social forces","The ability to sing","The ability to draw"],
+    "answer": "The ability to see the connection between personal experiences and larger social forces",
+    "explanation": "The sociological imagination is the ability to see the relationship between individual experiences and the larger society."
+},
+{
+    "question": "What is the main focus of sociology?",
+    "options": ["Individual psychology","Historical events","The study of society","The study of stars"],
+    "answer": "The study of society",
+    "explanation": "Sociology is primarily concerned with the study of society and social interactions."
+},
+{
+    "question": "What is a status?",
+    "options": ["A person's height","A socially defined position in a group or society","A type of animal","A type of plant"],
+    "answer": "A socially defined position in a group or society",
+    "explanation": "A status is a socially defined position in a group or society characterized by certain expectations, rights, and duties."
+},
+{
+    "question": "What is ethnicity?",
+    "options": ["Physical appearance","Shared cultural heritage","Political beliefs","Economic status"],
+    "answer": "Shared cultural heritage",
+    "explanation": "Ethnicity refers to a shared cultural heritage, often including common ancestry, language, and traditions."
+},
+{
+    "question": "What is race?",
+    "options": ["Shared cultural heritage","A socially constructed category based on perceived physical differences","Political beliefs","Economic status"],
+    "answer": "A socially constructed category based on perceived physical differences",
+    "explanation": "Race is a socially constructed category based on perceived physical differences, although its meaning varies across cultures and time."
+},
+{
+    "question": "What is a primary group?",
+    "options": ["A large, impersonal group","A small group characterized by intimate, face-to-face association and cooperation","A group that meets once","A group with only one member"],
+    "answer": "A small group characterized by intimate, face-to-face association and cooperation",
+    "explanation": "A primary group is a small social group whose members share close, personal, enduring relationships."
+},
+{
+    "question": "What is a secondary group?",
+    "options": ["A small, intimate group","A large and impersonal social group whose members pursue a specific goal or activity","A group with only two members","A fictional group"],
+    "answer": "A large and impersonal social group whose members pursue a specific goal or activity",
+    "explanation": "A secondary group is a large and impersonal social group whose members pursue a specific goal or activity."
+},
+{
+    "question": "What is urbanization?",
+    "options": ["The process of growing crops","The increasing concentration of population in cities","The study of stars","The study of rocks"],
+    "answer": "The increasing concentration of population in cities",
+    "explanation": "Urbanization is the process by which the proportion of a population living in urban areas increases."
+},
+{
+    "question": "What is a social institution?",
+    "options": ["A type of plant","An established set of social practices and roles","A type of animal","A personal opinion"],
+    "answer": "An established set of social practices and roles",
+    "explanation": "A social institution is a complex group of interdependent positions that, together, perform a social role and reproduce themselves over time."
+},
+{
+    "question": "What is conformity?",
+    "options": ["Acting independently","Adjusting one's behavior or thinking to coincide with a group standard","Breaking the law","Being creative"],
+    "answer": "Adjusting one's behavior or thinking to coincide with a group standard",
+    "explanation": "Conformity is adjusting one's behavior or thinking to match a group standard."
+},
+{
+    "question": "What is a social movement?",
+    "options": ["A type of dance","A large group of people who are organized to promote or resist social change","A type of food","A personal opinion"],
+    "answer": "A large group of people who are organized to promote or resist social change",
+    "explanation": "A social movement is a sustained and organized effort by a group of people to promote or resist change."
+},
+{
+    "question": "What does empirical evidence mean?",
+    "options": ["Based on personal opinions","Based on random guesses","Based on scientific study","Based on observation or experience"],
+    "answer": "Based on observation or experience",
+    "explanation": "Empirical evidence is information acquired by observation or experimentation. Sociologists use empirical evidence to support their claims."
+},
+{
+    "question": "What is globalization?",
+    "options": ["The process of shrinking the world through trade, communication, and travel","The process of growing crops","The study of insects","The study of stars"],
+    "answer": "The process of shrinking the world through trade, communication, and travel",
+    "explanation": "Globalization refers to the increasing interconnectedness of societies around the world through various processes such as trade, communication, and travel."
+}
+]

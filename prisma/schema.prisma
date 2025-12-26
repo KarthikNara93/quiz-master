@@ -1,0 +1,99 @@
+datasource db {
+  provider = "sqlite"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model User {
+  id          String   @id @default(cuid())
+  email       String   @unique
+  username    String   @unique
+  avatar      String?
+  role        UserRole @default(user)
+  xp          Int      @default(0)
+  level       Int      @default(1)
+  totalPoints Int      @default(0)
+  streak      Int      @default(0)
+  createdAt   DateTime @default(now())
+  lastActive  DateTime @default(now())
+
+  // Relations
+  attempts QuizAttempt[]
+
+  @@map("users")
+}
+
+model Genre {
+  id          String @id
+  name        String @unique
+  description String
+  icon        String
+  color       String
+  quizCount   Int    @default(0)
+
+  // Relations
+  quizzes Quiz[]
+
+  @@map("genres")
+}
+
+model Quiz {
+  id              String   @id @default(cuid())
+  title           String
+  description     String
+  genreId         String
+  difficulty      String
+  timeLimit       Int?
+  pointsMultiplier Float   @default(1.0)
+  isHot           Boolean  @default(false)
+  hotType         String?
+  createdAt       DateTime @default(now())
+  createdBy       String
+
+  // Relations
+  genre     Genre         @relation(fields: [genreId], references: [id])
+  questions Question[]
+  attempts  QuizAttempt[]
+
+  @@map("quizzes")
+}
+
+model Question {
+  id             String  @id @default(cuid())
+  text           String
+  options        String // JSON string array
+  correctAnswer  Int
+  explanation    String?
+  points         Int     @default(100)
+  quizId         String
+
+  // Relations
+  quiz Quiz @relation(fields: [quizId], references: [id], onDelete: Cascade)
+
+  @@map("questions")
+}
+
+model QuizAttempt {
+  id           String   @id @default(cuid())
+  quizId       String
+  userId       String
+  answers      String // JSON string array
+  score        Int
+  timeSpent    Int
+  completedAt  DateTime @default(now())
+  isHotAttempt Boolean  @default(false)
+
+  // Relations
+  quiz Quiz @relation(fields: [quizId], references: [id])
+  user User @relation(fields: [userId], references: [id])
+
+  @@map("quiz_attempts")
+}
+
+enum UserRole {
+  user
+  content_admin
+  super_admin
+}

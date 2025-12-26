@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the term for redrawing electoral district boundaries to favor a particular political party?",
+    "options": ["Apportionment","Gerrymandering","Redistricting","Reapportionment"],
+    "answer": "Gerrymandering",
+    "explanation": "Gerrymandering is the practice of manipulating electoral district boundaries to create an advantage for one political party over another."
+},
+{
+    "question": "Which political ideology generally advocates for a smaller government and greater individual liberty?",
+    "options": ["Socialism","Liberalism","Conservatism","Libertarianism"],
+    "answer": "Libertarianism",
+    "explanation": "Libertarianism emphasizes individual freedom and minimal government intervention in personal and economic affairs."
+},
+{
+    "question": "What is a filibuster in the United States Senate?",
+    "options": ["A vote of no confidence","A procedural tactic to delay or block a vote","A presidential veto override","A formal debate on a bill"],
+    "answer": "A procedural tactic to delay or block a vote",
+    "explanation": "A filibuster is a tactic used in the Senate to delay or prevent a vote on a bill or other measure by extending debate."
+},
+{
+    "question": "Which of these is NOT typically considered a function of political parties?",
+    "options": ["Nominating candidates","Conducting foreign policy","Mobilizing voters","Organizing the government"],
+    "answer": "Conducting foreign policy",
+    "explanation": "Conducting foreign policy is primarily the responsibility of the executive branch, not political parties."
+},
+{
+    "question": "What is the role of the Electoral College in US presidential elections?",
+    "options": ["To directly elect the president by popular vote","To advise the president on policy matters","To formally elect the president based on state results","To nominate candidates for president"],
+    "answer": "To formally elect the president based on state results",
+    "explanation": "The Electoral College is a body of electors chosen by each state to formally elect the president and vice president."
+},
+{
+    "question": "What is the 'Iron Triangle' in US politics?",
+    "options": ["A coalition of three powerful interest groups","A relationship between Congress, bureaucracy, and interest groups","A three-branch government structure","A military alliance between three countries"],
+    "answer": "A relationship between Congress, bureaucracy, and interest groups",
+    "explanation": "The 'Iron Triangle' refers to the close, mutually supportive relationship between a congressional committee, a bureaucratic agency, and an interest group."
+},
+{
+    "question": "Which type of government is characterized by a single ruler with unlimited power?",
+    "options": ["Democracy","Oligarchy","Autocracy","Republic"],
+    "answer": "Autocracy",
+    "explanation": "Autocracy is a system of government in which one person possesses unlimited power."
+},
+{
+    "question": "What is judicial review?",
+    "options": ["The power of the president to veto legislation","The power of the courts to declare laws unconstitutional","The process of impeaching a government official","The process of amending the Constitution"],
+    "answer": "The power of the courts to declare laws unconstitutional",
+    "explanation": "Judicial review is the power of the judiciary to review and invalidate laws or acts of government that are deemed unconstitutional."
+},
+{
+    "question": "What is the main purpose of lobbying?",
+    "options": ["To provide financial support to political campaigns","To influence government policy","To conduct public opinion polls","To organize political rallies"],
+    "answer": "To influence government policy",
+    "explanation": "Lobbying is the act of attempting to influence decisions made by officials in the government."
+},
+{
+    "question": "What is a referendum?",
+    "options": ["A vote on a specific issue or policy","A legislative committee","A judicial hearing","A type of primary election"],
+    "answer": "A vote on a specific issue or policy",
+    "explanation": "A referendum is a direct vote by the electorate on a particular proposal or issue."
+},
+{
+    "question": "Which of the following is an example of a civil liberty?",
+    "options": ["The right to bear arms","The right to a public education","The right to vote","The right to health care"],
+    "answer": "The right to bear arms",
+    "explanation": "Civil liberties are basic rights and freedoms guaranteed to individuals as protection from any arbitrary actions or other interference of a government, such as the right to bear arms."
+},
+{
+    "question": "What does the term 'pork barrel spending' refer to?",
+    "options": ["Government spending on military projects","Government spending on agricultural subsidies","Government spending on localized projects secured primarily to bring money to a representative's district","Government spending on social welfare programs"],
+    "answer": "Government spending on localized projects secured primarily to bring money to a representative's district",
+    "explanation": "Pork barrel spending refers to the appropriation of government spending for localized projects primarily to bring money to a representative's district."
+},
+{
+    "question": "What is the role of the Speaker of the House?",
+    "options": ["To preside over the Senate","To preside over the House of Representatives","To act as the president's chief of staff","To serve as a Supreme Court justice"],
+    "answer": "To preside over the House of Representatives",
+    "explanation": "The Speaker of the House is the presiding officer of the House of Representatives, elected by its members."
+},
+{
+    "question": "What is the difference between civil rights and civil liberties?",
+    "options": ["Civil rights protect groups from discrimination, while civil liberties protect individual freedoms.","Civil liberties protect groups from discrimination, while civil rights protect individual freedoms.","Civil rights and civil liberties are the same thing.","Civil rights are only protected by state law, while civil liberties are protected by federal law."],
+    "answer": "Civil rights protect groups from discrimination, while civil liberties protect individual freedoms.",
+    "explanation": "Civil rights are protections from discrimination based on characteristics like race, gender, or religion, while civil liberties are fundamental rights and freedoms guaranteed to individuals."
+},
+{
+    "question": "What is the term for a system of government in which power is divided between a national government and regional governments?",
+    "options": ["Unitary system","Confederation","Federalism","Parliamentary system"],
+    "answer": "Federalism",
+    "explanation": "Federalism is a system of government in which power is divided between a central government and regional governments."
+},
+{
+    "question": "What is political socialization?",
+    "options": ["The process by which individuals acquire their political beliefs and values","The process of campaigning for political office","The process of forming a political party","The process of amending the Constitution"],
+    "answer": "The process by which individuals acquire their political beliefs and values",
+    "explanation": "Political socialization is the process through which individuals acquire their political orientations – their knowledge, feelings, and evaluations regarding their political world."
+},
+{
+    "question": "What is a political action committee (PAC)?",
+    "options": ["A committee that advises the president","A committee that drafts legislation","An organization that raises money to elect and defeat candidates","A committee that investigates government corruption"],
+    "answer": "An organization that raises money to elect and defeat candidates",
+    "explanation": "A Political Action Committee (PAC) is a type of organization that pools campaign contributions from members and donates those funds to campaigns for or against candidates."
+},
+{
+    "question": "What is the 'establishment clause' of the First Amendment?",
+    "options": ["It guarantees the right to bear arms.","It protects freedom of speech.","It prevents the government from establishing a religion.","It guarantees the right to a jury trial."],
+    "answer": "It prevents the government from establishing a religion.",
+    "explanation": "The Establishment Clause prohibits the government from establishing a religion."
+},
+{
+    "question": "What is the role of the Vice President in the Senate?",
+    "options": ["To preside over the Senate and cast a tie-breaking vote","To introduce legislation","To serve on Senate committees","To debate bills"],
+    "answer": "To preside over the Senate and cast a tie-breaking vote",
+    "explanation": "The Vice President serves as the President of the Senate and can cast a vote to break a tie."
+},
+{
+    "question": "What is the 'necessary and proper' clause of the Constitution?",
+    "options": ["It limits the power of the federal government.","It grants Congress the power to make all laws necessary and proper for carrying out its enumerated powers.","It establishes the separation of powers.","It protects individual rights."],
+    "answer": "It grants Congress the power to make all laws necessary and proper for carrying out its enumerated powers.",
+    "explanation": "The Necessary and Proper Clause (also known as the Elastic Clause) allows Congress to make laws required to exercise its other powers established by the Constitution."
+},
+{
+    "question": "What is a 'swing state' in US presidential elections?",
+    "options": ["A state that always votes for the same party.","A state that has a large population.","A state where the election outcome is unpredictable.","A state that has a high voter turnout."],
+    "answer": "A state where the election outcome is unpredictable.",
+    "explanation": "A swing state is a state where the presidential election is closely contested, and either candidate has a reasonable chance of winning."
+},
+{
+    "question": "What is the difference between a primary election and a general election?",
+    "options": ["Primary elections are for local offices, while general elections are for national offices.","Primary elections are used to select candidates within a party, while general elections are between candidates from different parties.","General elections are held in even-numbered years, while primary elections are held in odd-numbered years.","Primary elections are only held in states with open primaries, while general elections are held in all states."],
+    "answer": "Primary elections are used to select candidates within a party, while general elections are between candidates from different parties.",
+    "explanation": "A primary election narrows the field of candidates from within a political party, while a general election is the final election between candidates from different parties."
+},
+{
+    "question": "What is the concept of 'separation of powers'?",
+    "options": ["Dividing government power between different levels of government (federal, state, local).","Dividing government power among different branches (executive, legislative, judicial).","Separating church and state.","Separating the powers of the president and vice president."],
+    "answer": "Dividing government power among different branches (executive, legislative, judicial).",
+    "explanation": "Separation of powers refers to the division of government responsibilities into distinct branches to limit any one branch from exercising core functions of another."
+},
+{
+    "question": "What is the function of a political party platform?",
+    "options": ["To raise money for political campaigns.","To nominate candidates for office.","To state the party's principles and policy positions.","To organize political rallies."],
+    "answer": "To state the party's principles and policy positions.",
+    "explanation": "A party platform is a formal set of principal goals which are supported by a political party or individual candidate, in order to appeal to the general public for the ultimate purpose of garnering the general public's support and votes about complicated topics or issues."
+},
+{
+    "question": "What is the 'rule of law'?",
+    "options": ["The principle that everyone is subject to and accountable to the law.","The principle that the president can issue executive orders without congressional approval.","The principle that the Supreme Court has the final say on constitutional matters.","The principle that Congress can impeach the president."],
+    "answer": "The principle that everyone is subject to and accountable to the law.",
+    "explanation": "The rule of law is a principle under which all persons, institutions, and entities are accountable to laws that are publicly promulgated, equally enforced, and independently adjudicated."
+},
+{
+    "question": "What is the significance of Marbury v. Madison (1803)?",
+    "options": ["It established the principle of judicial review.","It overturned the Alien and Sedition Acts.","It established the principle of states' rights.","It ended the Civil War."],
+    "answer": "It established the principle of judicial review.",
+    "explanation": "Marbury v. Madison (1803) was a landmark Supreme Court case that established the principle of judicial review, the power of the federal courts to declare legislative and executive acts unconstitutional."
+},
+{
+    "question": "What is the 'spoils system'?",
+    "options": ["A system of awarding government jobs to political supporters and friends.","A system of awarding government contracts to the lowest bidder.","A system of selecting candidates based on merit.","A system of campaign finance reform."],
+    "answer": "A system of awarding government jobs to political supporters and friends.",
+    "explanation": "The spoils system is a practice where a political party, after winning an election, gives government civil service jobs to its supporters, friends, and relatives as a reward for working toward victory, and as an incentive to keep working for the party."
+},
+{
+    "question": "What is the 'Miranda warning'?",
+    "options": ["A warning given to suspects in police custody, informing them of their rights.","A warning given to voters about potential voter fraud.","A warning given to government officials about conflicts of interest.","A warning given to journalists about libel laws."],
+    "answer": "A warning given to suspects in police custody, informing them of their rights.",
+    "explanation": "The Miranda warning informs suspects in police custody of their Fifth Amendment rights, including the right to remain silent and the right to an attorney."
+},
+{
+    "question": "What is a 'super PAC'?",
+    "options": ["A political party with a large membership.","A committee that advises the president on national security matters.","A type of political action committee that can raise and spend unlimited amounts of money.","A committee that investigates government corruption."],
+    "answer": "A type of political action committee that can raise and spend unlimited amounts of money.",
+    "explanation": "Super PACs are independent political committees that can raise unlimited sums of money from corporations, unions, and individuals but are not allowed to coordinate directly with parties or candidates."
+},
+{
+    "question": "What is the significance of the Voting Rights Act of 1965?",
+    "options": ["It granted women the right to vote.","It outlawed discriminatory voting practices.","It lowered the voting age to 18.","It established the Electoral College."],
+    "answer": "It outlawed discriminatory voting practices.",
+    "explanation": "The Voting Rights Act of 1965 outlawed discriminatory voting practices, such as literacy tests, that had been used to disenfranchise African Americans."
+}
+]

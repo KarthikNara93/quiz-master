@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which country has won the most Olympic medals in the sport of Shooting?",
+    "options": ["United States","China","Russia","Great Britain"],
+    "answer": "United States",
+    "explanation": "The United States has won the most Olympic medals in Shooting, with a significant lead over other nations."
+},
+{
+    "question": "Who is the only golfer to have won all four major championships consecutively?",
+    "options": ["Jack Nicklaus","Tiger Woods","Bobby Jones","Ben Hogan"],
+    "answer": "Tiger Woods",
+    "explanation": "Tiger Woods held all four major championship titles simultaneously, starting with the 2000 U.S. Open and ending with the 2001 Masters."
+},
+{
+    "question": "Which Formula 1 driver holds the record for the most Grand Slams (pole position, fastest lap, lead every lap, win) in a single season?",
+    "options": ["Michael Schumacher","Lewis Hamilton","Alberto Ascari","Sebastian Vettel"],
+    "answer": "Alberto Ascari",
+    "explanation": "Alberto Ascari achieved the Grand Slam five times in the 1952 Formula One season, a record that still stands."
+},
+{
+    "question": "Which nation has won the most FIFA Women's World Cup titles?",
+    "options": ["United States","Germany","Norway","Japan"],
+    "answer": "United States",
+    "explanation": "The United States Women's National Team has won the FIFA Women's World Cup four times."
+},
+{
+    "question": "In what year was the first official modern Olympic Games held?",
+    "options": ["1892","1896","1900","1904"],
+    "answer": "1896",
+    "explanation": "The first modern Olympic Games were held in Athens, Greece, in 1896."
+},
+{
+    "question": "What is the maximum number of clubs allowed in a golfer's bag during a professional tournament?",
+    "options": ["12","13","14","15"],
+    "answer": "14",
+    "explanation": "The USGA and R&A rules of golf stipulate that a golfer may carry no more than 14 clubs during a round."
+},
+{
+    "question": "Which country hosted the 1996 Summer Olympics?",
+    "options": ["Sydney","Athens","Atlanta","Barcelona"],
+    "answer": "Atlanta",
+    "explanation": "The 1996 Summer Olympics were held in Atlanta, Georgia, United States."
+},
+{
+    "question": "What is the name of the trophy awarded to the winner of the Super Bowl?",
+    "options": ["Vince Lombardi Trophy","Walter Payton Trophy","George Halas Trophy","Pete Rozelle Trophy"],
+    "answer": "Vince Lombardi Trophy",
+    "explanation": "The Super Bowl trophy is named in honor of Vince Lombardi, the coach of the Green Bay Packers who won the first two Super Bowls."
+},
+{
+    "question": "Which horse holds the record for the fastest Kentucky Derby winning time?",
+    "options": ["Secretariat","Seattle Slew","American Pharoah","Justify"],
+    "answer": "Secretariat",
+    "explanation": "Secretariat holds the record for the fastest Kentucky Derby time, completing the race in 1:59.40 in 1973."
+},
+{
+    "question": "How many points is a touchdown worth in American Football before 1912?",
+    "options": ["3","4","5","6"],
+    "answer": "5",
+    "explanation": "Before 1912, a touchdown in American football was worth 5 points. It was changed to 6 points in 1912."
+},
+{
+    "question": "Which country won the inaugural Rugby World Cup in 1987?",
+    "options": ["Australia","England","New Zealand","South Africa"],
+    "answer": "New Zealand",
+    "explanation": "New Zealand hosted and won the first ever Rugby World Cup in 1987, defeating France in the final."
+},
+{
+    "question": "What is the name of the highest governing body of association football?",
+    "options": ["UEFA","CONMEBOL","FIFA","CAF"],
+    "answer": "FIFA",
+    "explanation": "FIFA (Fédération Internationale de Football Association) is the international governing body of association football."
+},
+{
+    "question": "Who is the only person to have won Olympic gold medals in both the Summer and Winter Olympics in different sports?",
+    "options": ["Eddie Eagan","Jim Thorpe","Babe Didrikson Zaharias","Jacob Tullin Thams"],
+    "answer": "Eddie Eagan",
+    "explanation": "Eddie Eagan won gold in boxing at the 1920 Summer Olympics and in bobsledding at the 1932 Winter Olympics."
+},
+{
+    "question": "Which sport involves the 'Fosbury Flop' technique?",
+    "options": ["Long Jump","High Jump","Triple Jump","Pole Vault"],
+    "answer": "High Jump",
+    "explanation": "The Fosbury Flop is a high jump technique where the athlete runs towards the bar and leaps over it with their back to the bar."
+},
+{
+    "question": "In what year did women's boxing become an official Olympic sport?",
+    "options": ["2008","2012","2016","2004"],
+    "answer": "2012",
+    "explanation": "Women's boxing made its debut as an official Olympic sport at the 2012 Summer Olympics in London."
+},
+{
+    "question": "Which cricket team has won the most ICC Cricket World Cups?",
+    "options": ["Australia","India","West Indies","England"],
+    "answer": "Australia",
+    "explanation": "Australia has won the ICC Cricket World Cup five times, more than any other team."
+},
+{
+    "question": "Which country is credited with the invention of badminton?",
+    "options": ["India","China","England","Indonesia"],
+    "answer": "England",
+    "explanation": "Although a similar game was played in India, modern badminton originated in England in the mid-19th century."
+},
+{
+    "question": "Who was the first African to win the Nobel Peace Prize for sportsmanship?",
+    "options": ["Nelson Mandela","Desmond Tutu","Elias Motsoaledi","Albert Luthuli"],
+    "answer": "Nelson Mandela",
+    "explanation": "While Nelson Mandela did win a Nobel Peace Prize (for ending apartheid), it was not specifically for sportsmanship. No one has won the Nobel Peace Prize for sportsmanship."
+},
+{
+    "question": "What is the name of the competition that determines the World Champion in chess?",
+    "options": ["FIDE World Championship","Chess Olympiad","Candidates Tournament","Grand Prix Series"],
+    "answer": "FIDE World Championship",
+    "explanation": "The FIDE World Championship is the competition that determines the World Champion in chess, organized by the International Chess Federation (FIDE)."
+},
+{
+    "question": "In swimming, what is the name of the stroke where the arms move simultaneously forward over the water?",
+    "options": ["Freestyle","Butterfly","Breaststroke","Backstroke"],
+    "answer": "Butterfly",
+    "explanation": "In the butterfly stroke, both arms move forward over the water simultaneously while the legs perform a dolphin kick."
+},
+{
+    "question": "What is the distance of a marathon in kilometers?",
+    "options": ["40.195 km","42.195 km","41.195 km","43.195 km"],
+    "answer": "42.195 km",
+    "explanation": "The standard marathon distance is 42.195 kilometers (26.219 miles)."
+},
+{
+    "question": "Who is the only person to win eight Olympic gold medals in track and field?",
+    "options": ["Carl Lewis","Paavo Nurmi","Usain Bolt","Ray Ewry"],
+    "answer": "Ray Ewry",
+    "explanation": "Ray Ewry, an American track and field athlete, won ten Olympic medals, eight of which were gold, in the standing jumps events."
+},
+{
+    "question": "What is the term for a score of zero in tennis?",
+    "options": ["Love","Deuce","Advantage","Nil"],
+    "answer": "Love",
+    "explanation": "In tennis scoring, zero is referred to as 'love'."
+},
+{
+    "question": "What is the name of the event in gymnastics where athletes perform on a narrow wooden beam?",
+    "options": ["Uneven Bars","Balance Beam","Vault","Floor Exercise"],
+    "answer": "Balance Beam",
+    "explanation": "The balance beam is a gymnastics apparatus on which gymnasts perform routines."
+},
+{
+    "question": "Which country hosted the first Winter Olympic Games?",
+    "options": ["Switzerland","France","Germany","Austria"],
+    "answer": "France",
+    "explanation": "The first Winter Olympic Games were held in Chamonix, France, in 1924."
+},
+{
+    "question": "How many holes are there in a standard round of golf?",
+    "options": ["9","12","18","21"],
+    "answer": "18",
+    "explanation": "A standard round of golf consists of 18 holes."
+},
+{
+    "question": "What is the term used for achieving three strikes in a row in bowling?",
+    "options": ["Turkey","Ham Bone","Front Three","Triple Strike"],
+    "answer": "Turkey",
+    "explanation": "In bowling, three consecutive strikes are referred to as a 'turkey'."
+},
+{
+    "question": "In what sport would you use a foil, epee, or sabre?",
+    "options": ["Archery","Fencing","Shooting","Javelin"],
+    "answer": "Fencing",
+    "explanation": "The foil, epee, and sabre are the three weapons used in the sport of fencing."
+},
+{
+    "question": "Which team did Wayne Gretzky play for when he scored his record-breaking 802nd career goal?",
+    "options": ["Edmonton Oilers","Los Angeles Kings","St. Louis Blues","New York Rangers"],
+    "answer": "Los Angeles Kings",
+    "explanation": "Wayne Gretzky was playing for the Los Angeles Kings when he scored his 802nd career goal, breaking Gordie Howe's record."
+},
+{
+    "question": "What is the name of the sailing race often referred to as the 'America's Cup'?",
+    "options": ["Admiral's Cup","Clipper Race","Volvo Ocean Race","Auld Mug"],
+    "answer": "Auld Mug",
+    "explanation": "The America's Cup trophy is nicknamed the 'Auld Mug'."
+}
+]

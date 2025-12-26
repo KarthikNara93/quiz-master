@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which composer is credited with developing the twelve-tone technique?",
+    "options": ["Igor Stravinsky","Arnold Schoenberg","Alban Berg","Anton Webern"],
+    "answer": "Arnold Schoenberg",
+    "explanation": "Arnold Schoenberg is widely regarded as the primary developer of the twelve-tone technique (also known as dodecaphony)."
+},
+{
+    "question": "What is the name of the musical form that combines elements of the fugue and sonata form?",
+    "options": ["Fugato","Sonata-Fugue","Double Fugue","Fugue Sonata"],
+    "answer": "Fugato",
+    "explanation": "A fugato is a passage in a non-fugal composition that resembles a fugue."
+},
+{
+    "question": "Which opera by Richard Wagner is the first of the four operas that constitute 'Der Ring des Nibelungen'?",
+    "options": ["Die Walküre","Siegfried","Das Rheingold","Götterdämmerung"],
+    "answer": "Das Rheingold",
+    "explanation": "Das Rheingold serves as the prologue to the Ring cycle, setting the stage for the subsequent operas."
+},
+{
+    "question": "What is the term for a melodic phrase or motive that is constantly repeated throughout a musical composition?",
+    "options": ["Ostinato","Sequence","Inversion","Retrograde"],
+    "answer": "Ostinato",
+    "explanation": "An ostinato is a recurring melodic or rhythmic pattern that persists throughout a section or entire piece."
+},
+{
+    "question": "In jazz harmony, what is a 'tritone substitution'?",
+    "options": ["Replacing a dominant chord with a diminished chord","Replacing a dominant chord with another dominant chord a tritone away","Replacing a major chord with a minor chord","Replacing a minor chord with a major chord"],
+    "answer": "Replacing a dominant chord with another dominant chord a tritone away",
+    "explanation": "A tritone substitution involves replacing a dominant 7th chord with another dominant 7th chord whose root is a tritone away, creating a chromatic and altered sound."
+},
+{
+    "question": "Who composed the 'Music for 18 Musicians'?",
+    "options": ["Steve Reich","Philip Glass","Terry Riley","La Monte Young"],
+    "answer": "Steve Reich",
+    "explanation": "Steve Reich composed 'Music for 18 Musicians', a seminal work of minimalist music."
+},
+{
+    "question": "What is the name of the medieval philosophical and musical concept that describes the harmonious relationships between celestial bodies?",
+    "options": ["Musica Universalis","Musica Mundana","Musica Humana","Harmonia Macrocosmica"],
+    "answer": "Musica Universalis",
+    "explanation": "Musica Universalis, or the 'music of the spheres,' posits that the movements of the planets and stars create a form of unheard music."
+},
+{
+    "question": "Which instrument is particularly associated with the development of Bossa Nova?",
+    "options": ["Guitar","Saxophone","Trumpet","Piano"],
+    "answer": "Guitar",
+    "explanation": "The nylon-string classical guitar is central to Bossa Nova's harmonic and rhythmic texture."
+},
+{
+    "question": "What is the term for the compositional technique where the musical material is gradually transformed over time?",
+    "options": ["Metamorphosis","Thematic Transformation","Process Music","Serialism"],
+    "answer": "Thematic Transformation",
+    "explanation": "Thematic transformation is a technique where a musical theme is altered and developed throughout a piece, changing its character and meaning."
+},
+{
+    "question": "Which theorist is known for developing the concept of 'Schenkerian analysis'?",
+    "options": ["Heinrich Schenker","Hugo Riemann","Arnold Schoenberg","Walter Piston"],
+    "answer": "Heinrich Schenker",
+    "explanation": "Heinrich Schenker developed a method of analyzing tonal music that focuses on uncovering the underlying structural framework (Ursatz)."
+},
+{
+    "question": "Which Renaissance composer is renowned for his masses, including the 'Missa Papae Marcelli'?",
+    "options": ["Giovanni Pierluigi da Palestrina","Josquin des Prez","William Byrd","Orlando di Lasso"],
+    "answer": "Giovanni Pierluigi da Palestrina",
+    "explanation": "Palestrina's 'Missa Papae Marcelli' is considered a masterpiece of Renaissance polyphony."
+},
+{
+    "question": "What is the name of the scale used in Indian classical music that corresponds roughly to a melodic framework or mode?",
+    "options": ["Raga","Tala","Sitar","Tabla"],
+    "answer": "Raga",
+    "explanation": "A raga provides the melodic basis for improvisation and composition in Indian classical music."
+},
+{
+    "question": "Which of these composers is NOT part of the Second Viennese School?",
+    "options": ["Anton Webern","Alban Berg","Arnold Schoenberg","Gustav Mahler"],
+    "answer": "Gustav Mahler",
+    "explanation": "While influential on the Second Viennese School, Mahler's compositional style is rooted in late Romanticism, not the atonal and twelve-tone techniques developed by Schoenberg, Berg, and Webern."
+},
+{
+    "question": "What is the term for a short, recurring musical idea associated with a person, object, or idea in a dramatic work, particularly in Wagnerian opera?",
+    "options": ["Leitmotif","Idée fixe","Thematic transformation","Motif"],
+    "answer": "Leitmotif",
+    "explanation": "A leitmotif is a musical theme or motive associated with a specific element in a dramatic work, used to signify its presence or recurrence."
+},
+{
+    "question": "Which of the following is a type of Japanese court music?",
+    "options": ["Gagaku","Noh","Kabuki","Bunraku"],
+    "answer": "Gagaku",
+    "explanation": "Gagaku is a type of Japanese classical music that has been performed at the Imperial Court for centuries."
+},
+{
+    "question": "What is the term for a vocal technique involving rapid alternation between the head and chest voice, often used in yodeling and some forms of folk singing?",
+    "options": ["Register break","Falsetto","Glottal stop","Vocal fry"],
+    "answer": "Register break",
+    "explanation": "The register break is the point where the vocal folds transition between vocal registers, and manipulating this break is key to yodeling and similar techniques."
+},
+{
+    "question": "Which composer is known for his use of prepared piano?",
+    "options": ["John Cage","Henry Cowell","George Crumb","Morton Feldman"],
+    "answer": "John Cage",
+    "explanation": "John Cage is most famous for his prepared piano works, where objects are placed on or between the strings to alter the instrument's timbre."
+},
+{
+    "question": "What is the name for the lowest vocal range, typically found in male singers?",
+    "options": ["Bass","Tenor","Baritone","Contralto"],
+    "answer": "Bass",
+    "explanation": "The bass is the lowest of the male vocal ranges."
+},
+{
+    "question": "Which of these is NOT a type of musical texture?",
+    "options": ["Homophony","Polyphony","Heterophony","Duophony"],
+    "answer": "Duophony",
+    "explanation": "Homophony, polyphony, and heterophony are established musical textures. Duophony is not a recognized term in music theory."
+},
+{
+    "question": "What is the name of the medieval system of solmization syllables developed by Guido of Arezzo?",
+    "options": ["Guidonian Hand","Hexachord","Neume","Organum"],
+    "answer": "Guidonian Hand",
+    "explanation": "The Guidonian Hand was a mnemonic device to assist singers in learning to sight-read. It is linked to the hexachord system which Guido developed. "
+},
+{
+    "question": "Which musical movement is characterized by a return to tonality and simpler musical forms after a period of atonal experimentation?",
+    "options": ["Neoclassicism","Minimalism","Serialism","Expressionism"],
+    "answer": "Neoclassicism",
+    "explanation": "Neoclassicism is defined by a return to order, balance, clarity, and emotional restraint reminiscent of 18th-century music."
+},
+{
+    "question": "In ethnomusicology, what does the term 'emic' perspective refer to?",
+    "options": ["An insider's perspective","An outsider's perspective","A historical perspective","A comparative perspective"],
+    "answer": "An insider's perspective",
+    "explanation": "The 'emic' perspective involves understanding a culture from the viewpoint of someone within that culture."
+},
+{
+    "question": "Which of the following is a characteristic feature of Klezmer music?",
+    "options": ["Use of modes similar to Eastern European folk music","Emphasis on improvisation and ornamentation","Frequent use of clarinet and accordion","All of the above"],
+    "answer": "All of the above",
+    "explanation": "Klezmer music blends Eastern European Jewish folk traditions with improvisation and features instruments like the clarinet and accordion."
+},
+{
+    "question": "What is the name of the effect produced when two slightly different frequencies are sounded together?",
+    "options": ["Beats","Resonance","Harmonics","Overtones"],
+    "answer": "Beats",
+    "explanation": "Beats occur due to the interference of sound waves with slightly different frequencies, creating a periodic variation in amplitude."
+},
+{
+    "question": "Which 20th century composer experimented extensively with microtonal music?",
+    "options": ["Harry Partch","Charles Ives","Bela Bartok","Igor Stravinsky"],
+    "answer": "Harry Partch",
+    "explanation": "Harry Partch constructed custom-made instruments to play his microtonal compositions, which divided the octave into more than the traditional 12 tones."
+},
+{
+    "question": "What is the term for the alteration of a pitch by a quarter step, common in some Middle Eastern musical traditions?",
+    "options": ["Neutral tone","Microtone","Accidental","Chromaticism"],
+    "answer": "Neutral tone",
+    "explanation": "A neutral tone is a pitch that lies approximately halfway between a major and minor interval, often described as a quarter step deviation from a standard pitch."
+},
+{
+    "question": "Which type of early music notation used symbols to indicate melodic direction and rhythmic values, but not specific pitches?",
+    "options": ["Neumatic Notation","Mensural Notation","Tablature","Figured Bass"],
+    "answer": "Neumatic Notation",
+    "explanation": "Neumatic notation predates modern staff notation and provided a visual guide to the melodic contour."
+},
+{
+    "question": "In music copyright law, what is a 'mechanical license' primarily used for?",
+    "options": ["To reproduce and distribute copyrighted songs on recordings","To publicly perform copyrighted songs","To create derivative works of copyrighted songs","To synchronize copyrighted songs with visual media"],
+    "answer": "To reproduce and distribute copyrighted songs on recordings",
+    "explanation": "A mechanical license grants the right to reproduce and distribute a copyrighted musical work in a physical or digital format (e.g., CDs, downloads, streaming)."
+},
+{
+    "question": "Which of these genres is NOT directly derived from blues music?",
+    "options": ["Rock and Roll","Jazz","Country","Classical"],
+    "answer": "Classical",
+    "explanation": "While blues has influenced many genres, it is not a direct ancestor of classical music."
+},
+{
+    "question": "Which Baroque composer is renowned for his treatise on harmony, 'Traité de l'harmonie réduite à ses principes naturels'?",
+    "options": ["Jean-Philippe Rameau","Johann Sebastian Bach","George Frideric Handel","Claudio Monteverdi"],
+    "answer": "Jean-Philippe Rameau",
+    "explanation": "Rameau's treatise formalized the concepts of tonal harmony, including chord inversions and the fundamental bass."
+}
+]

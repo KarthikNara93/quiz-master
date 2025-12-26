@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the area of a triangle with a base of 10 cm and a height of 7 cm?",
+    "options": ["70 sq cm","35 sq cm","17 sq cm","50 sq cm"],
+    "answer": "35 sq cm",
+    "explanation": "The area of a triangle is calculated as (1/2) * base * height. In this case, (1/2) * 10 cm * 7 cm = 35 sq cm."
+},
+{
+    "question": "Solve for x: 3x + 5 = 14",
+    "options": ["x = 6","x = 3","x = 9","x = 1"],
+    "answer": "x = 3",
+    "explanation": "Subtract 5 from both sides: 3x = 9. Then divide by 3: x = 3."
+},
+{
+    "question": "What is the value of 5! (5 factorial)?",
+    "options": ["15","25","120","60"],
+    "answer": "120",
+    "explanation": "5! = 5 * 4 * 3 * 2 * 1 = 120"
+},
+{
+    "question": "If a circle has a radius of 4, what is its circumference?",
+    "options": ["8π","4π","16π","2π"],
+    "answer": "8π",
+    "explanation": "Circumference of a circle is 2πr, where r is the radius. So, 2 * π * 4 = 8π"
+},
+{
+    "question": "What is the square root of 144?",
+    "options": ["10","12","14","16"],
+    "answer": "12",
+    "explanation": "The square root of 144 is 12 because 12 * 12 = 144."
+},
+{
+    "question": "What is 25% of 80?",
+    "options": ["10","15","20","25"],
+    "answer": "20",
+    "explanation": "25% is equivalent to 1/4. So, (1/4) * 80 = 20."
+},
+{
+    "question": "If the angles of a triangle are x, x+20, and 2x, what is the value of x?",
+    "options": ["30","40","50","60"],
+    "answer": "40",
+    "explanation": "The sum of angles in a triangle is 180. So, x + x + 20 + 2x = 180.  4x + 20 = 180. 4x = 160. x = 40."
+},
+{
+    "question": "What is the volume of a cube with side length 3?",
+    "options": ["9","12","27","81"],
+    "answer": "27",
+    "explanation": "The volume of a cube is side * side * side. So, 3 * 3 * 3 = 27."
+},
+{
+    "question": "Solve for x: x/2 - 3 = 1",
+    "options": ["x = 2","x = 4","x = 6","x = 8"],
+    "answer": "x = 8",
+    "explanation": "Add 3 to both sides: x/2 = 4. Multiply both sides by 2: x = 8."
+},
+{
+    "question": "What is the next number in the sequence: 2, 6, 12, 20, ...?",
+    "options": ["24","28","30","32"],
+    "answer": "30",
+    "explanation": "The sequence adds increasing even numbers: +4, +6, +8, so the next addition is +10. 20 + 10 = 30."
+},
+{
+    "question": "What is the value of 2³ + 3²?",
+    "options": ["13","17","15","21"],
+    "answer": "17",
+    "explanation": "2³ = 2*2*2 = 8 and 3² = 3*3 = 9. So, 8 + 9 = 17."
+},
+{
+    "question": "What is the slope of the line y = 2x + 5?",
+    "options": ["2","5","7","-2"],
+    "answer": "2",
+    "explanation": "In the slope-intercept form y = mx + b, m represents the slope. Here, m = 2."
+},
+{
+    "question": "If a train travels 120 miles in 2 hours, what is its average speed?",
+    "options": ["40 mph","60 mph","80 mph","100 mph"],
+    "answer": "60 mph",
+    "explanation": "Speed = Distance / Time. So, 120 miles / 2 hours = 60 mph."
+},
+{
+    "question": "What is the least common multiple (LCM) of 4 and 6?",
+    "options": ["6","8","12","24"],
+    "answer": "12",
+    "explanation": "The multiples of 4 are 4, 8, 12, 16,... and the multiples of 6 are 6, 12, 18,... The smallest multiple they share is 12."
+},
+{
+    "question": "What is the value of (-3) * (-4) ?",
+    "options": ["-12","12","-7","7"],
+    "answer": "12",
+    "explanation": "A negative number multiplied by a negative number is positive. -3 * -4 = 12."
+},
+{
+    "question": "What is the area of a circle with a diameter of 6?",
+    "options": ["6π","9π","12π","36π"],
+    "answer": "9π",
+    "explanation": "The radius is half the diameter, so the radius is 3. The area of a circle is πr², so π * 3² = 9π."
+},
+{
+    "question": "What is the sum of the first 10 positive integers?",
+    "options": ["45","50","55","60"],
+    "answer": "55",
+    "explanation": "The sum of the first n integers is n(n+1)/2. So, 10(10+1)/2 = 10(11)/2 = 110/2 = 55."
+},
+{
+    "question": "Solve for x: 2(x - 1) = 6",
+    "options": ["x = 2","x = 3","x = 4","x = 5"],
+    "answer": "x = 4",
+    "explanation": "Distribute the 2: 2x - 2 = 6. Add 2 to both sides: 2x = 8. Divide by 2: x = 4."
+},
+{
+    "question": "What is the greatest common divisor (GCD) of 12 and 18?",
+    "options": ["3","6","9","12"],
+    "answer": "6",
+    "explanation": "The factors of 12 are 1, 2, 3, 4, 6, 12. The factors of 18 are 1, 2, 3, 6, 9, 18. The greatest factor they share is 6."
+},
+{
+    "question": "What is 15% of 200?",
+    "options": ["10","20","30","40"],
+    "answer": "30",
+    "explanation": "15% is equivalent to 0.15. So, 0.15 * 200 = 30."
+},
+{
+    "question": "If a rectangle has a length of 8 and a width of 5, what is its perimeter?",
+    "options": ["13","26","40","20"],
+    "answer": "26",
+    "explanation": "The perimeter of a rectangle is 2(length + width). So, 2(8 + 5) = 2(13) = 26."
+},
+{
+    "question": "What is the value of √81 - √25 ?",
+    "options": ["4","6","14","56"],
+    "answer": "4",
+    "explanation": "The square root of 81 is 9 and the square root of 25 is 5. So, 9 - 5 = 4."
+},
+{
+    "question": "What is the reciprocal of 5/8?",
+    "options": ["-5/8","8/5","5/8","-8/5"],
+    "answer": "8/5",
+    "explanation": "The reciprocal of a fraction is obtained by swapping the numerator and the denominator. The reciprocal of 5/8 is 8/5."
+},
+{
+    "question": "What is the mode of the following data set: 2, 3, 3, 4, 5, 5, 5, 6?",
+    "options": ["2","3","4","5"],
+    "answer": "5",
+    "explanation": "The mode is the value that appears most frequently in a data set. In this case, 5 appears three times, which is more than any other number."
+},
+{
+    "question": "Solve for x: 4x - 7 = 5",
+    "options": ["x = 1","x = 2","x = 3","x = 4"],
+    "answer": "x = 3",
+    "explanation": "Add 7 to both sides: 4x = 12. Then divide both sides by 4: x = 3."
+},
+{
+    "question": "What is the sum of the interior angles of a pentagon?",
+    "options": ["180 degrees","360 degrees","540 degrees","720 degrees"],
+    "answer": "540 degrees",
+    "explanation": "The sum of the interior angles of a polygon with n sides is (n-2) * 180 degrees. For a pentagon (5 sides), it's (5-2) * 180 = 3 * 180 = 540 degrees."
+},
+{
+    "question": "What is the area of a parallelogram with a base of 12 and a height of 5?",
+    "options": ["17","30","60","120"],
+    "answer": "60",
+    "explanation": "The area of a parallelogram is base * height. So, 12 * 5 = 60."
+},
+{
+    "question": "If y = x² + 3, what is the value of y when x = 4?",
+    "options": ["7","11","16","19"],
+    "answer": "19",
+    "explanation": "Substitute x = 4 into the equation: y = 4² + 3 = 16 + 3 = 19."
+},
+{
+    "question": "What is 10% of 30% of 100?",
+    "options": ["3","10","30","100"],
+    "answer": "3",
+    "explanation": "30% of 100 is 30. 10% of 30 is 3."
+},
+{
+    "question": "What is the value of (4 + 2) / 3 - 1?",
+    "options": ["0","1","2","3"],
+    "answer": "1",
+    "explanation": "Following order of operations, (4+2) = 6. Then 6/3 = 2. Finally, 2-1 = 1."
+}
+]

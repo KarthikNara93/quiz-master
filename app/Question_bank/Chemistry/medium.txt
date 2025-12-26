@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which of the following elements is a halogen?",
+    "options": ["Sodium","Potassium","Chlorine","Calcium"],
+    "answer": "Chlorine",
+    "explanation": "Halogens are Group 17 elements, and Chlorine is a halogen."
+},
+{
+    "question": "What type of chemical bond involves the sharing of electrons?",
+    "options": ["Ionic bond","Covalent bond","Metallic bond","Hydrogen bond"],
+    "answer": "Covalent bond",
+    "explanation": "Covalent bonds are formed by the sharing of electrons between atoms."
+},
+{
+    "question": "What is the molar mass of water (H2O)?",
+    "options": ["16 g/mol","17 g/mol","18 g/mol","19 g/mol"],
+    "answer": "18 g/mol",
+    "explanation": "H2O has a molar mass of approximately (2*1) + 16 = 18 g/mol."
+},
+{
+    "question": "Which of the following is an example of a homogeneous mixture?",
+    "options": ["Oil and water","Sand and water","Saltwater","Orange juice"],
+    "answer": "Saltwater",
+    "explanation": "Saltwater is a homogeneous mixture because the salt is evenly distributed throughout the water."
+},
+{
+    "question": "What is the pH of a neutral solution?",
+    "options": ["0","7","14","1"],
+    "answer": "7",
+    "explanation": "A neutral solution has a pH of 7."
+},
+{
+    "question": "What is the oxidation number of oxygen in most compounds?",
+    "options": ["-1","0","-2","+2"],
+    "answer": "-2",
+    "explanation": "Oxygen typically has an oxidation number of -2 in compounds."
+},
+{
+    "question": "Which gas is primarily responsible for the greenhouse effect?",
+    "options": ["Oxygen","Nitrogen","Carbon dioxide","Hydrogen"],
+    "answer": "Carbon dioxide",
+    "explanation": "Carbon dioxide is the primary greenhouse gas responsible for trapping heat in the Earth's atmosphere."
+},
+{
+    "question": "What is the process of a solid changing directly into a gas called?",
+    "options": ["Melting","Boiling","Sublimation","Condensation"],
+    "answer": "Sublimation",
+    "explanation": "Sublimation is the process of a substance changing directly from a solid to a gas without passing through the liquid state."
+},
+{
+    "question": "Which of the following is a strong acid?",
+    "options": ["Acetic acid","Hydrofluoric acid","Hydrochloric acid","Carbonic acid"],
+    "answer": "Hydrochloric acid",
+    "explanation": "Hydrochloric acid (HCl) is a strong acid that completely dissociates in water."
+},
+{
+    "question": "What is the general formula for an alkane?",
+    "options": ["CnH2n+2","CnH2n","CnH2n-2","CnHn"],
+    "answer": "CnH2n+2",
+    "explanation": "The general formula for an alkane is CnH2n+2, where n is the number of carbon atoms."
+},
+{
+    "question": "Which of the following is a colligative property?",
+    "options": ["Density","Color","Boiling point elevation","Flammability"],
+    "answer": "Boiling point elevation",
+    "explanation": "Boiling point elevation is a colligative property, meaning it depends on the concentration of solute particles, not their identity."
+},
+{
+    "question": "What is the function of a catalyst?",
+    "options": ["Increase activation energy","Decrease reaction rate","Decrease activation energy","Increase product yield"],
+    "answer": "Decrease activation energy",
+    "explanation": "A catalyst decreases the activation energy of a reaction, thereby speeding it up."
+},
+{
+    "question": "Which of the following is an example of an endothermic process?",
+    "options": ["Combustion","Freezing","Melting","Condensation"],
+    "answer": "Melting",
+    "explanation": "Melting is an endothermic process because it requires the absorption of heat."
+},
+{
+    "question": "What type of reaction is the burning of wood?",
+    "options": ["Decomposition","Synthesis","Combustion","Neutralization"],
+    "answer": "Combustion",
+    "explanation": "The burning of wood is a combustion reaction, involving rapid reaction with oxygen."
+},
+{
+    "question": "Which of the following represents the ideal gas law?",
+    "options": ["PV = nRT","PV = constant","V/T = constant","P1V1 = P2V2"],
+    "answer": "PV = nRT",
+    "explanation": "The ideal gas law is represented by the equation PV = nRT, where P is pressure, V is volume, n is the number of moles, R is the ideal gas constant, and T is temperature."
+},
+{
+    "question": "What is the IUPAC name for CH3CH2OH?",
+    "options": ["Methanol","Ethanol","Propanol","Butanol"],
+    "answer": "Ethanol",
+    "explanation": "CH3CH2OH is ethanol, an alcohol with two carbon atoms."
+},
+{
+    "question": "Which of the following elements has the highest electronegativity?",
+    "options": ["Sodium","Chlorine","Potassium","Magnesium"],
+    "answer": "Chlorine",
+    "explanation": "Chlorine has the highest electronegativity among the options listed."
+},
+{
+    "question": "What is the empirical formula of C6H12O6?",
+    "options": ["C6H12O6","C3H6O3","CH2O","C2H4O2"],
+    "answer": "CH2O",
+    "explanation": "The empirical formula is the simplest whole-number ratio of atoms in a compound. For C6H12O6, this is CH2O."
+},
+{
+    "question": "Which of the following is a buffer solution?",
+    "options": ["Strong acid only","Strong base only","Weak acid and its conjugate base","Strong acid and strong base"],
+    "answer": "Weak acid and its conjugate base",
+    "explanation": "A buffer solution contains a weak acid and its conjugate base or a weak base and its conjugate acid, allowing it to resist changes in pH."
+},
+{
+    "question": "What type of isomer has the same molecular formula but different connectivity?",
+    "options": ["Geometric isomers","Optical isomers","Structural isomers","Stereoisomers"],
+    "answer": "Structural isomers",
+    "explanation": "Structural isomers have the same molecular formula but different bonding arrangements of atoms."
+},
+{
+    "question": "What is the main component of natural gas?",
+    "options": ["Ethane","Propane","Methane","Butane"],
+    "answer": "Methane",
+    "explanation": "Methane is the main component of natural gas."
+},
+{
+    "question": "Which of the following is a radioactive element?",
+    "options": ["Calcium","Iron","Uranium","Copper"],
+    "answer": "Uranium",
+    "explanation": "Uranium is a radioactive element."
+},
+{
+    "question": "What is the chemical formula for ammonia?",
+    "options": ["H2O","CO2","NH3","CH4"],
+    "answer": "NH3",
+    "explanation": "The chemical formula for ammonia is NH3."
+},
+{
+    "question": "Which of the following describes Charles's Law?",
+    "options": ["P1V1 = P2V2","V1/T1 = V2/T2","PV = nRT","P1/T1 = P2/T2"],
+    "answer": "V1/T1 = V2/T2",
+    "explanation": "Charles's Law states that the volume of a gas is directly proportional to its absolute temperature when pressure is held constant (V1/T1 = V2/T2)."
+},
+{
+    "question": "What type of reaction produces a salt and water?",
+    "options": ["Combustion","Neutralization","Decomposition","Oxidation"],
+    "answer": "Neutralization",
+    "explanation": "A neutralization reaction is the reaction between an acid and a base, which produces a salt and water."
+},
+{
+    "question": "Which of the following affects the rate of a chemical reaction?",
+    "options": ["Volume","Pressure","Temperature","Density"],
+    "answer": "Temperature",
+    "explanation": "Temperature affects the rate of a chemical reaction, typically increasing the rate as temperature increases."
+},
+{
+    "question": "What is the strongest intermolecular force?",
+    "options": ["Dipole-dipole forces","Hydrogen bonding","London dispersion forces","Ion-dipole forces"],
+    "answer": "Hydrogen bonding",
+    "explanation": "Hydrogen bonding is a particularly strong type of dipole-dipole interaction and is the strongest of the listed intermolecular forces."
+},
+{
+    "question": "What is the change in enthalpy called when a substance is dissolved in a solvent?",
+    "options": ["Heat of fusion","Heat of vaporization","Heat of solution","Heat of formation"],
+    "answer": "Heat of solution",
+    "explanation": "The enthalpy change when a substance is dissolved in a solvent is called the heat of solution."
+},
+{
+    "question": "What is the charge of a cation?",
+    "options": ["Negative","Neutral","Positive","Variable"],
+    "answer": "Positive",
+    "explanation": "A cation is a positively charged ion."
+},
+{
+    "question": "Which of the following represents a Bronsted-Lowry acid?",
+    "options": ["Electron pair acceptor","Electron pair donor","Proton donor","Proton acceptor"],
+    "answer": "Proton donor",
+    "explanation": "A Bronsted-Lowry acid is a proton (H+) donor."
+}
+]

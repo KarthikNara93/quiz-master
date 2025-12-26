@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the purpose of a bond's credit rating?",
+    "options": ["To determine the coupon rate of the bond","To assess the issuer's ability to repay the debt","To measure the bond's liquidity","To calculate the bond's duration"],
+    "answer": "To assess the issuer's ability to repay the debt",
+    "explanation": "Credit ratings indicate the creditworthiness of a bond issuer, helping investors assess the risk of default."
+},
+{
+    "question": "Which of the following best describes diversification in investment?",
+    "options": ["Investing in a single high-growth stock","Spreading investments across various asset classes","Focusing on investments in a specific geographic region","Investing only in government bonds"],
+    "answer": "Spreading investments across various asset classes",
+    "explanation": "Diversification reduces risk by allocating investments among different asset classes, industries, and geographic regions."
+},
+{
+    "question": "What is the Time Value of Money?",
+    "options": ["The concept that money loses value over time due to inflation","The idea that money available today is worth more than the same amount in the future","A method of calculating the intrinsic value of a company","The rate at which money depreciates over time"],
+    "answer": "The idea that money available today is worth more than the same amount in the future",
+    "explanation": "The Time Value of Money states that a sum of money is worth more now than the same sum will be at a future date due to its earning potential in the interim."
+},
+{
+    "question": "What does Beta measure in finance?",
+    "options": ["A company's profitability","A stock's volatility relative to the market","The dividend yield of a stock","A company's debt-to-equity ratio"],
+    "answer": "A stock's volatility relative to the market",
+    "explanation": "Beta measures the systematic risk of a security or portfolio compared to the market as a whole."
+},
+{
+    "question": "What is the Efficient Market Hypothesis?",
+    "options": ["The theory that markets always underreact to new information","The idea that markets are perfectly rational and prices always reflect all available information","The belief that technical analysis is the most effective investment strategy","The concept that government regulation always improves market efficiency"],
+    "answer": "The idea that markets are perfectly rational and prices always reflect all available information",
+    "explanation": "The Efficient Market Hypothesis (EMH) suggests that asset prices fully reflect all available information. There are different forms of EMH (weak, semi-strong, and strong)."
+},
+{
+    "question": "What is the primary goal of financial management?",
+    "options": ["To maximize shareholder wealth","To minimize expenses","To increase sales revenue","To maintain a high cash balance"],
+    "answer": "To maximize shareholder wealth",
+    "explanation": "The primary goal of financial management is to maximize the value of the firm for its owners (shareholders)."
+},
+{
+    "question": "What is the Capital Asset Pricing Model (CAPM) used for?",
+    "options": ["To predict future interest rates","To calculate the required rate of return for an investment","To analyze a company's financial statements","To determine the optimal capital structure"],
+    "answer": "To calculate the required rate of return for an investment",
+    "explanation": "CAPM is used to determine the expected or required rate of return for an asset or investment, considering its risk relative to the market."
+},
+{
+    "question": "What is inflation?",
+    "options": ["A decrease in the general price level of goods and services","A sustained increase in the general price level of goods and services","A period of economic recession","A period of rapid economic growth"],
+    "answer": "A sustained increase in the general price level of goods and services",
+    "explanation": "Inflation is a general increase in prices and a fall in the purchasing value of money."
+},
+{
+    "question": "What is a stock split?",
+    "options": ["A company buying back its own shares","A company merging with another company","A company dividing its existing shares into multiple shares","A company issuing new bonds"],
+    "answer": "A company dividing its existing shares into multiple shares",
+    "explanation": "A stock split increases the number of shares outstanding, while decreasing the price per share proportionally, without changing the company's market capitalization."
+},
+{
+    "question": "What is the difference between a defined benefit plan and a defined contribution plan?",
+    "options": ["Defined benefit plans are managed by the employee, while defined contribution plans are managed by the employer.","Defined benefit plans guarantee a specific payout at retirement, while defined contribution plans depend on investment performance.","Defined benefit plans are always better than defined contribution plans.","Defined contribution plans are always better than defined benefit plans."],
+    "answer": "Defined benefit plans guarantee a specific payout at retirement, while defined contribution plans depend on investment performance.",
+    "explanation": "Defined benefit plans promise a specific pension payment at retirement, whereas defined contribution plans depend on the contributions made and the performance of the investments."
+},
+{
+    "question": "What is an annuity?",
+    "options": ["A type of loan","A series of payments made or received over a specified period","A single lump-sum investment","A type of insurance policy"],
+    "answer": "A series of payments made or received over a specified period",
+    "explanation": "An annuity is a series of payments made or received at regular intervals over a specified period of time."
+},
+{
+    "question": "What is a derivative?",
+    "options": ["A type of stock","A financial contract whose value is derived from an underlying asset","A government bond","A savings account"],
+    "answer": "A financial contract whose value is derived from an underlying asset",
+    "explanation": "A derivative is a financial security with a value that is reliant upon or derived from, an underlying asset or group of assets."
+},
+{
+    "question": "What is EBITDA?",
+    "options": ["Earnings Before Interest, Taxes, Depreciation, and Amortization","Earnings After Interest, Taxes, Depreciation, and Amortization","Expenses Before Interest, Taxes, Depreciation, and Amortization","Expenses After Interest, Taxes, Depreciation, and Amortization"],
+    "answer": "Earnings Before Interest, Taxes, Depreciation, and Amortization",
+    "explanation": "EBITDA is a measure of a company's profitability before taking into account interest, taxes, depreciation, and amortization."
+},
+{
+    "question": "What is the debt-to-equity ratio?",
+    "options": ["A measure of a company's profitability","A measure of a company's leverage","A measure of a company's liquidity","A measure of a company's efficiency"],
+    "answer": "A measure of a company's leverage",
+    "explanation": "The debt-to-equity ratio is a financial ratio that compares a company's total debt to its total equity, used to evaluate its financial leverage."
+},
+{
+    "question": "What is a mutual fund?",
+    "options": ["A type of individual stock","A professionally managed investment fund that pools money from many investors to purchase securities","A type of government bond","A savings account with a high interest rate"],
+    "answer": "A professionally managed investment fund that pools money from many investors to purchase securities",
+    "explanation": "A mutual fund is a professionally managed investment fund that pools money from many investors to purchase stocks, bonds, or other securities."
+},
+{
+    "question": "What is the purpose of a stock index?",
+    "options": ["To track the performance of a specific stock","To measure the overall performance of a market or sector","To determine the credit rating of a company","To set interest rates"],
+    "answer": "To measure the overall performance of a market or sector",
+    "explanation": "A stock index is a measure of the overall performance of a market or a specific segment of the market, calculated from the prices of a selected group of stocks."
+},
+{
+    "question": "What is insider trading?",
+    "options": ["Trading stocks based on publicly available information","Trading stocks based on non-public, confidential information","Trading stocks through a registered broker","Trading stocks with the intention of manipulating the market"],
+    "answer": "Trading stocks based on non-public, confidential information",
+    "explanation": "Insider trading is the illegal practice of trading on the stock exchange to one's own advantage through having access to confidential information."
+},
+{
+    "question": "What is hedging?",
+    "options": ["A strategy to increase investment risk","A strategy to reduce investment risk","A strategy to guarantee investment returns","A strategy to avoid taxes"],
+    "answer": "A strategy to reduce investment risk",
+    "explanation": "Hedging is an investment strategy designed to reduce the risk of adverse price movements in an asset. Typically, a hedge involves taking an offsetting position in a related security."
+},
+{
+    "question": "What is compound interest?",
+    "options": ["Interest calculated only on the principal amount","Interest calculated on the principal amount and the accumulated interest","Simple interest","Interest that decreases over time"],
+    "answer": "Interest calculated on the principal amount and the accumulated interest",
+    "explanation": "Compound interest is the interest calculated on the initial principal, which also includes all of the accumulated interest from previous periods on a deposit or loan."
+},
+{
+    "question": "What is the present value of an investment?",
+    "options": ["The future value of an investment","The current worth of a future sum of money, given a specified rate of return","The historical cost of an investment","The investment's dividend yield"],
+    "answer": "The current worth of a future sum of money, given a specified rate of return",
+    "explanation": "The present value is the current worth of a future sum of money or stream of cash flows, given a specified rate of return. Future cash flows are discounted at the discount rate, and the higher the discount rate, the lower the present value of the future cash flows."
+},
+{
+    "question": "What is depreciation?",
+    "options": ["An increase in the value of an asset","The allocation of the cost of an asset over its useful life","A decrease in the market interest rates","The process of selling assets"],
+    "answer": "The allocation of the cost of an asset over its useful life",
+    "explanation": "Depreciation is an accounting method of allocating the cost of a tangible asset over its useful life to reflect the asset's wear and tear."
+},
+{
+    "question": "What is a budget surplus?",
+    "options": ["When government spending exceeds government revenue","When government revenue exceeds government spending","When government spending equals government revenue","When a country has a trade deficit"],
+    "answer": "When government revenue exceeds government spending",
+    "explanation": "A budget surplus occurs when government revenue is greater than government spending."
+},
+{
+    "question": "What does GDP stand for?",
+    "options": ["Gross Domestic Product","General Debt Percentage","Guaranteed Dividend Payment","Government Development Plan"],
+    "answer": "Gross Domestic Product",
+    "explanation": "GDP stands for Gross Domestic Product, which is the total value of goods and services produced in a country within a specific time period."
+},
+{
+    "question": "What is the difference between a bull market and a bear market?",
+    "options": ["A bull market is characterized by rising prices, while a bear market is characterized by falling prices.","A bull market is characterized by falling prices, while a bear market is characterized by rising prices.","A bull market is a market for bonds, while a bear market is a market for stocks.","A bull market is a market for large companies, while a bear market is a market for small companies."],
+    "answer": "A bull market is characterized by rising prices, while a bear market is characterized by falling prices.",
+    "explanation": "A bull market is a period of rising prices in a market, while a bear market is a period of falling prices."
+},
+{
+    "question": "What is liquidity in finance?",
+    "options": ["The ability to convert an asset into cash quickly and easily","The profitability of an investment","The volatility of a stock price","The long-term growth potential of a company"],
+    "answer": "The ability to convert an asset into cash quickly and easily",
+    "explanation": "Liquidity refers to how easily an asset can be converted into cash without significantly affecting its market price."
+},
+{
+    "question": "What is a prospectus?",
+    "options": ["A financial statement of a company","A legal document that describes a security being offered for sale to the public","A research report on a specific stock","A government regulation regarding financial reporting"],
+    "answer": "A legal document that describes a security being offered for sale to the public",
+    "explanation": "A prospectus is a formal legal document that is required by and filed with the Securities and Exchange Commission (SEC) that provides details about an investment offering to the public."
+},
+{
+    "question": "What is working capital?",
+    "options": ["A company's long-term assets","A company's current assets minus its current liabilities","A company's total equity","A company's retained earnings"],
+    "answer": "A company's current assets minus its current liabilities",
+    "explanation": "Working capital is the difference between a company's current assets (e.g., cash, accounts receivable, inventory) and its current liabilities (e.g., accounts payable, short-term debt)."
+},
+{
+    "question": "What is opportunity cost?",
+    "options": ["The cost of goods sold","The potential benefit that is given up when one alternative is chosen over another","The actual cost of an investment","The depreciation expense on an asset"],
+    "answer": "The potential benefit that is given up when one alternative is chosen over another",
+    "explanation": "Opportunity cost is the value of the next best alternative that is foregone when making a decision."
+},
+{
+    "question": "What is a Ponzi scheme?",
+    "options": ["A legitimate investment strategy","A fraudulent investment scheme where returns are paid to existing investors from funds collected from new investors","A type of government bond","A savings account with a guaranteed high return"],
+    "answer": "A fraudulent investment scheme where returns are paid to existing investors from funds collected from new investors",
+    "explanation": "A Ponzi scheme is a fraudulent investment operation that pays returns to its investors from their own money or the money paid by subsequent investors, rather than from profit earned by the individual or organization running the operation."
+},
+{
+    "question": "What is the Sharpe Ratio?",
+    "options": ["A measure of a company's profitability","A measure of risk-adjusted return","A measure of a company's debt","A measure of market efficiency"],
+    "answer": "A measure of risk-adjusted return",
+    "explanation": "The Sharpe Ratio measures the excess return per unit of risk in an investment asset or a trading strategy. It is defined as the difference between the returns of the investment and the risk-free return, divided by the standard deviation of the investment."
+}
+]

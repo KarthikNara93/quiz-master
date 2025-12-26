@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which treaty officially ended the War of the Pacific between Chile, Bolivia, and Peru?",
+    "options": ["Treaty of Lima","Treaty of Valparaiso","Treaty of Ancon","Treaty of Santiago"],
+    "answer": "Treaty of Ancon",
+    "explanation": "The Treaty of Ancon, signed in 1883, formally ended the War of the Pacific. Bolivia did not sign the treaty, and the dispute over access to the sea continues to this day."
+},
+{
+    "question": "What is the name of the theoretical supercontinent that existed before Pangaea?",
+    "options": ["Rodinia","Eurasia","Gondwana","Laurasia"],
+    "answer": "Rodinia",
+    "explanation": "Rodinia is the name given to the supercontinent believed to have existed before Pangaea, approximately 1.1 billion to 750 million years ago."
+},
+{
+    "question": "Which element has the highest first ionization energy?",
+    "options": ["Sodium","Helium","Fluorine","Cesium"],
+    "answer": "Helium",
+    "explanation": "Helium has the highest first ionization energy because it has a full valence shell, making it very stable and difficult to remove an electron."
+},
+{
+    "question": "Who proposed the 'Anthropic Principle' in cosmology?",
+    "options": ["Stephen Hawking","Brandon Carter","Roger Penrose","Edwin Hubble"],
+    "answer": "Brandon Carter",
+    "explanation": "Brandon Carter, an Australian astrophysicist, first proposed the Anthropic Principle in 1973."
+},
+{
+    "question": "What is the name given to the phenomenon where a celestial body appears to change position against the background of distant stars, as seen through the Earth's orbit?",
+    "options": ["Aberration","Refraction","Parallax","Occultation"],
+    "answer": "Parallax",
+    "explanation": "Parallax is the apparent displacement of an object due to a change in the observer's point of view. It's used to measure the distances to nearby stars."
+},
+{
+    "question": "Which country was the first to grant women the right to vote in a national election?",
+    "options": ["United Kingdom","United States","New Zealand","Australia"],
+    "answer": "New Zealand",
+    "explanation": "New Zealand granted women the right to vote in 1893."
+},
+{
+    "question": "What is the name of the scale used to measure the intensity of tornadoes?",
+    "options": ["Beaufort Scale","Fujita Scale","Saffir-Simpson Scale","Richter Scale"],
+    "answer": "Fujita Scale",
+    "explanation": "The Fujita scale, and later the Enhanced Fujita scale, is used to measure the intensity of tornadoes based on the damage they cause."
+},
+{
+    "question": "Which philosopher is credited with the idea of 'categorical imperative'?",
+    "options": ["John Locke","Immanuel Kant","David Hume","Jean-Jacques Rousseau"],
+    "answer": "Immanuel Kant",
+    "explanation": "Immanuel Kant developed the concept of the categorical imperative, a central philosophical concept in his ethical theory."
+},
+{
+    "question": "What is the name of the current Secretary-General of the Organisation for Economic Co-operation and Development (OECD)?",
+    "options": ["Christine Lagarde","Angel Gurría","Mathias Cormann","Pascal Lamy"],
+    "answer": "Mathias Cormann",
+    "explanation": "Mathias Cormann is the current Secretary-General of the OECD, taking office in 2021."
+},
+{
+    "question": "Which battle is considered the turning point of the Eastern Front in World War II?",
+    "options": ["Battle of Moscow","Battle of Stalingrad","Battle of Kursk","Operation Barbarossa"],
+    "answer": "Battle of Stalingrad",
+    "explanation": "The Battle of Stalingrad is considered the turning point of the Eastern Front. It marked the beginning of the Soviet Union's advance towards Germany."
+},
+{
+    "question": "What is the name of the deepest point in the Arctic Ocean?",
+    "options": ["Fram Basin","Eurasian Basin","Molloy Deep","Canada Basin"],
+    "answer": "Molloy Deep",
+    "explanation": "The Molloy Deep, located in the Fram Strait, is the deepest point in the Arctic Ocean, reaching a depth of over 5,600 meters."
+},
+{
+    "question": "Which scientist is credited with the discovery of the neutron?",
+    "options": ["Ernest Rutherford","J.J. Thomson","James Chadwick","Niels Bohr"],
+    "answer": "James Chadwick",
+    "explanation": "James Chadwick discovered the neutron in 1932, a discovery that was crucial for the development of nuclear physics and the atomic bomb."
+},
+{
+    "question": "What is the name of the artistic movement that emphasized subjective emotional expression?",
+    "options": ["Impressionism","Expressionism","Cubism","Surrealism"],
+    "answer": "Expressionism",
+    "explanation": "Expressionism is an artistic movement that emphasized subjective emotional expression and often used distorted forms and vivid colors."
+},
+{
+    "question": "Which country is home to the world's largest known cave system, Son Doong Cave?",
+    "options": ["China","Laos","Vietnam","Thailand"],
+    "answer": "Vietnam",
+    "explanation": "Son Doong Cave, the world's largest known cave passage by volume, is located in Phong Nha-Ke Bang National Park in Vietnam."
+},
+{
+    "question": "What is the chemical formula for Laughing Gas?",
+    "options": ["N2O","CO2","SO2","CH4"],
+    "answer": "N2O",
+    "explanation": "N2O is the chemical formula for Nitrous Oxide, commonly known as laughing gas."
+},
+{
+    "question": "What is the name of the process by which plants convert light energy into chemical energy?",
+    "options": ["Respiration","Photosynthesis","Transpiration","Chemosynthesis"],
+    "answer": "Photosynthesis",
+    "explanation": "Photosynthesis is the process used by plants and other organisms to convert light energy into chemical energy that can later be released to fuel the organisms' activities."
+},
+{
+    "question": "Which international organization is responsible for regulating civil aviation?",
+    "options": ["International Maritime Organization (IMO)","International Civil Aviation Organization (ICAO)","World Meteorological Organization (WMO)","International Telecommunication Union (ITU)"],
+    "answer": "International Civil Aviation Organization (ICAO)",
+    "explanation": "The International Civil Aviation Organization (ICAO) is a specialized agency of the United Nations that manages the administration and governance of the Convention on International Civil Aviation."
+},
+{
+    "question": "What is the name of the monetary policy committee of the Bank of England?",
+    "options": ["Federal Open Market Committee","Monetary Policy Committee","Governing Council","Executive Board"],
+    "answer": "Monetary Policy Committee",
+    "explanation": "The Monetary Policy Committee (MPC) is the body within the Bank of England responsible for setting the official interest rate in the United Kingdom."
+},
+{
+    "question": "Who is credited with the development of the polio vaccine?",
+    "options": ["Alexander Fleming","Louis Pasteur","Jonas Salk","Edward Jenner"],
+    "answer": "Jonas Salk",
+    "explanation": "Jonas Salk developed one of the first successful polio vaccines."
+},
+{
+    "question": "What is the name of the ancient trade route that connected the East and West?",
+    "options": ["Royal Road","Spice Route","Silk Road","Incense Route"],
+    "answer": "Silk Road",
+    "explanation": "The Silk Road was an ancient network of trade routes that connected the East and West, facilitating the exchange of goods, ideas, and culture."
+},
+{
+    "question": "What is the name for a group of owls?",
+    "options": ["Parliament","Congress","Wisdom","Assembly"],
+    "answer": "Parliament",
+    "explanation": "A group of owls is called a parliament."
+},
+{
+    "question": "Who is the author of the book 'One Hundred Years of Solitude'?",
+    "options": ["Jorge Luis Borges","Gabriel Garcia Marquez","Mario Vargas Llosa","Isabel Allende"],
+    "answer": "Gabriel Garcia Marquez",
+    "explanation": "'One Hundred Years of Solitude' was written by Gabriel Garcia Marquez."
+},
+{
+    "question": "Which of these programming languages is object-oriented and component-based?",
+    "options": ["FORTRAN","COBOL","Pascal","Java"],
+    "answer": "Java",
+    "explanation": "Java is object-oriented and component-based. FORTRAN, COBOL, and Pascal are primarily procedural languages, although some object-oriented extensions exist."
+},
+{
+    "question": "What is the name of the branch of mathematics that deals with the properties and relationships of points, lines, surfaces, solids, and higher dimensional analogs?",
+    "options": ["Calculus","Algebra","Trigonometry","Geometry"],
+    "answer": "Geometry",
+    "explanation": "Geometry is the branch of mathematics concerned with the properties and relations of points, lines, surfaces, solids, and higher dimensional analogs."
+},
+{
+    "question": "Which city hosted the first modern Olympic Games in 1896?",
+    "options": ["Paris","London","Athens","Rome"],
+    "answer": "Athens",
+    "explanation": "The first modern Olympic Games were held in Athens, Greece, in 1896."
+},
+{
+    "question": "What is the name of the galaxy closest to the Milky Way?",
+    "options": ["Triangulum Galaxy","Andromeda Galaxy","Whirlpool Galaxy","Sombrero Galaxy"],
+    "answer": "Andromeda Galaxy",
+    "explanation": "The Andromeda Galaxy is the closest major galaxy to the Milky Way."
+},
+{
+    "question": "Who painted the 'The Starry Night'?",
+    "options": ["Claude Monet","Vincent van Gogh","Pablo Picasso","Leonardo da Vinci"],
+    "answer": "Vincent van Gogh",
+    "explanation": "'The Starry Night' was painted by Vincent van Gogh."
+},
+{
+    "question": "What is the name for the political ideology supporting domination by one state or people over others?",
+    "options": ["Liberalism","Imperialism","Socialism","Communism"],
+    "answer": "Imperialism",
+    "explanation": "Imperialism is a political ideology advocating for a policy of extending a country's power and influence through colonization, use of military force, or other means."
+},
+{
+    "question": "Which US President is associated with the 'New Deal'?",
+    "options": ["Herbert Hoover","Franklin D. Roosevelt","Harry S. Truman","Dwight D. Eisenhower"],
+    "answer": "Franklin D. Roosevelt",
+    "explanation": "Franklin D. Roosevelt (FDR) is associated with the 'New Deal,' a series of programs and projects enacted in the United States during the Great Depression to restore prosperity."
+},
+{
+    "question": "What is the name of the longest river in Africa?",
+    "options": ["Congo River","Niger River","Zambezi River","Nile River"],
+    "answer": "Nile River",
+    "explanation": "The Nile River is the longest river in Africa."
+}
+]

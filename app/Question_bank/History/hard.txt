@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which treaty officially ended the War of the Austrian Succession, and what major power gained territory as a result?",
+    "options": ["A. Treaty of Aix-la-Chapelle; Prussia gained Silesia","B. Treaty of Paris; Great Britain gained Canada","C. Treaty of Hubertusburg; Austria regained Silesia","D. Treaty of Fontainebleau; France gained Louisiana"],
+    "answer": "A. Treaty of Aix-la-Chapelle; Prussia gained Silesia",
+    "explanation": "The Treaty of Aix-la-Chapelle in 1748 concluded the War of the Austrian Succession. Prussia's retention of Silesia marked a significant gain for the Hohenzollern kingdom, establishing it as a major European power."
+},
+{
+    "question": "What was the primary theological difference between the Jansenists and the Jesuits in 17th and 18th century France?",
+    "options": ["A. Predestination vs. Free Will","B. Iconoclasm vs. Veneration of Saints","C. Biblical Literalism vs. Allegorical Interpretation","D. Papal Supremacy vs. Conciliarism"],
+    "answer": "A. Predestination vs. Free Will",
+    "explanation": "Jansenists, influenced by Augustine, emphasized predestination and divine grace, while Jesuits stressed free will and the importance of good works in attaining salvation."
+},
+{
+    "question": "Which philosophical movement heavily influenced the leaders of the French Revolution and what were its core tenets?",
+    "options": ["A. Romanticism; Emotion, nature, individualism","B. Existentialism; Freedom, responsibility, absurdity","C. The Enlightenment; Reason, liberty, individual rights","D. Transcendentalism; Intuition, inherent goodness, spiritual connection"],
+    "answer": "C. The Enlightenment; Reason, liberty, individual rights",
+    "explanation": "The Enlightenment, with its emphasis on reason, individual rights, and skepticism towards traditional authority, provided the intellectual foundation for the French Revolution."
+},
+{
+    "question": "What was the significance of the Meiji Restoration in Japanese history?",
+    "options": ["A. It established a military dictatorship under the Tokugawa shogunate","B. It led to the isolationist policy of Sakoku","C. It modernized Japan and restored imperial rule","D. It resulted in a communist revolution"],
+    "answer": "C. It modernized Japan and restored imperial rule",
+    "explanation": "The Meiji Restoration in 1868 marked a turning point in Japanese history, leading to rapid industrialization, modernization, and the restoration of the Emperor as the central figure of power."
+},
+{
+    "question": "Which conference in 1884-85 formalized the 'Scramble for Africa'?",
+    "options": ["A. Congress of Vienna","B. Berlin Conference","C. Yalta Conference","D. Potsdam Conference"],
+    "answer": "B. Berlin Conference",
+    "explanation": "The Berlin Conference of 1884-85 regulated European colonization and trade in Africa, formally dividing the continent among the major European powers."
+},
+{
+    "question": "What was the main outcome of the Congress of Vienna (1814-1815)?",
+    "options": ["A. The unification of Italy","B. The establishment of the League of Nations","C. The redrawing of European political boundaries after Napoleon","D. The abolition of slavery worldwide"],
+    "answer": "C. The redrawing of European political boundaries after Napoleon",
+    "explanation": "The Congress of Vienna aimed to restore the balance of power in Europe after the Napoleonic Wars, redrawing political boundaries and reinstating monarchies."
+},
+{
+    "question": "What was the purpose of the Molotov-Ribbentrop Pact signed in 1939?",
+    "options": ["A. To establish a military alliance between the Soviet Union and Great Britain","B. To divide Eastern Europe into spheres of influence between Nazi Germany and the Soviet Union","C. To create a unified front against fascism","D. To facilitate the peaceful resolution of territorial disputes in the Balkans"],
+    "answer": "B. To divide Eastern Europe into spheres of influence between Nazi Germany and the Soviet Union",
+    "explanation": "The Molotov-Ribbentrop Pact was a non-aggression pact between Nazi Germany and the Soviet Union that secretly divided Eastern Europe into spheres of influence."
+},
+{
+    "question": "What was the key objective of the Truman Doctrine?",
+    "options": ["A. To promote free trade among nations","B. To contain the spread of communism","C. To establish a global peacekeeping force","D. To provide economic aid to developing countries"],
+    "answer": "B. To contain the spread of communism",
+    "explanation": "The Truman Doctrine, announced in 1947, pledged US support to countries resisting communist influence, marking a key policy shift in the Cold War."
+},
+{
+    "question": "What was the primary cause of the Hundred Years' War?",
+    "options": ["A. Religious differences between England and France","B. English claims to the French throne","C. Economic rivalry over trade routes","D. A dispute over colonial territories"],
+    "answer": "B. English claims to the French throne",
+    "explanation": "The Hundred Years' War was primarily triggered by English claims to the French throne and conflicts over feudal territories."
+},
+{
+    "question": "Who was the leader of the Bolshevik Revolution in Russia?",
+    "options": ["A. Leon Trotsky","B. Vladimir Lenin","C. Joseph Stalin","D. Georgy Plekhanov"],
+    "answer": "B. Vladimir Lenin",
+    "explanation": "Vladimir Lenin was the key figure in the Bolshevik Revolution, leading the overthrow of the Provisional Government and establishing a communist state in Russia."
+},
+{
+    "question": "What were the main causes of the collapse of the Bronze Age civilizations around 1200 BCE?",
+    "options": ["A. A single, cataclysmic event like a volcanic eruption","B. A series of interconnected factors including climate change, invasions, and internal revolts","C. The rise of iron weapons making bronze obsolete","D. A widespread pandemic that decimated the populations"],
+    "answer": "B. A series of interconnected factors including climate change, invasions, and internal revolts",
+    "explanation": "The Bronze Age collapse was likely due to a complex interplay of factors, including climate change, invasions (possibly by the Sea Peoples), disruptions in trade networks, and internal revolts, rather than a single, isolated event."
+},
+{
+    "question": "Which Byzantine emperor is most associated with the codification of Roman law?",
+    "options": ["A. Constantine I","B. Theodosius I","C. Justinian I","D. Heraclius"],
+    "answer": "C. Justinian I",
+    "explanation": "Justinian I is famous for his codification of Roman law, known as the Corpus Juris Civilis, which had a profound influence on legal systems in Europe and beyond."
+},
+{
+    "question": "What was the significance of the Investiture Controversy in medieval Europe?",
+    "options": ["A. A dispute over the succession to the Holy Roman Empire","B. A conflict between the Pope and secular rulers over the appointment of church officials","C. A theological debate about the nature of the Eucharist","D. A peasant revolt against feudal lords"],
+    "answer": "B. A conflict between the Pope and secular rulers over the appointment of church officials",
+    "explanation": "The Investiture Controversy was a major conflict between the Papacy and secular rulers (primarily the Holy Roman Emperors) over who had the right to appoint bishops and other church officials."
+},
+{
+    "question": "Which dynasty reunified China after the collapse of the Han dynasty?",
+    "options": ["A. Qin","B. Sui","C. Tang","D. Song"],
+    "answer": "B. Sui",
+    "explanation": "The Sui Dynasty reunified China in 589 AD after centuries of division following the fall of the Han Dynasty."
+},
+{
+    "question": "What was the main consequence of the Glorious Revolution in England?",
+    "options": ["A. The restoration of the absolute monarchy","B. The establishment of a constitutional monarchy","C. The abolition of Parliament","D. The beginning of the English Civil War"],
+    "answer": "B. The establishment of a constitutional monarchy",
+    "explanation": "The Glorious Revolution of 1688 resulted in the deposition of James II and the establishment of a constitutional monarchy under William and Mary, limiting the power of the crown."
+},
+{
+    "question": "What was the primary goal of the Warsaw Pact?",
+    "options": ["A. To promote economic cooperation among communist countries","B. To counter the North Atlantic Treaty Organization (NATO)","C. To establish a common currency for Eastern Europe","D. To promote cultural exchange between communist and Western countries"],
+    "answer": "B. To counter the North Atlantic Treaty Organization (NATO)",
+    "explanation": "The Warsaw Pact was a military alliance formed by the Soviet Union and its satellite states in Eastern Europe in 1955, primarily as a response to the formation of NATO."
+},
+{
+    "question": "Which country was NOT a member of the Central Powers during World War I?",
+    "options": ["A. Germany","B. Austria-Hungary","C. Ottoman Empire","D. Italy"],
+    "answer": "D. Italy",
+    "explanation": "Italy was initially part of the Triple Alliance with Germany and Austria-Hungary, but it remained neutral at the start of World War I and later joined the Allied Powers."
+},
+{
+    "question": "What was the key significance of the Battle of Stalingrad?",
+    "options": ["A. It marked the beginning of the Allied invasion of Normandy","B. It was the turning point of World War II on the Eastern Front","C. It led to the collapse of the Soviet Union","D. It resulted in the unconditional surrender of Japan"],
+    "answer": "B. It was the turning point of World War II on the Eastern Front",
+    "explanation": "The Battle of Stalingrad (1942-1943) was a major turning point in World War II, marking the beginning of the Soviet Red Army's advance against Nazi Germany."
+},
+{
+    "question": "Which treaty officially ended World War I?",
+    "options": ["A. Treaty of Versailles","B. Treaty of Brest-Litovsk","C. Treaty of Trianon","D. Treaty of Saint-Germain-en-Laye"],
+    "answer": "A. Treaty of Versailles",
+    "explanation": "The Treaty of Versailles, signed in 1919, officially ended World War I between the Allied Powers and Germany."
+},
+{
+    "question": "What was the 'Great Leap Forward' in China and what were its main consequences?",
+    "options": ["A. A program of rapid industrialization and agricultural collectivization that led to widespread famine","B. A period of political liberalization and economic reform that led to rapid growth","C. A military campaign to conquer Taiwan that resulted in failure","D. A cultural revolution that purged capitalist elements from society"],
+    "answer": "A. A program of rapid industrialization and agricultural collectivization that led to widespread famine",
+    "explanation": "The Great Leap Forward was an economic and social campaign by the Communist Party of China from 1958 to 1962 which aimed to rapidly transform the country from an agrarian economy into a communist society through industrialization and collectivization. It led to widespread famine and economic disaster."
+},
+{
+    "question": "What was the significance of the Edict of Milan?",
+    "options": ["A. It made Christianity the state religion of the Roman Empire","B. It legalized Christianity in the Roman Empire","C. It persecuted Christians throughout the Roman Empire","D. It established the Papacy as the supreme authority of the Christian Church"],
+    "answer": "B. It legalized Christianity in the Roman Empire",
+    "explanation": "The Edict of Milan, issued in 313 AD, granted religious tolerance in the Roman Empire, effectively legalizing Christianity."
+},
+{
+    "question": "What was the key objective of the Marshall Plan?",
+    "options": ["A. To contain the spread of communism through military intervention","B. To provide economic assistance to rebuild Western Europe after World War II","C. To establish a global free trade zone","D. To promote democratic reforms in Eastern Europe"],
+    "answer": "B. To provide economic assistance to rebuild Western Europe after World War II",
+    "explanation": "The Marshall Plan, officially the European Recovery Program, was a US initiative to provide economic aid to help rebuild Western European economies after World War II."
+},
+{
+    "question": "Which empire was ruled by the Safavid dynasty?",
+    "options": ["A. Mughal Empire","B. Ottoman Empire","C. Persian Empire","D. Byzantine Empire"],
+    "answer": "C. Persian Empire",
+    "explanation": "The Safavid dynasty ruled Persia (modern-day Iran) from the 16th to the 18th centuries, establishing Shia Islam as the state religion."
+},
+{
+    "question": "What was the main cause of the Taiping Rebellion in China?",
+    "options": ["A. A foreign invasion by European powers","B. Widespread social and economic unrest","C. A power struggle within the Qing dynasty","D. A religious conflict between Buddhists and Muslims"],
+    "answer": "B. Widespread social and economic unrest",
+    "explanation": "The Taiping Rebellion (1850-1864) was a large-scale revolt in China driven by widespread social and economic unrest, famine, and government corruption."
+},
+{
+    "question": "What was the purpose of the SALT treaties between the United States and the Soviet Union?",
+    "options": ["A. To establish a joint space program","B. To limit the production of nuclear weapons","C. To promote cultural exchange","D. To resolve territorial disputes"],
+    "answer": "B. To limit the production of nuclear weapons",
+    "explanation": "The Strategic Arms Limitation Talks (SALT) were a series of negotiations between the US and the Soviet Union aimed at limiting the production and deployment of nuclear weapons."
+},
+{
+    "question": "Which event is considered the start of the Protestant Reformation?",
+    "options": ["A. The Diet of Worms","B. The Peace of Augsburg","C. Martin Luther's posting of the Ninety-Five Theses","D. The Council of Trent"],
+    "answer": "C. Martin Luther's posting of the Ninety-Five Theses",
+    "explanation": "Martin Luther's posting of his Ninety-Five Theses in 1517 is widely considered the start of the Protestant Reformation."
+},
+{
+    "question": "What was the significance of the Battle of Actium?",
+    "options": ["A. It marked the end of the Punic Wars","B. It resulted in the assassination of Julius Caesar","C. It established Octavian (Augustus) as the sole ruler of Rome","D. It led to the division of the Roman Empire"],
+    "answer": "C. It established Octavian (Augustus) as the sole ruler of Rome",
+    "explanation": "The Battle of Actium in 31 BC resulted in Octavian's victory over Mark Antony and Cleopatra, paving the way for him to become the first Roman Emperor (Augustus)."
+},
+{
+    "question": "What was the main reason for the fall of the Western Roman Empire?",
+    "options": ["A. A single catastrophic event like a volcanic eruption","B. A combination of internal weaknesses and external pressures","C. The rise of Christianity","D. The unification of the Eastern and Western Empires"],
+    "answer": "B. A combination of internal weaknesses and external pressures",
+    "explanation": "The fall of the Western Roman Empire was a complex process caused by a combination of factors, including political instability, economic decline, social decay, and external pressures from barbarian invasions."
+},
+{
+    "question": "What was the significance of the Code of Hammurabi?",
+    "options": ["A. It was the first monotheistic religion","B. It was one of the earliest written legal codes","C. It established a democratic government","D. It unified Mesopotamia under a single ruler"],
+    "answer": "B. It was one of the earliest written legal codes",
+    "explanation": "The Code of Hammurabi, dating back to ancient Mesopotamia, is one of the earliest known examples of a written legal code, prescribing laws and punishments for various offenses."
+},
+{
+    "question": "Which civilization is credited with developing the concept of zero?",
+    "options": ["A. Roman","B. Greek","C. Mayan","D. Egyptian"],
+    "answer": "C. Mayan",
+    "explanation": "While other civilizations used placeholders, the Mayan civilization is credited with developing the concept of zero as a number, which had significant implications for mathematics and astronomy."
+}
+]

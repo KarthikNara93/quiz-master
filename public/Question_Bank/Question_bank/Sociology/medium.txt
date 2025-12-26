@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which sociological perspective emphasizes the role of power and coercion in producing social order?",
+    "options": ["Functionalism","Conflict Theory","Symbolic Interactionism","Exchange Theory"],
+    "answer": "Conflict Theory",
+    "explanation": "Conflict Theory highlights how dominant groups use power to maintain social order and inequality."
+},
+{
+    "question": "What is the term for a group that an individual uses as a standard for evaluating themselves and their own behavior?",
+    "options": ["Primary Group","Secondary Group","Reference Group","Peer Group"],
+    "answer": "Reference Group",
+    "explanation": "Reference groups serve as benchmarks against which individuals compare and assess themselves."
+},
+{
+    "question": "Which of the following is NOT a characteristic of a bureaucracy according to Max Weber?",
+    "options": ["Hierarchy of authority","Impersonality","Informal rules","Division of labor"],
+    "answer": "Informal rules",
+    "explanation": "Weber emphasized formal, written rules as a key element of bureaucratic organization."
+},
+{
+    "question": "What is the term for the process by which individuals learn the norms, values, and beliefs of their society?",
+    "options": ["Assimilation","Socialization","Acculturation","Integration"],
+    "answer": "Socialization",
+    "explanation": "Socialization is the lifelong process of learning and internalizing the norms and values of a society."
+},
+{
+    "question": "Which type of research involves collecting data in numerical form that can be analyzed statistically?",
+    "options": ["Qualitative Research","Quantitative Research","Ethnographic Research","Case Study Research"],
+    "answer": "Quantitative Research",
+    "explanation": "Quantitative research relies on numerical data and statistical analysis to identify patterns and relationships."
+},
+{
+    "question": "What is the term for the shared cultural heritage, including language, customs, and values, that is passed down through generations?",
+    "options": ["Ethnicity","Race","Nationality","Culture"],
+    "answer": "Culture",
+    "explanation": "Culture encompasses the shared way of life of a group of people, including their beliefs, values, and practices."
+},
+{
+    "question": "Which sociological theorist is associated with the concept of the 'looking-glass self'?",
+    "options": ["Karl Marx","Emile Durkheim","George Herbert Mead","Charles Cooley"],
+    "answer": "Charles Cooley",
+    "explanation": "Charles Cooley developed the concept of the looking-glass self, emphasizing how our self-image is shaped by our perceptions of how others see us."
+},
+{
+    "question": "What is the term for a violation of norms that results in disapproval or punishment?",
+    "options": ["Deviance","Crime","Sanction","Violation"],
+    "answer": "Deviance",
+    "explanation": "Deviance refers to any behavior that violates social norms and elicits negative reactions from others."
+},
+{
+    "question": "Which social institution is primarily responsible for the transmission of knowledge and skills?",
+    "options": ["Family","Religion","Education","Government"],
+    "answer": "Education",
+    "explanation": "Education serves as the primary institution for formal learning and the acquisition of knowledge and skills."
+},
+{
+    "question": "What is the term for the hierarchical arrangement of individuals and groups in a society based on factors like wealth, power, and prestige?",
+    "options": ["Social Mobility","Social Stratification","Social Class","Social Inequality"],
+    "answer": "Social Stratification",
+    "explanation": "Social stratification refers to the structured inequalities that exist between different groups in society."
+},
+{
+    "question": "Which sociological perspective focuses on the meanings that individuals attach to objects and events?",
+    "options": ["Functionalism","Conflict Theory","Symbolic Interactionism","Rational Choice Theory"],
+    "answer": "Symbolic Interactionism",
+    "explanation": "Symbolic interactionism emphasizes the role of symbols and meanings in shaping human interaction and behavior."
+},
+{
+    "question": "What is the term for a group with norms and values that are substantially different from the dominant culture?",
+    "options": ["Counterculture","Subculture","Ethnic Enclave","Cultural Lag"],
+    "answer": "Subculture",
+    "explanation": "A subculture is a group within a larger culture that has its own distinct set of norms, values, and practices."
+},
+{
+    "question": "Which type of authority is based on long-standing customs and traditions?",
+    "options": ["Rational-legal Authority","Charismatic Authority","Traditional Authority","Bureaucratic Authority"],
+    "answer": "Traditional Authority",
+    "explanation": "Traditional authority derives its legitimacy from established customs and historical practices."
+},
+{
+    "question": "What is the term for the process by which individuals adopt the culture of a new group?",
+    "options": ["Assimilation","Acculturation","Integration","Segregation"],
+    "answer": "Acculturation",
+    "explanation": "Acculturation involves the process of adapting to the culture of a new group while retaining some aspects of one's original culture."
+},
+{
+    "question": "Which of the following is NOT a characteristic of postmodern societies?",
+    "options": ["Increased globalization","Decline of grand narratives","Emphasis on rationality and objectivity","Fragmented identities"],
+    "answer": "Emphasis on rationality and objectivity",
+    "explanation": "Postmodern societies are characterized by skepticism towards universal truths and a rejection of strict rationality."
+},
+{
+    "question": "What is the term for the increasing interconnectedness of individuals and societies around the world?",
+    "options": ["Globalization","Modernization","Urbanization","Industrialization"],
+    "answer": "Globalization",
+    "explanation": "Globalization refers to the growing interdependence of countries through trade, communication, and cultural exchange."
+},
+{
+    "question": "Which sociologist coined the term 'anomie' to describe a state of normlessness in society?",
+    "options": ["Karl Marx","Max Weber","Emile Durkheim","Auguste Comte"],
+    "answer": "Emile Durkheim",
+    "explanation": "Emile Durkheim used the concept of anomie to explain social instability and deviance in modern societies."
+},
+{
+    "question": "What is the term for the ability to see the connections between personal experiences and the larger social forces at play?",
+    "options": ["Social Imagination","Sociological Perspective","Critical Thinking","Cultural Relativism"],
+    "answer": "Social Imagination",
+    "explanation": "The sociological imagination allows us to understand how individual lives are shaped by broader social patterns."
+},
+{
+    "question": "Which research method involves observing people in their natural setting?",
+    "options": ["Survey Research","Experimental Research","Ethnography","Content Analysis"],
+    "answer": "Ethnography",
+    "explanation": "Ethnography is a qualitative research method that involves immersing oneself in a particular cultural setting to understand people's behavior and beliefs."
+},
+{
+    "question": "What is the term for the systematic study of human society and social interaction?",
+    "options": ["Psychology","Anthropology","Sociology","Political Science"],
+    "answer": "Sociology",
+    "explanation": "Sociology is the scientific study of social behavior and the organization of human groups."
+},
+{
+    "question": "Which concept refers to the barriers that prevent women and minorities from rising to positions of power in organizations?",
+    "options": ["Glass Ceiling","Sticky Floor","Concrete Floor","Leaky Pipeline"],
+    "answer": "Glass Ceiling",
+    "explanation": "The glass ceiling represents invisible barriers that limit the advancement of women and minorities in the workplace."
+},
+{
+    "question": "What is the term for the belief that one's own culture is superior to others?",
+    "options": ["Cultural Relativism","Ethnocentrism","Xenocentrism","Multiculturalism"],
+    "answer": "Ethnocentrism",
+    "explanation": "Ethnocentrism involves judging other cultures based on the standards and values of one's own culture."
+},
+{
+    "question": "Which theory suggests that deviance arises from a lack of opportunities for individuals to achieve socially approved goals?",
+    "options": ["Strain Theory","Labeling Theory","Social Control Theory","Differential Association Theory"],
+    "answer": "Strain Theory",
+    "explanation": "Strain theory, developed by Robert Merton, argues that deviance occurs when individuals experience a gap between their aspirations and their access to legitimate means."
+},
+{
+    "question": "What is the term for the process by which societies become more urban?",
+    "options": ["Urbanization","Industrialization","Modernization","Globalization"],
+    "answer": "Urbanization",
+    "explanation": "Urbanization refers to the increasing concentration of population in urban areas."
+},
+{
+    "question": "Which sociological perspective would focus on how social inequality affects access to healthcare?",
+    "options": ["Functionalism","Conflict Theory","Symbolic Interactionism","Exchange Theory"],
+    "answer": "Conflict Theory",
+    "explanation": "Conflict theory examines how power imbalances and social inequalities influence access to resources like healthcare."
+},
+{
+    "question": "What is the term for a socially defined position that an individual occupies?",
+    "options": ["Role","Status","Norm","Value"],
+    "answer": "Status",
+    "explanation": "A status is a recognized social position that an individual holds within a group or society."
+},
+{
+    "question": "Which type of social movement seeks to fundamentally alter the existing social order?",
+    "options": ["Reform Movement","Revolutionary Movement","Religious Movement","Alternative Movement"],
+    "answer": "Revolutionary Movement",
+    "explanation": "Revolutionary movements aim to overthrow existing social structures and replace them with new ones."
+},
+{
+    "question": "What is the term for the tendency to judge other cultures by the standards of one's own?",
+    "options": ["Cultural Relativism","Ethnocentrism","Xenocentrism","Multiculturalism"],
+    "answer": "Ethnocentrism",
+    "explanation": "Ethnocentrism is the belief in the inherent superiority of one's own ethnic group or culture."
+},
+{
+    "question": "Which concept refers to the set of expectations associated with a particular social position?",
+    "options": ["Status","Role","Norm","Value"],
+    "answer": "Role",
+    "explanation": "A role is the expected behavior associated with a particular social status."
+},
+{
+    "question": "What is the term for the lifelong social experience by which individuals develop their human potential and learn culture?",
+    "options": ["Socialization","Acculturation","Assimilation","Habituation"],
+    "answer": "Socialization",
+    "explanation": "Socialization is the process through which individuals internalize the values, beliefs, and norms of a given society and learn to function as members of that society."
+}
+]

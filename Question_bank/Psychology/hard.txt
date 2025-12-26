@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which of the following is NOT a core component of Carl Rogers' person-centered therapy?",
+    "options": ["Congruence","Unconditional Positive Regard","Accurate Empathic Understanding","Behavioral Conditioning"],
+    "answer": "Behavioral Conditioning",
+    "explanation": "Person-centered therapy focuses on the therapeutic relationship built on congruence, unconditional positive regard, and accurate empathic understanding."
+},
+{
+    "question": "What is the primary distinction between Schizoid and Avoidant Personality Disorders?",
+    "options": ["Desire for relationships","Presence of delusions","Level of impulsivity","Cognitive distortions"],
+    "answer": "Desire for relationships",
+    "explanation": "Individuals with Schizoid Personality Disorder lack the desire for close relationships, while those with Avoidant Personality Disorder desire them but fear rejection."
+},
+{
+    "question": "The 'hard problem' of consciousness primarily addresses:",
+    "options": ["The neural correlates of consciousness","The function of consciousness","Subjective experience (qualia)","The evolutionary origins of consciousness"],
+    "answer": "Subjective experience (qualia)",
+    "explanation": "The 'hard problem' refers to the difficulty of explaining how physical processes in the brain give rise to subjective experiences (qualia)."
+},
+{
+    "question": "Which cognitive bias is most closely related to the 'availability heuristic'?",
+    "options": ["Anchoring bias","Confirmation bias","Representativeness heuristic","Recency bias"],
+    "answer": "Recency bias",
+    "explanation": "Recency bias is closely related as both the availability heuristic and recency bias involve overestimating the importance of information that is most readily available or recently encountered."
+},
+{
+    "question": "Which of the following neurotransmitters is NOT primarily associated with the reward pathway in the brain?",
+    "options": ["Dopamine","Serotonin","GABA","Glutamate"],
+    "answer": "Serotonin",
+    "explanation": "While serotonin plays a role in mood regulation, dopamine, GABA, and glutamate are more directly implicated in the reward pathway."
+},
+{
+    "question": "What is the key difference between Type I and Type II errors in hypothesis testing?",
+    "options": ["Type I is accepting a false null hypothesis; Type II is rejecting a true null hypothesis","Type I is rejecting a true null hypothesis; Type II is accepting a false null hypothesis","Type I is related to power; Type II is related to effect size","Type I is always more severe than Type II"],
+    "answer": "Type I is rejecting a true null hypothesis; Type II is accepting a false null hypothesis",
+    "explanation": "A Type I error (false positive) occurs when you reject a true null hypothesis, while a Type II error (false negative) occurs when you fail to reject a false null hypothesis."
+},
+{
+    "question": "Which of the following is a key characteristic of 'flow state' as described by Mihaly Csikszentmihalyi?",
+    "options": ["Heightened self-awareness","Reduced anxiety about performance","A clear sense of external reward","A balance between challenge and skill"],
+    "answer": "A balance between challenge and skill",
+    "explanation": "Flow state is characterized by a balance between the challenge of an activity and the individual's skill level, leading to deep engagement and enjoyment."
+},
+{
+    "question": "What is the primary focus of 'ecological validity' in psychological research?",
+    "options": ["The statistical significance of the results","The generalizability of the findings to real-world settings","The internal consistency of the measures used","The ethical considerations of the study"],
+    "answer": "The generalizability of the findings to real-world settings",
+    "explanation": "Ecological validity refers to the extent to which the findings of a study can be generalized to real-world settings and situations."
+},
+{
+    "question": "Which of the following best describes the 'Misinformation Effect'?",
+    "options": ["The tendency to recall emotional events more vividly","The incorporation of misleading information into one's memory of an event","The inability to form new memories","The loss of memories for events prior to a brain injury"],
+    "answer": "The incorporation of misleading information into one's memory of an event",
+    "explanation": "The misinformation effect occurs when post-event information alters a person's memory of that event."
+},
+{
+    "question": "The concept of 'learned helplessness' was first demonstrated in experiments involving:",
+    "options": ["Dogs exposed to inescapable shocks","Rats navigating mazes","Humans performing cognitive tasks","Monkeys solving puzzles"],
+    "answer": "Dogs exposed to inescapable shocks",
+    "explanation": "Martin Seligman's experiments with dogs exposed to inescapable shocks demonstrated the phenomenon of learned helplessness."
+},
+{
+    "question": "What is the primary function of the 'corpus callosum'?",
+    "options": ["Regulating emotions","Relaying sensory information","Connecting the two hemispheres of the brain","Controlling motor movements"],
+    "answer": "Connecting the two hemispheres of the brain",
+    "explanation": "The corpus callosum is a large bundle of nerve fibers that connects the left and right hemispheres of the brain, allowing them to communicate."
+},
+{
+    "question": "Which of the following is NOT a key component of Baddeley's model of working memory?",
+    "options": ["Phonological loop","Visuospatial sketchpad","Central executive","Sensory register"],
+    "answer": "Sensory register",
+    "explanation": "Baddeley's model includes the phonological loop, visuospatial sketchpad, and central executive, but not the sensory register, which is part of sensory memory."
+},
+{
+    "question": "Which type of statistical analysis is most appropriate for comparing the means of three or more independent groups?",
+    "options": ["T-test","ANOVA","Correlation","Regression"],
+    "answer": "ANOVA",
+    "explanation": "Analysis of Variance (ANOVA) is used to compare the means of three or more independent groups."
+},
+{
+    "question": "What is the primary goal of 'motivational interviewing'?",
+    "options": ["To confront clients with their unhealthy behaviors","To provide clients with expert advice and guidance","To help clients explore and resolve ambivalence about change","To use operant conditioning to shape desired behaviors"],
+    "answer": "To help clients explore and resolve ambivalence about change",
+    "explanation": "Motivational interviewing is a collaborative, person-centered form of guiding to elicit and strengthen motivation for change."
+},
+{
+    "question": "Which of the following is a key difference between obsessive-compulsive disorder (OCD) and obsessive-compulsive personality disorder (OCPD)?",
+    "options": ["OCD involves ego-syntonic behaviors; OCPD involves ego-dystonic behaviors","OCD involves intrusive thoughts and compulsions; OCPD involves a pervasive need for orderliness and control","OCD is more responsive to medication; OCPD is more responsive to therapy","OCD is characterized by anxiety; OCPD is characterized by depression"],
+    "answer": "OCD involves intrusive thoughts and compulsions; OCPD involves a pervasive need for orderliness and control",
+    "explanation": "OCD is characterized by obsessions (intrusive thoughts) and compulsions (repetitive behaviors), while OCPD involves a pervasive pattern of orderliness, perfectionism, and control."
+},
+{
+    "question": "The 'false consensus effect' refers to the tendency to:",
+    "options": ["Underestimate the commonality of one's own opinions","Overestimate the commonality of one's own opinions","Accurately perceive the opinions of others","Be influenced by group pressure"],
+    "answer": "Overestimate the commonality of one's own opinions",
+    "explanation": "The false consensus effect is the tendency to overestimate the extent to which others share one's own beliefs and behaviors."
+},
+{
+    "question": "What is the primary function of 'mirror neurons'?",
+    "options": ["Controlling fine motor movements","Processing visual information","Encoding long-term memories","Facilitating observational learning and empathy"],
+    "answer": "Facilitating observational learning and empathy",
+    "explanation": "Mirror neurons are believed to play a role in understanding the actions and intentions of others, facilitating observational learning and empathy."
+},
+{
+    "question": "Which of the following is NOT a characteristic of autism spectrum disorder (ASD)?",
+    "options": ["Persistent deficits in social communication and interaction","Restricted, repetitive patterns of behavior, interests, or activities","Significant intellectual disability in all cases","Symptoms present from early childhood"],
+    "answer": "Significant intellectual disability in all cases",
+    "explanation": "While some individuals with ASD have intellectual disabilities, it is not a defining characteristic and varies widely."
+},
+{
+    "question": "What is the 'Barnum effect' in psychology?",
+    "options": ["The tendency to seek out information that confirms one's existing beliefs","The tendency to attribute one's own thoughts and feelings to others","The tendency to accept vague and general personality descriptions as uniquely applicable to oneself","The tendency to overestimate the likelihood of rare events"],
+    "answer": "The tendency to accept vague and general personality descriptions as uniquely applicable to oneself",
+    "explanation": "The Barnum effect, also known as the Forer effect, refers to the tendency to accept generalized personality descriptions as accurate descriptions of their unique personalities."
+},
+{
+    "question": "Which defense mechanism involves attributing one's own unacceptable thoughts or feelings to another person?",
+    "options": ["Repression","Projection","Sublimation","Rationalization"],
+    "answer": "Projection",
+    "explanation": "Projection is a defense mechanism in which individuals attribute their own unacceptable thoughts, feelings, or motives to another person."
+},
+{
+    "question": "The 'dual-route processing' model of persuasion proposes that attitudes can change through two distinct routes, which are:",
+    "options": ["Central and peripheral","Automatic and controlled","Implicit and explicit","Cognitive and emotional"],
+    "answer": "Central and peripheral",
+    "explanation": "The dual-route processing model proposes that attitudes can change through the central route (careful consideration of arguments) or the peripheral route (reliance on heuristics and superficial cues)."
+},
+{
+    "question": "Which of the following is a key characteristic of 'groupthink'?",
+    "options": ["Critical evaluation of alternative viewpoints","Open expression of dissenting opinions","A strong desire for group harmony and conformity","Objective decision-making based on evidence"],
+    "answer": "A strong desire for group harmony and conformity",
+    "explanation": "Groupthink is characterized by a strong desire for group harmony, which can lead to poor decision-making due to suppression of dissenting opinions."
+},
+{
+    "question": "What is the primary focus of 'positive psychology'?",
+    "options": ["The study of mental disorders","The treatment of psychological distress","The study of human strengths and well-being","The application of psychological principles to business and industry"],
+    "answer": "The study of human strengths and well-being",
+    "explanation": "Positive psychology focuses on the study of human strengths, virtues, and positive emotions, aiming to promote well-being and flourishing."
+},
+{
+    "question": "Which of the following is NOT a type of long-term memory?",
+    "options": ["Episodic memory","Semantic memory","Procedural memory","Sensory memory"],
+    "answer": "Sensory memory",
+    "explanation": "Sensory memory is a very brief type of memory that holds sensory information for a short period of time, while episodic, semantic, and procedural memories are types of long-term memory."
+},
+{
+    "question": "What is the 'placebo effect'?",
+    "options": ["A genuine psychological or physiological effect caused by inert treatment","The tendency to overestimate the effectiveness of a treatment","The belief that a treatment is effective even when it is not","A negative side effect of a medication"],
+    "answer": "A genuine psychological or physiological effect caused by inert treatment",
+    "explanation": "The placebo effect refers to the beneficial effect that can be produced by a placebo drug or treatment, which cannot be attributed to the properties of the placebo itself, and must therefore be due to the patient's belief in that treatment."
+},
+{
+    "question": "Which of the following best describes the 'actor-observer bias'?",
+    "options": ["The tendency to attribute one's own behavior to situational factors and others' behavior to dispositional factors","The tendency to attribute one's own success to internal factors and one's failures to external factors","The tendency to overestimate the influence of personality traits on behavior","The tendency to underestimate the role of situational factors in explaining behavior"],
+    "answer": "The tendency to attribute one's own behavior to situational factors and others' behavior to dispositional factors",
+    "explanation": "The actor-observer bias is the tendency to attribute our own actions to external circumstances while attributing others' actions to internal causes."
+},
+{
+    "question": "What is the primary function of the 'amygdala'?",
+    "options": ["Regulating sleep-wake cycles","Processing and regulating emotions, especially fear","Controlling voluntary movements","Encoding and retrieving memories"],
+    "answer": "Processing and regulating emotions, especially fear",
+    "explanation": "The amygdala is a brain structure involved in the processing and regulation of emotions, particularly fear and aggression."
+},
+{
+    "question": "Which of the following is a key characteristic of 'dialectical behavior therapy' (DBT)?",
+    "options": ["Focus on identifying and challenging irrational thoughts","Emphasis on unconditional positive regard","Integration of acceptance and change strategies","Use of systematic desensitization to reduce anxiety"],
+    "answer": "Integration of acceptance and change strategies",
+    "explanation": "DBT integrates acceptance and change strategies, helping individuals regulate emotions, improve interpersonal skills, and tolerate distress."
+},
+{
+    "question": "What is 'prosopagnosia'?",
+    "options": ["Inability to recognize familiar faces","Inability to perceive colors","Inability to remember past events","Inability to speak fluently"],
+    "answer": "Inability to recognize familiar faces",
+    "explanation": "Prosopagnosia, also known as face blindness, is a neurological condition characterized by the inability to recognize familiar faces."
+},
+{
+    "question": "Which of the following is NOT a core principle of classical conditioning?",
+    "options": ["Extinction","Spontaneous recovery","Shaping","Generalization"],
+    "answer": "Shaping",
+    "explanation": "Shaping is a core principle of operant conditioning, not classical conditioning. Classical conditioning involves associating a neutral stimulus with a naturally occurring stimulus to elicit a response."
+}
+]

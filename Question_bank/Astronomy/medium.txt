@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the name of the boundary around a black hole beyond which nothing can escape?",
+    "options": ["Event Horizon", "Accretion Disk", "Schwarzschild Radius", "Singularity"],
+    "answer": "Event Horizon",
+    "explanation": "The event horizon is the boundary marking the limits of a black hole, beyond which nothing, not even light, can escape."
+},
+{
+    "question": "Which type of galaxy is the Milky Way?",
+    "options": ["Elliptical", "Irregular", "Spiral", "Lenticular"],
+    "answer": "Spiral",
+    "explanation": "The Milky Way is classified as a barred spiral galaxy."
+},
+{
+    "question": "What is the process that powers the sun and other stars?",
+    "options": ["Chemical Combustion", "Nuclear Fission", "Nuclear Fusion", "Gravitational Collapse"],
+    "answer": "Nuclear Fusion",
+    "explanation": "Stars generate energy through nuclear fusion, primarily fusing hydrogen into helium in their cores."
+},
+{
+    "question": "What are meteor showers caused by?",
+    "options": ["Asteroid Collisions", "Cometary Debris", "Planetary Ejections", "Solar Flares"],
+    "answer": "Cometary Debris",
+    "explanation": "Meteor showers occur when the Earth passes through streams of debris left behind by comets."
+},
+{
+    "question": "What is the name given to the phenomenon of the apparent backward movement of a planet in the sky?",
+    "options": ["Retrograde Motion", "Precession", "Nutation", "Opposition"],
+    "answer": "Retrograde Motion",
+    "explanation": "Retrograde motion is an apparent change in the movement of a planet through the sky. It is not real in that the planet does not physically start moving backwards in its orbit."
+},
+{
+    "question": "What is the name of the largest moon of Saturn?",
+    "options": ["Europa", "Ganymede", "Titan", "Callisto"],
+    "answer": "Titan",
+    "explanation": "Titan is the largest moon of Saturn, and the second-largest moon in the Solar System."
+},
+{
+    "question": "What is the primary element that makes up the Sun?",
+    "options": ["Oxygen", "Carbon", "Helium", "Hydrogen"],
+    "answer": "Hydrogen",
+    "explanation": "The Sun is primarily composed of hydrogen (about 71%) and helium (about 27%)."
+},
+{
+    "question": "What is the name of the dwarf planet located in the Kuiper Belt that was once considered a planet?",
+    "options": ["Ceres", "Eris", "Pluto", "Haumea"],
+    "answer": "Pluto",
+    "explanation": "Pluto was reclassified as a dwarf planet in 2006."
+},
+{
+    "question": "What is the name of the force responsible for holding galaxies together?",
+    "options": ["Strong Nuclear Force", "Weak Nuclear Force", "Electromagnetism", "Gravity"],
+    "answer": "Gravity",
+    "explanation": "Gravity is the primary force responsible for holding galaxies, stars, and planets together."
+},
+{
+    "question": "What is the Hertzsprung-Russell diagram used for?",
+    "options": ["Classifying Galaxies", "Mapping Constellations", "Determining Planetary Orbits", "Classifying Stars"],
+    "answer": "Classifying Stars",
+    "explanation": "The Hertzsprung-Russell diagram is a scatter plot of stars showing the relationship between the stars' absolute magnitudes or luminosities versus their stellar classifications or effective temperatures."
+},
+{
+    "question": "What is the astronomical term for a star that suddenly increases greatly in brightness and then slowly fades?",
+    "options": ["Pulsar", "Quasar", "Nova", "Nebula"],
+    "answer": "Nova",
+    "explanation": "A nova is a cataclysmic nuclear explosion on a white dwarf, which causes a sudden brightening of the star."
+},
+{
+    "question": "What is the name of the point in the sky directly overhead?",
+    "options": ["Nadir", "Zenith", "Horizon", "Celestial Pole"],
+    "answer": "Zenith",
+    "explanation": "The zenith is the point directly above an observer, while the nadir is the point directly below."
+},
+{
+    "question": "What is the name for a small, rocky body orbiting the Sun, primarily found between Mars and Jupiter?",
+    "options": ["Comet", "Meteoroid", "Asteroid", "Dwarf Planet"],
+    "answer": "Asteroid",
+    "explanation": "Asteroids are small, rocky bodies that orbit the Sun, primarily located in the asteroid belt between Mars and Jupiter."
+},
+{
+    "question": "What is the name of the cloud of gas and dust from which stars are born?",
+    "options": ["Black Hole", "Nebula", "Supernova", "Galaxy"],
+    "answer": "Nebula",
+    "explanation": "Nebulae are clouds of gas and dust in space, and they are often the birthplace of stars."
+},
+{
+    "question": "What is the name of the phenomenon that occurs when the Moon passes between the Sun and the Earth?",
+    "options": ["Lunar Eclipse", "Solar Eclipse", "Partial Eclipse", "Total Eclipse"],
+    "answer": "Solar Eclipse",
+    "explanation": "A solar eclipse occurs when the Moon passes between the Sun and Earth, blocking all or part of the Sun."
+},
+{
+    "question": "Which planet is known as the 'Morning Star' or 'Evening Star'?",
+    "options": ["Mars", "Venus", "Mercury", "Jupiter"],
+    "answer": "Venus",
+    "explanation": "Venus is often called the 'Morning Star' or 'Evening Star' because it is the brightest object in the sky after the Sun and Moon and is visible near sunrise or sunset."
+},
+{
+    "question": "What is the name for the collection of all the frequencies of electromagnetic radiation?",
+    "options": ["Visible Spectrum", "Infrared Spectrum", "Electromagnetic Spectrum", "Ultraviolet Spectrum"],
+    "answer": "Electromagnetic Spectrum",
+    "explanation": "The electromagnetic spectrum is the range of all possible frequencies of electromagnetic radiation."
+},
+{
+    "question": "What unit of measurement is used to measure distances to stars and galaxies beyond our solar system?",
+    "options": ["Kilometer", "Astronomical Unit", "Light-Year", "Mile"],
+    "answer": "Light-Year",
+    "explanation": "A light-year is the distance that light travels in one year, and it is used to measure distances to stars and galaxies."
+},
+{
+    "question": "What is the name for the wobble in Earth's axis of rotation?",
+    "options": ["Revolution", "Rotation", "Nutation", "Precession"],
+    "answer": "Precession",
+    "explanation": "Precession is the slow, conical motion of Earth's axis of rotation, similar to the wobble of a spinning top."
+},
+{
+    "question": "What is the name for a rapidly rotating neutron star that emits beams of electromagnetic radiation?",
+    "options": ["Quasar", "Pulsar", "Magnetar", "White Dwarf"],
+    "answer": "Pulsar",
+    "explanation": "A pulsar is a highly magnetized, rotating neutron star that emits beams of electromagnetic radiation out of its magnetic poles."
+},
+{
+    "question": "What is the name of the spacecraft that first landed humans on the Moon?",
+    "options": ["Gemini", "Apollo", "Voyager", "Space Shuttle"],
+    "answer": "Apollo",
+    "explanation": "The Apollo program was the third United States human spaceflight program, which succeeded in landing the first humans on the Moon."
+},
+{
+    "question": "What is the name of the largest volcano in our solar system, located on Mars?",
+    "options": ["Mount Everest", "Mauna Loa", "Olympus Mons", "Mount Vesuvius"],
+    "answer": "Olympus Mons",
+    "explanation": "Olympus Mons is a shield volcano on Mars. It is the largest volcano and highest known mountain in our solar system."
+},
+{
+    "question": "What is the name of the theory that describes the origin and evolution of the universe?",
+    "options": ["Steady State Theory", "Nebular Hypothesis", "Big Bang Theory", "String Theory"],
+    "answer": "Big Bang Theory",
+    "explanation": "The Big Bang Theory is the prevailing cosmological model for the universe. It states that the universe was once in an extremely hot and dense state that expanded rapidly."
+},
+{
+    "question": "What is the name for the dark, relatively smooth plains on the Moon?",
+    "options": ["Craters", "Rilles", "Maria", "Highlands"],
+    "answer": "Maria",
+    "explanation": "Lunar maria (singular: mare) are large, dark, basaltic plains on Earth's Moon, formed by ancient volcanic eruptions."
+},
+{
+    "question": "Which of Jupiter's moons is known to have a subsurface ocean?",
+    "options": ["Io", "Ganymede", "Callisto", "Europa"],
+    "answer": "Europa",
+    "explanation": "Europa is believed to have a subsurface ocean of liquid water beneath its icy surface."
+},
+{
+    "question": "What is the name given to the belt of icy bodies beyond Neptune's orbit?",
+    "options": ["Asteroid Belt", "Kuiper Belt", "Oort Cloud", "Magnetosphere"],
+    "answer": "Kuiper Belt",
+    "explanation": "The Kuiper Belt is a region of the Solar System beyond the orbit of Neptune, containing many icy bodies, including dwarf planets like Pluto."
+},
+{
+    "question": "What is the name of the nearest star to our Sun?",
+    "options": ["Sirius", "Alpha Centauri A", "Proxima Centauri", "Betelgeuse"],
+    "answer": "Proxima Centauri",
+    "explanation": "Proxima Centauri is the closest known star to the Sun. It is part of the Alpha Centauri star system."
+},
+{
+    "question": "What is the name of the galaxy that is predicted to collide with the Milky Way in the distant future?",
+    "options": ["Triangulum Galaxy", "Andromeda Galaxy", "Sombrero Galaxy", "Whirlpool Galaxy"],
+    "answer": "Andromeda Galaxy",
+    "explanation": "The Andromeda Galaxy is predicted to collide with the Milky Way in about 4.5 billion years."
+},
+{
+    "question": "What is the term for the alignment of three celestial bodies in a straight line?",
+    "options": ["Opposition", "Conjunction", "Syzygy", "Transit"],
+    "answer": "Syzygy",
+    "explanation": "Syzygy is a roughly straight-line configuration of three or more celestial bodies in a gravitational system."
+},
+{
+    "question": "What is the name of the region of space where the Sun's magnetic field interacts with the interstellar medium?",
+    "options": ["Magnetosphere", "Heliosphere", "Ionosphere", "Exosphere"],
+    "answer": "Heliosphere",
+    "explanation": "The heliosphere is the region of space dominated by the Sun's magnetic field and solar wind, extending far beyond the orbit of Pluto."
+}
+]

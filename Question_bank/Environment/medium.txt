@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the primary cause of ocean acidification?",
+    "options": ["Increased volcanic activity","Absorption of carbon dioxide by the ocean","Melting glaciers","Increased solar radiation"],
+    "answer": "Absorption of carbon dioxide by the ocean",
+    "explanation": "The ocean absorbs carbon dioxide from the atmosphere, leading to a decrease in its pH, causing acidification."
+},
+{
+    "question": "Which international agreement aimed to reduce greenhouse gas emissions was adopted in 1997?",
+    "options": ["Montreal Protocol","Kyoto Protocol","Paris Agreement","Ramsar Convention"],
+    "answer": "Kyoto Protocol",
+    "explanation": "The Kyoto Protocol committed industrialized nations to reduce their greenhouse gas emissions."
+},
+{
+    "question": "What is the term for the process by which nutrients accumulate in a body of water, leading to excessive algae growth?",
+    "options": ["Bioaccumulation","Eutrophication","Biomagnification","Desertification"],
+    "answer": "Eutrophication",
+    "explanation": "Eutrophication is caused by excessive nutrient runoff, often from fertilizers, leading to algal blooms and oxygen depletion."
+},
+{
+    "question": "Which of the following is a major contributor to deforestation?",
+    "options": ["Reforestation efforts","Sustainable agriculture","Urban sprawl","Preservation of wetlands"],
+    "answer": "Urban sprawl",
+    "explanation": "Urban Sprawl leads to clearing forests for housing and infrastructure."
+},
+{
+    "question": "What is the name of the zone where groundwater saturates the soil or rock?",
+    "options": ["Vadose zone","Aquifer","Saturated zone","Unsaturated zone"],
+    "answer": "Saturated zone",
+    "explanation": "The saturated zone is the area beneath the water table where all pores are filled with water."
+},
+{
+    "question": "Which gas is primarily responsible for the depletion of the ozone layer?",
+    "options": ["Carbon dioxide","Methane","Chlorofluorocarbons (CFCs)","Nitrous oxide"],
+    "answer": "Chlorofluorocarbons (CFCs)",
+    "explanation": "CFCs, used in refrigerants and aerosols, release chlorine atoms that destroy ozone molecules."
+},
+{
+    "question": "What is the process of converting waste materials into new materials and objects called?",
+    "options": ["Incineration","Landfilling","Recycling","Composting"],
+    "answer": "Recycling",
+    "explanation": "Recycling involves reprocessing waste materials to create new products, reducing the need for raw materials."
+},
+{
+    "question": "What is a renewable energy source that harnesses energy from the Earth's internal heat?",
+    "options": ["Solar energy","Wind energy","Geothermal energy","Hydropower"],
+    "answer": "Geothermal energy",
+    "explanation": "Geothermal energy uses heat from the Earth's core to generate electricity or provide direct heating."
+},
+{
+    "question": "Which of the following describes a situation where different species compete for the same limited resources?",
+    "options": ["Mutualism","Commensalism","Competition","Parasitism"],
+    "answer": "Competition",
+    "explanation": "Competition occurs when two or more species require the same resources, leading to reduced growth or survival for one or both."
+},
+{
+    "question": "What is the term for the gradual degradation of land, typically in arid or semi-arid regions?",
+    "options": ["Erosion","Deforestation","Desertification","Salinization"],
+    "answer": "Desertification",
+    "explanation": "Desertification is caused by climate change and human activities, leading to loss of vegetation and fertile land."
+},
+{
+    "question": "What is the main environmental concern associated with fracking?",
+    "options": ["Air pollution","Water contamination","Ozone depletion","Soil erosion"],
+    "answer": "Water contamination",
+    "explanation": "Fracking can contaminate groundwater with methane and other chemicals used in the process."
+},
+{
+    "question": "Which of these is considered a greenhouse gas?",
+    "options": ["Nitrogen","Oxygen","Argon","Methane"],
+    "answer": "Methane",
+    "explanation": "Methane is a potent greenhouse gas that traps heat in the atmosphere, contributing to global warming."
+},
+{
+    "question": "What does 'carbon footprint' refer to?",
+    "options": ["The amount of carbon stored in forests","The impact of human activities on the environment measured in terms of carbon dioxide emissions","The amount of carbon in fossil fuels","The size of coal deposits"],
+    "answer": "The impact of human activities on the environment measured in terms of carbon dioxide emissions",
+    "explanation": "A carbon footprint represents the total greenhouse gas emissions caused by an individual, organization, event, or product."
+},
+{
+    "question": "What is the role of decomposers in an ecosystem?",
+    "options": ["To produce energy through photosynthesis","To consume other organisms","To break down dead organisms and organic matter","To provide shelter for other organisms"],
+    "answer": "To break down dead organisms and organic matter",
+    "explanation": "Decomposers, such as bacteria and fungi, recycle nutrients by breaking down dead organic material."
+},
+{
+    "question": "Which of the following is NOT a method of soil conservation?",
+    "options": ["Crop rotation","Contour plowing","Deforestation","Terracing"],
+    "answer": "Deforestation",
+    "explanation": "Deforestation removes trees, which help to hold soil in place, leading to increased erosion."
+},
+{
+    "question": "What is the 'tragedy of the commons'?",
+    "options": ["A celebration of shared resources","A situation where individuals acting independently deplete a shared resource","A story about environmental heroism","A law protecting common lands"],
+    "answer": "A situation where individuals acting independently deplete a shared resource",
+    "explanation": "The tragedy of the commons describes how individual self-interest can lead to the depletion of a shared resource, even when it's not in anyone's long-term interest."
+},
+{
+    "question": "Which of the following is a point source of pollution?",
+    "options": ["Agricultural runoff","Stormwater runoff","Factory discharge pipe","Acid rain"],
+    "answer": "Factory discharge pipe",
+    "explanation": "A point source of pollution is a single, identifiable source, such as a factory pipe discharging waste into a river."
+},
+{
+    "question": "What is the term for a species that plays a critical role in maintaining the structure of its ecological community?",
+    "options": ["Indicator species","Keystone species","Endangered species","Invasive species"],
+    "answer": "Keystone species",
+    "explanation": "Keystone species have a disproportionately large effect on their environment relative to their abundance."
+},
+{
+    "question": "What is the function of a catalytic converter in a vehicle?",
+    "options": ["To improve fuel efficiency","To reduce harmful emissions","To increase engine power","To cool the engine"],
+    "answer": "To reduce harmful emissions",
+    "explanation": "A catalytic converter reduces the toxicity of pollutants in exhaust gas from an internal combustion engine."
+},
+{
+    "question": "What is a major environmental consequence of mining activities?",
+    "options": ["Increased biodiversity","Habitat destruction","Reduced air pollution","Soil enrichment"],
+    "answer": "Habitat destruction",
+    "explanation": "Mining operations often involve clearing large areas of land, leading to habitat loss and fragmentation."
+},
+{
+    "question": "What is the concept of 'ecological footprint' primarily used to measure?",
+    "options": ["The size of a forest","The impact of a species on its environment","The amount of land needed to support a population's consumption","The depth of the ocean"],
+    "answer": "The amount of land needed to support a population's consumption",
+    "explanation": "An ecological footprint measures the demand on Earth's ecosystems to provide resources and absorb waste."
+},
+{
+    "question": "What is the purpose of a buffer zone in conservation?",
+    "options": ["To prevent soil erosion","To provide a habitat for invasive species","To protect a core area from human disturbance","To attract more tourists"],
+    "answer": "To protect a core area from human disturbance",
+    "explanation": "A buffer zone surrounds a protected area, reducing the impact of human activities on the core area's ecosystem."
+},
+{
+    "question": "Which of the following is an example of bioremediation?",
+    "options": ["Using plants to clean up contaminated soil","Building dams to control flooding","Burning fossil fuels for energy","Mining for rare earth minerals"],
+    "answer": "Using plants to clean up contaminated soil",
+    "explanation": "Bioremediation uses living organisms, such as plants or microbes, to remove pollutants from the environment."
+},
+{
+    "question": "What is thermal pollution?",
+    "options": ["Pollution caused by excessive noise","Pollution caused by the release of heated water into a river or lake","Pollution caused by toxic chemicals","Pollution caused by plastic waste"],
+    "answer": "Pollution caused by the release of heated water into a river or lake",
+    "explanation": "Thermal pollution occurs when heated water is discharged into natural bodies of water, potentially harming aquatic life."
+},
+{
+    "question": "Which treaty is focused on protecting endangered species?",
+    "options": ["The Basel Convention","The Stockholm Convention","CITES","The Cartagena Protocol"],
+    "answer": "CITES",
+    "explanation": "CITES (Convention on International Trade in Endangered Species of Wild Fauna and Flora) regulates international trade in endangered species to prevent their extinction."
+},
+{
+    "question": "What is the process of cloud seeding primarily used for?",
+    "options": ["To prevent earthquakes","To induce rainfall","To clean up oil spills","To generate solar energy"],
+    "answer": "To induce rainfall",
+    "explanation": "Cloud seeding is a weather modification technique that attempts to increase precipitation by dispersing substances into the air that serve as cloud condensation or ice nuclei."
+},
+{
+    "question": "Which environmental issue is associated with the Aral Sea?",
+    "options": ["Ocean acidification","Deforestation","Desertification","Ozone depletion"],
+    "answer": "Desertification",
+    "explanation": "The Aral Sea has drastically shrunk due to water diversion for irrigation, leading to desertification and ecological disaster."
+},
+{
+    "question": "What is the primary benefit of using cover crops?",
+    "options": ["Increased pesticide use","Reduced soil erosion","Decreased water usage","Lower crop yields"],
+    "answer": "Reduced soil erosion",
+    "explanation": "Cover crops protect the soil from erosion by providing a vegetative cover, especially during periods when the soil would otherwise be bare."
+},
+{
+    "question": "What is the purpose of integrated pest management (IPM)?",
+    "options": ["To eliminate all pests","To minimize pesticide use while managing pest populations","To maximize crop yields regardless of environmental impact","To promote the use of genetically modified crops"],
+    "answer": "To minimize pesticide use while managing pest populations",
+    "explanation": "IPM aims to control pests using a combination of strategies, including biological control, habitat manipulation, and judicious use of pesticides."
+},
+{
+    "question": "Which of the following is a consequence of permafrost thaw?",
+    "options": ["Increased biodiversity","Release of methane and carbon dioxide","Decreased sea levels","Reduced soil erosion"],
+    "answer": "Release of methane and carbon dioxide",
+    "explanation": "Thawing permafrost releases significant amounts of methane and carbon dioxide, which are potent greenhouse gases, contributing to climate change."
+}
+]

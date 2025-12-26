@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the basic economic problem?",
+    "options": ["Unlimited wants and limited resources","Limited wants and unlimited resources","Balancing supply and demand","Government intervention in markets"],
+    "answer": "Unlimited wants and limited resources",
+    "explanation": "The basic economic problem is scarcity: we have unlimited wants but limited resources to satisfy them."
+},
+{
+    "question": "What is opportunity cost?",
+    "options": ["The price of a good or service","The value of the next best alternative forgone","The cost of production","The total cost of a project"],
+    "answer": "The value of the next best alternative forgone",
+    "explanation": "Opportunity cost is what you give up when you make a choice."
+},
+{
+    "question": "What is demand?",
+    "options": ["The amount of a product consumers are willing and able to buy","The amount of a product a seller is willing to sell","The equilibrium price","The cost of production"],
+    "answer": "The amount of a product consumers are willing and able to buy",
+    "explanation": "Demand refers to the quantity of a good or service that consumers are willing and able to purchase at various prices during a specific period."
+},
+{
+    "question": "What is supply?",
+    "options": ["The amount of a product consumers are willing to buy","The amount of a product a seller is willing to sell","The equilibrium price","The cost of production"],
+    "answer": "The amount of a product a seller is willing to sell",
+    "explanation": "Supply refers to the quantity of a good or service that producers are willing and able to offer for sale at various prices during a specific period."
+},
+{
+    "question": "What is equilibrium price?",
+    "options": ["The highest price a consumer will pay","The lowest price a seller will accept","The price at which supply equals demand","The government-mandated price"],
+    "answer": "The price at which supply equals demand",
+    "explanation": "Equilibrium price is where the quantity supplied equals the quantity demanded, creating a balance in the market."
+},
+{
+    "question": "What is inflation?",
+    "options": ["A decrease in the general price level","An increase in the general price level","A stable price level","A price level controlled by the government"],
+    "answer": "An increase in the general price level",
+    "explanation": "Inflation is a sustained increase in the general price level of goods and services in an economy over a period of time."
+},
+{
+    "question": "What is GDP?",
+    "options": ["Gross Domestic Product: The total value of goods and services produced in a country","Government Debt Percentage","General Demand Prediction","Gross Distribution Profit"],
+    "answer": "Gross Domestic Product: The total value of goods and services produced in a country",
+    "explanation": "GDP measures the total market value of all final goods and services produced within a country's borders in a specific time period."
+},
+{
+    "question": "What is a market?",
+    "options": ["A physical place where goods are sold","Any place where buyers and sellers interact","A government organization","A charitable organization"],
+    "answer": "Any place where buyers and sellers interact",
+    "explanation": "A market is any place, physical or virtual, where buyers and sellers come together to exchange goods or services."
+},
+{
+    "question": "What is a need?",
+    "options": ["Something you desire","Something necessary for survival","A luxury item","A want that is affordable"],
+    "answer": "Something necessary for survival",
+    "explanation": "A need is something essential for survival, like food, water, shelter, and clothing."
+},
+{
+    "question": "What is a want?",
+    "options": ["Something necessary for survival","Something you desire but don't need to survive","A basic necessity","An inexpensive item"],
+    "answer": "Something you desire but don't need to survive",
+    "explanation": "A want is something you desire but is not essential for survival, like a new car or a vacation."
+},
+{
+    "question": "What is a shortage?",
+    "options": ["When supply exceeds demand","When demand exceeds supply","When supply equals demand","When prices are too low"],
+    "answer": "When demand exceeds supply",
+    "explanation": "A shortage occurs when the quantity demanded is greater than the quantity supplied, leading to upward pressure on prices."
+},
+{
+    "question": "What is a surplus?",
+    "options": ["When supply exceeds demand","When demand exceeds supply","When supply equals demand","When prices are too high"],
+    "answer": "When supply exceeds demand",
+    "explanation": "A surplus occurs when the quantity supplied is greater than the quantity demanded, leading to downward pressure on prices."
+},
+{
+    "question": "What is division of labor?",
+    "options": ["Dividing the profits of a business","Separating a job into smaller tasks","Dividing resources equally among people","Separating work and leisure"],
+    "answer": "Separating a job into smaller tasks",
+    "explanation": "Division of labor is the separation of a work process into a number of tasks, with each task performed by a separate person or group of persons."
+},
+{
+    "question": "What is specialization?",
+    "options": ["Producing a wide variety of goods","Focusing on producing a specific good or service","Avoiding international trade","Using outdated technology"],
+    "answer": "Focusing on producing a specific good or service",
+    "explanation": "Specialization involves concentrating productive efforts on producing a limited variety of goods or services to gain greater efficiency."
+},
+{
+    "question": "What is a command economy?",
+    "options": ["An economy driven by consumer demand","An economy where the government controls resources","An economy with free markets","An economy with no trade"],
+    "answer": "An economy where the government controls resources",
+    "explanation": "In a command economy, the government makes most of the economic decisions, including what to produce, how to produce it, and for whom to produce it."
+},
+{
+    "question": "What is a market economy?",
+    "options": ["An economy where the government controls resources","An economy driven by consumer demand and supply","An economy with no private property","An economy with no competition"],
+    "answer": "An economy driven by consumer demand and supply",
+    "explanation": "In a market economy, economic decisions are made by individuals and businesses based on supply and demand, with minimal government intervention."
+},
+{
+    "question": "What is a mixed economy?",
+    "options": ["An economy with no government intervention","An economy with only government intervention","An economy combining elements of both market and command economies","An economy with only agriculture"],
+    "answer": "An economy combining elements of both market and command economies",
+    "explanation": "A mixed economy combines elements of both market and command economies, allowing for both private and public sector involvement."
+},
+{
+    "question": "What is a tariff?",
+    "options": ["A tax on imported goods","A subsidy for domestic producers","A limit on the quantity of imports","A ban on exports"],
+    "answer": "A tax on imported goods",
+    "explanation": "A tariff is a tax imposed on imported goods, making them more expensive for consumers and protecting domestic industries."
+},
+{
+    "question": "What is a quota?",
+    "options": ["A tax on imported goods","A subsidy for domestic producers","A limit on the quantity of imports","A ban on exports"],
+    "answer": "A limit on the quantity of imports",
+    "explanation": "A quota is a restriction on the quantity of a particular good or service that can be imported into a country."
+},
+{
+    "question": "What is a subsidy?",
+    "options": ["A tax on imported goods","Financial aid from the government to support an industry","A limit on the quantity of imports","A ban on exports"],
+    "answer": "Financial aid from the government to support an industry",
+    "explanation": "A subsidy is financial assistance granted by the government to support an industry or specific activity."
+},
+{
+    "question": "What is productivity?",
+    "options": ["The total amount of goods produced","The efficiency with which goods are produced","The cost of producing goods","The price at which goods are sold"],
+    "answer": "The efficiency with which goods are produced",
+    "explanation": "Productivity measures the efficiency of production, typically measured as output per unit of input (e.g., output per labor hour)."
+},
+{
+    "question": "What is unemployment?",
+    "options": ["People who are working part-time","People who are actively seeking work but cannot find it","People who have retired","People who are not in the labor force"],
+    "answer": "People who are actively seeking work but cannot find it",
+    "explanation": "Unemployment refers to the situation where people who are willing and able to work are unable to find employment."
+},
+{
+    "question": "What is saving?",
+    "options": ["Spending all of your income","Consuming goods and services","Setting aside a portion of income for future use","Borrowing money from a bank"],
+    "answer": "Setting aside a portion of income for future use",
+    "explanation": "Saving is the act of setting aside a portion of current income for future consumption or investment."
+},
+{
+    "question": "What is investment?",
+    "options": ["Purchasing goods and services for consumption","Purchasing assets with the expectation of future income or appreciation","Saving money in a bank account","Borrowing money to pay off debt"],
+    "answer": "Purchasing assets with the expectation of future income or appreciation",
+    "explanation": "Investment involves purchasing assets, such as stocks, bonds, or real estate, with the expectation of generating future income or increasing in value."
+},
+{
+    "question": "What is a recession?",
+    "options": ["A period of economic growth","A period of economic decline","A period of stable economic activity","A period of high inflation"],
+    "answer": "A period of economic decline",
+    "explanation": "A recession is a significant decline in economic activity spread across the economy, lasting more than a few months, normally visible in real GDP, real income, employment, industrial production, and wholesale-retail sales."
+},
+{
+    "question": "What is economics?",
+    "options": ["The study of the planets","The study of money","The study of how people make choices in the face of scarcity","The study of history"],
+    "answer": "The study of how people make choices in the face of scarcity",
+    "explanation": "Economics is the study of how societies use scarce resources to satisfy unlimited wants and needs."
+},
+{
+    "question": "What is scarcity?",
+    "options": ["Having unlimited resources","Having limited wants","Having limited resources to satisfy unlimited wants","Having no wants"],
+    "answer": "Having limited resources to satisfy unlimited wants",
+    "explanation": "Scarcity refers to the fundamental economic problem of having limited resources to satisfy unlimited human wants and needs."
+},
+{
+    "question": "What is the role of entrepreneurs?",
+    "options": ["To work for someone else","To start and run businesses","To consume goods and services","To work for the government"],
+    "answer": "To start and run businesses",
+    "explanation": "Entrepreneurs are individuals who take risks to start and run businesses, creating jobs and driving economic growth."
+},
+{
+    "question": "What is human capital?",
+    "options": ["Money used to start a business","The skills and knowledge of workers","Machines used in production","Land used for farming"],
+    "answer": "The skills and knowledge of workers",
+    "explanation": "Human capital refers to the skills, knowledge, and experience possessed by workers, which contribute to their productivity."
+},
+{
+    "question": "What are natural resources?",
+    "options": ["Resources made by humans","Resources found in nature used in production","Resources that are not scarce","Resources that cannot be used"],
+    "answer": "Resources found in nature used in production",
+    "explanation": "Natural resources are materials or substances that occur in nature and can be used for economic gain, such as minerals, forests, and water."
+}
+]

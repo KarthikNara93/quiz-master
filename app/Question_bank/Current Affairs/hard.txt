@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which international agreement, aimed at preventing nuclear proliferation, is currently facing significant challenges due to Iran's nuclear program?",
+    "options": ["START Treaty","Treaty on the Non-Proliferation of Nuclear Weapons (NPT)","Comprehensive Nuclear-Test-Ban Treaty (CTBT)","Intermediate-Range Nuclear Forces Treaty (INF)"],
+    "answer": "Treaty on the Non-Proliferation of Nuclear Weapons (NPT)",
+    "explanation": "Iran's nuclear program and its compliance with the NPT are under constant scrutiny, creating challenges to the treaty's effectiveness and credibility."
+},
+{
+    "question": "What is the primary geopolitical implication of the 'Three Seas Initiative' for Central and Eastern Europe?",
+    "options": ["Increased dependence on Russian energy supplies","Strengthening economic ties with China","Diversification of energy sources and infrastructure development","Weakening of NATO's eastern flank"],
+    "answer": "Diversification of energy sources and infrastructure development",
+    "explanation": "The Three Seas Initiative aims to reduce the region's reliance on Russia and enhance connectivity through improved infrastructure."
+},
+{
+    "question": "Which country recently underwent a significant constitutional referendum proposing reforms to its judicial and political systems, leading to both domestic and international debate about its democratic future?",
+    "options": ["Poland","Tunisia","Chile","Hungary"],
+    "answer": "Chile",
+    "explanation": "Chile recently voted on a new constitution in a referendum, marking a significant attempt to reshape the country's political and social landscape."
+},
+{
+    "question": "The Arctic Council's work is increasingly impacted by what major global issue?",
+    "options": ["Increased space debris","Ocean acidification","Climate change","Deforestation"],
+    "answer": "Climate change",
+    "explanation": "Climate change is causing rapid melting of Arctic ice, impacting indigenous communities, ecosystems, and opening up new shipping routes, all of which are central to the Arctic Council's work."
+},
+{
+    "question": "What is the main objective of the Global Gateway initiative launched by the European Union?",
+    "options": ["To promote European culture worldwide","To counter China's Belt and Road Initiative","To establish a European military presence in Asia","To regulate global financial markets"],
+    "answer": "To counter China's Belt and Road Initiative",
+    "explanation": "The Global Gateway aims to provide sustainable and high-quality infrastructure investments in developing countries as an alternative to China's Belt and Road Initiative."
+},
+{
+    "question": "Which international organization is primarily responsible for monitoring and addressing the global refugee crisis?",
+    "options": ["World Health Organization (WHO)","United Nations Development Programme (UNDP)","United Nations High Commissioner for Refugees (UNHCR)","International Monetary Fund (IMF)"],
+    "answer": "United Nations High Commissioner for Refugees (UNHCR)",
+    "explanation": "The UNHCR is mandated to protect and support refugees at the request of a government or the UN itself and assists in their voluntary repatriation, local integration, or resettlement to a third country."
+},
+{
+    "question": "What is the primary goal of the 'Build Back Better World' (B3W) initiative proposed by the G7 nations?",
+    "options": ["To rebuild infrastructure in developed countries","To address climate change through renewable energy projects only","To provide financial aid to countries affected by natural disasters","To offer infrastructure investment in developing countries as an alternative to Chinese initiatives"],
+    "answer": "To offer infrastructure investment in developing countries as an alternative to Chinese initiatives",
+    "explanation": "B3W aims to provide a values-driven, high-standard, and transparent infrastructure partnership to help narrow the infrastructure gap in developing countries."
+},
+{
+    "question": "The ongoing conflict in the Tigray region of Ethiopia has primarily resulted in which major international concern?",
+    "options": ["Increased global oil prices","Widespread famine and humanitarian crisis","Cyber warfare escalation","Increased military spending by NATO members"],
+    "answer": "Widespread famine and humanitarian crisis",
+    "explanation": "The conflict has led to a severe humanitarian crisis with widespread food insecurity, displacement, and human rights abuses affecting millions."
+},
+{
+    "question": "Which economic policy is currently being debated among economists as a potential solution to rising inflation rates worldwide?",
+    "options": ["Quantitative easing","Fiscal austerity","Wage-price controls","Negative interest rates"],
+    "answer": "Fiscal austerity",
+    "explanation": "While various policies are debated, fiscal austerity, involving reduced government spending and increased taxes, is often suggested as a way to curb inflation by decreasing demand."
+},
+{
+    "question": "What is the core principle behind the 'Responsibility to Protect' (R2P) doctrine in international relations?",
+    "options": ["States have a responsibility to intervene militarily in any conflict","Sovereign states have a primary responsibility to protect their own populations from mass atrocities","International organizations have unlimited authority over member states","Economic sanctions are always the most effective tool for conflict resolution"],
+    "answer": "Sovereign states have a primary responsibility to protect their own populations from mass atrocities",
+    "explanation": "R2P asserts that if a state fails to protect its own population from genocide, war crimes, ethnic cleansing, and crimes against humanity, the international community has a responsibility to intervene."
+},
+{
+    "question": "Which recent international agreement aims to address plastic pollution by establishing legally binding obligations for countries to reduce plastic waste?",
+    "options": ["The Paris Agreement","The Basel Convention","The Global Plastics Treaty","The Montreal Protocol"],
+    "answer": "The Global Plastics Treaty",
+    "explanation": "Negotiations are underway for a Global Plastics Treaty, which aims to create legally binding commitments for countries to address plastic pollution throughout its lifecycle."
+},
+{
+    "question": "What is the significance of the ongoing debate surrounding 'digital sovereignty' in the European Union?",
+    "options": ["It focuses on establishing a unified European digital currency","It primarily aims to regulate social media companies","It seeks to ensure European control over its data and digital infrastructure","It aims to ban the use of foreign-made technology in Europe"],
+    "answer": "It seeks to ensure European control over its data and digital infrastructure",
+    "explanation": "Digital sovereignty is about the EU's ability to act autonomously in the digital realm, controlling its data, technology, and infrastructure without undue dependence on other nations."
+},
+{
+    "question": "Which technology is at the forefront of ethical debates regarding AI bias and algorithmic discrimination?",
+    "options": ["Cloud computing","Quantum computing","Facial recognition technology","Blockchain technology"],
+    "answer": "Facial recognition technology",
+    "explanation": "Facial recognition technology has raised significant ethical concerns due to its potential for bias against certain demographic groups, leading to unfair or discriminatory outcomes."
+},
+{
+    "question": "What is the primary challenge hindering the full implementation of the Minsk agreements regarding the conflict in Ukraine?",
+    "options": ["Lack of funding from international organizations","Disagreement over the sequence of political and security measures","The withdrawal of international observers","The discovery of new natural resources in the conflict zone"],
+    "answer": "Disagreement over the sequence of political and security measures",
+    "explanation": "The main challenge lies in the differing interpretations and priorities of the parties involved regarding the sequence of implementing political reforms versus security guarantees."
+},
+{
+    "question": "Which region is experiencing a surge in great power competition due to its strategic location and abundant natural resources?",
+    "options": ["The Caribbean","The Arctic","The Sahara Desert","The Amazon rainforest"],
+    "answer": "The Arctic",
+    "explanation": "The Arctic's melting ice has opened up new shipping routes and access to natural resources, leading to increased interest and competition among major powers."
+},
+{
+    "question": "The concept of 'vaccine nationalism' primarily refers to what practice during a pandemic?",
+    "options": ["Countries sharing vaccines equitably with all nations","Prioritizing domestic vaccine production and distribution over international cooperation","Rejecting vaccines based on political ideologies","Requiring mandatory vaccination for all citizens"],
+    "answer": "Prioritizing domestic vaccine production and distribution over international cooperation",
+    "explanation": "Vaccine nationalism involves countries prioritizing their own populations' access to vaccines, potentially hindering global efforts to combat the pandemic equitably."
+},
+{
+    "question": "Which emerging technology is raising significant concerns about deepfakes and the spread of misinformation?",
+    "options": ["5G networks","Artificial intelligence","Virtual reality","Biotechnology"],
+    "answer": "Artificial intelligence",
+    "explanation": "AI is enabling the creation of increasingly realistic deepfakes, which can be used to spread misinformation and manipulate public opinion."
+},
+{
+    "question": "What is the main purpose of the 'carbon border adjustment mechanism' (CBAM) proposed by the European Union?",
+    "options": ["To subsidize domestic carbon-intensive industries","To impose tariffs on imports from countries with weaker climate policies","To ban all imports from countries with high carbon emissions","To create a global carbon trading market"],
+    "answer": "To impose tariffs on imports from countries with weaker climate policies",
+    "explanation": "CBAM aims to prevent 'carbon leakage' by ensuring that imports are subject to a carbon price equivalent to that paid by domestic producers in the EU."
+},
+{
+    "question": "Which geopolitical concept describes the increasing interconnectedness and interdependence of the world's economies, cultures, and populations?",
+    "options": ["Isolationism","Nationalism","Globalization","Protectionism"],
+    "answer": "Globalization",
+    "explanation": "Globalization encompasses the growing integration of economies, cultures, and populations facilitated by trade, technology, and migration."
+},
+{
+    "question": "What is the primary focus of the United Nations Sustainable Development Goals (SDGs)?",
+    "options": ["Promoting military alliances","Achieving world peace through disarmament","Addressing global challenges such as poverty, inequality, and climate change","Establishing a single global government"],
+    "answer": "Addressing global challenges such as poverty, inequality, and climate change",
+    "explanation": "The SDGs are a collection of 17 interlinked global goals designed to be a 'blueprint to achieve a better and more sustainable future for all' by 2030."
+},
+{
+    "question": "Which international court is responsible for prosecuting individuals accused of genocide, war crimes, and crimes against humanity?",
+    "options": ["International Court of Justice (ICJ)","European Court of Human Rights (ECHR)","International Criminal Court (ICC)","Court of Arbitration for Sport (CAS)"],
+    "answer": "International Criminal Court (ICC)",
+    "explanation": "The ICC investigates and, where warranted, tries individuals charged with the gravest crimes of concern to the international community: genocide, war crimes, crimes against humanity and the crime of aggression."
+},
+{
+    "question": "What is the 'metaverse' primarily referring to in the context of current affairs and technological advancements?",
+    "options": ["A new type of physical transportation system","A decentralized global currency","An immersive virtual world","A system for predicting natural disasters"],
+    "answer": "An immersive virtual world",
+    "explanation": "The metaverse refers to a persistent, shared, 3D virtual world or worlds that users can access through the internet, often using virtual reality or augmented reality technologies."
+},
+{
+    "question": "Which region is currently experiencing significant political instability due to a combination of factors including climate change, resource scarcity, and ethnic tensions?",
+    "options": ["Scandinavia","The Sahel region of Africa","Central Europe","Southeast Asia"],
+    "answer": "The Sahel region of Africa",
+    "explanation": "The Sahel region faces a complex interplay of climate change impacts, diminishing resources, and existing ethnic tensions, leading to heightened political instability and conflict."
+},
+{
+    "question": "What is the main goal of 'Operation Warp Speed,' initiated by the United States government?",
+    "options": ["To develop and distribute nuclear weapons","To accelerate the development, production, and distribution of COVID-19 vaccines","To establish a military presence in space","To regulate international trade"],
+    "answer": "To accelerate the development, production, and distribution of COVID-19 vaccines",
+    "explanation": "Operation Warp Speed aimed to expedite the process of developing, manufacturing, and distributing COVID-19 vaccines to the American public."
+},
+{
+    "question": "Which country recently experienced a major political crisis involving a military coup and subsequent international condemnation?",
+    "options": ["Canada","Myanmar","Switzerland","New Zealand"],
+    "answer": "Myanmar",
+    "explanation": "Myanmar experienced a military coup in February 2021, which led to widespread protests, violence, and international condemnation."
+},
+{
+    "question": "What is the primary objective of the 'Quad' security dialogue involving the United States, Japan, Australia, and India?",
+    "options": ["To promote free trade among member nations","To contain China's growing influence in the Indo-Pacific region","To establish a unified military command","To address climate change through joint research"],
+    "answer": "To contain China's growing influence in the Indo-Pacific region",
+    "explanation": "The Quad aims to enhance security cooperation and maintain a balance of power in the Indo-Pacific region, largely seen as a response to China's increasing assertiveness."
+},
+{
+    "question": "The concept of 'energy transition' primarily refers to what major shift in global energy systems?",
+    "options": ["A move towards increased coal consumption","A shift towards renewable energy sources and reduced reliance on fossil fuels","An increase in nuclear power plant construction","A focus on energy conservation only"],
+    "answer": "A shift towards renewable energy sources and reduced reliance on fossil fuels",
+    "explanation": "Energy transition involves the move away from fossil fuels towards cleaner and more sustainable energy sources like solar, wind, and hydro power."
+},
+{
+    "question": "What is the 'One Health' approach primarily focused on addressing?",
+    "options": ["Human health only","Animal health only","The interconnectedness of human, animal, and environmental health","Economic development and global trade"],
+    "answer": "The interconnectedness of human, animal, and environmental health",
+    "explanation": "The One Health approach recognizes that the health of humans, animals, and the environment are linked and promotes collaborative efforts to address health threats."
+},
+{
+    "question": "Which factor is most significantly contributing to the increasing global food insecurity in recent years?",
+    "options": ["Decreased agricultural productivity","Increased demand for processed foods","Climate change and conflict","A decline in international trade"],
+    "answer": "Climate change and conflict",
+    "explanation": "Climate change-induced droughts, floods, and extreme weather events, coupled with armed conflicts disrupting food production and distribution, are major drivers of global food insecurity."
+},
+{
+    "question": "What is the primary goal of the 'COP' conferences organized under the United Nations Framework Convention on Climate Change (UNFCCC)?",
+    "options": ["To promote nuclear disarmament","To address international trade disputes","To establish global health regulations","To negotiate and implement international agreements to combat climate change"],
+    "answer": "To negotiate and implement international agreements to combat climate change",
+    "explanation": "The COP conferences serve as platforms for countries to negotiate and coordinate efforts to reduce greenhouse gas emissions and adapt to the impacts of climate change."
+}
+]

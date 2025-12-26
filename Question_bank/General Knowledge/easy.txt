@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the color of a school bus?",
+    "options": ["Green","Yellow","Red","Blue"],
+    "answer": "Yellow",
+    "explanation": "School buses are typically painted yellow for high visibility."
+},
+{
+    "question": "What is the capital city of the United States of America?",
+    "options": ["New York","Los Angeles","Washington D.C.","Chicago"],
+    "answer": "Washington D.C.",
+    "explanation": "Washington D.C. is the capital of the United States."
+},
+{
+    "question": "How many fingers does a normal person have on one hand?",
+    "options": ["Four","Five","Six","Three"],
+    "answer": "Five",
+    "explanation": "A typical person has five fingers on each hand."
+},
+{
+    "question": "What is water made of?",
+    "options": ["Hydrogen and Oxygen","Carbon Dioxide","Nitrogen","Helium"],
+    "answer": "Hydrogen and Oxygen",
+    "explanation": "Water is made of two hydrogen atoms and one oxygen atom (H2O)."
+},
+{
+    "question": "What shape is a stop sign?",
+    "options": ["Triangle","Square","Octagon","Circle"],
+    "answer": "Octagon",
+    "explanation": "Stop signs are octagonal in shape."
+},
+{
+    "question": "What is the opposite of black?",
+    "options": ["Blue","White","Green","Red"],
+    "answer": "White",
+    "explanation": "White is the opposite of black."
+},
+{
+    "question": "What do bees make?",
+    "options": ["Wool","Silk","Honey","Cotton"],
+    "answer": "Honey",
+    "explanation": "Bees are known for making honey."
+},
+{
+    "question": "What is the name of the planet we live on?",
+    "options": ["Mars","Venus","Earth","Jupiter"],
+    "answer": "Earth",
+    "explanation": "We live on the planet Earth."
+},
+{
+    "question": "What is the name of the holiday celebrated on December 25th?",
+    "options": ["Halloween","Thanksgiving","Christmas","Easter"],
+    "answer": "Christmas",
+    "explanation": "Christmas is celebrated on December 25th."
+},
+{
+    "question": "What is the color of most grass?",
+    "options": ["Red","Yellow","Green","Blue"],
+    "answer": "Green",
+    "explanation": "Grass is typically green in color."
+},
+{
+    "question": "What animal is known as the 'King of the Jungle'?",
+    "options": ["Tiger","Elephant","Lion","Bear"],
+    "answer": "Lion",
+    "explanation": "The lion is often referred to as the 'King of the Jungle'."
+},
+{
+    "question": "What is the name of the galaxy we live in?",
+    "options": ["Andromeda","Triangulum","Milky Way","Whirlpool"],
+    "answer": "Milky Way",
+    "explanation": "Our galaxy is called the Milky Way."
+},
+{
+    "question": "How many sides does a triangle have?",
+    "options": ["Two","Four","Three","Five"],
+    "answer": "Three",
+    "explanation": "A triangle has three sides."
+},
+{
+    "question": "What is the first month of the year?",
+    "options": ["February","December","January","March"],
+    "answer": "January",
+    "explanation": "January is the first month of the year."
+},
+{
+    "question": "What do you use to write on paper?",
+    "options": ["Eraser","Pencil","Scissors","Glue"],
+    "answer": "Pencil",
+    "explanation": "A pencil is used for writing on paper."
+},
+{
+    "question": "What fruit is typically yellow and long?",
+    "options": ["Apple","Banana","Orange","Grapes"],
+    "answer": "Banana",
+    "explanation": "Bananas are typically yellow and long."
+},
+{
+    "question": "What is the name for a baby cat?",
+    "options": ["Puppy","Calf","Kitten","Chick"],
+    "answer": "Kitten",
+    "explanation": "A baby cat is called a kitten."
+},
+{
+    "question": "Which sense do you use to smell?",
+    "options": ["Sight","Taste","Smell","Touch"],
+    "answer": "Smell",
+    "explanation": "You use your sense of smell to smell."
+},
+{
+    "question": "What is the name of the red liquid that flows through your body?",
+    "options": ["Water","Acid","Blood","Oil"],
+    "answer": "Blood",
+    "explanation": "Blood is the red liquid that circulates in the body."
+},
+{
+    "question": "What do birds use to fly?",
+    "options": ["Fins","Arms","Wings","Legs"],
+    "answer": "Wings",
+    "explanation": "Birds use wings to fly."
+},
+{
+    "question": "What is frozen water called?",
+    "options": ["Rain","Steam","Ice","Fog"],
+    "answer": "Ice",
+    "explanation": "Frozen water is called ice."
+},
+{
+    "question": "What do you wear on your head to keep it warm?",
+    "options": ["Shoes","Hat","Gloves","Scarf"],
+    "answer": "Hat",
+    "explanation": "A hat is worn on the head for warmth or protection."
+},
+{
+    "question": "What is the sound a dog makes?",
+    "options": ["Meow","Moo","Oink","Woof"],
+    "answer": "Woof",
+    "explanation": "Dogs typically make a woof or bark sound."
+},
+{
+    "question": "What do you call a house made of ice?",
+    "options": ["Tent","Igloo","Cabin","Apartment"],
+    "answer": "Igloo",
+    "explanation": "A house made of ice is called an igloo."
+},
+{
+    "question": "What is the gas that plants absorb from the air?",
+    "options": ["Oxygen","Nitrogen","Carbon Dioxide","Hydrogen"],
+    "answer": "Carbon Dioxide",
+    "explanation": "Plants absorb carbon dioxide from the air for photosynthesis."
+},
+{
+    "question": "What is the name of the star that shines during the day?",
+    "options": ["Moon","Venus","Sun","Mars"],
+    "answer": "Sun",
+    "explanation": "The Sun is the star that provides light during the day."
+},
+{
+    "question": "What is the opposite of fast?",
+    "options": ["Quick","Rapid","Slow","Swift"],
+    "answer": "Slow",
+    "explanation": "The opposite of fast is slow."
+},
+{
+    "question": "What is the sweet treat that is often eaten on birthdays?",
+    "options": ["Sandwich","Salad","Cake","Soup"],
+    "answer": "Cake",
+    "explanation": "Cake is a common sweet treat eaten on birthdays."
+},
+{
+    "question": "What do you use to cut paper?",
+    "options": ["Hammer","Scissors","Fork","Spoon"],
+    "answer": "Scissors",
+    "explanation": "Scissors are used for cutting paper."
+},
+{
+    "question": "What comes after 9?",
+    "options": ["7","8","10","11"],
+    "answer": "10",
+    "explanation": "10 comes after 9."
+}
+]

@@ -1,0 +1,182 @@
+[
+{
+    "question": "In a small open economy with perfect capital mobility, what is the effect of an expansionary fiscal policy under a flexible exchange rate regime?",
+    "options": ["Appreciation of the domestic currency and increased output","Depreciation of the domestic currency and increased output","Appreciation of the domestic currency and unchanged output","Depreciation of the domestic currency and unchanged output"],
+    "answer": "Depreciation of the domestic currency and increased output",
+    "explanation": "Fiscal expansion increases interest rates, attracting capital inflow and causing currency appreciation. With flexible rates, the appreciation reduces net exports, partially offsetting the fiscal stimulus but ultimately increasing output."
+},
+{
+    "question": "According to the Heckscher-Ohlin model, what determines a country's comparative advantage?",
+    "options": ["Differences in technology across countries","Differences in consumer preferences across countries","Differences in factor endowments across countries","Differences in government regulations across countries"],
+    "answer": "Differences in factor endowments across countries",
+    "explanation": "The Heckscher-Ohlin model posits that countries export goods that intensively use their relatively abundant factors of production and import goods that intensively use their relatively scarce factors."
+},
+{
+    "question": "What is the 'Lucas Critique' primarily concerned with?",
+    "options": ["The ineffectiveness of fiscal policy in stimulating aggregate demand","The ineffectiveness of monetary policy in controlling inflation","The instability of the Phillips curve relationship due to changes in expectations","The limitations of using econometrics for forecasting"],
+    "answer": "The instability of the Phillips curve relationship due to changes in expectations",
+    "explanation": "The Lucas Critique argues that traditional econometric models are unreliable for policy evaluation because they do not account for the impact of policy changes on individuals' expectations, which can alter behavior."
+},
+{
+    "question": "Which of the following is a key assumption of the Ricardian model of international trade?",
+    "options": ["Constant returns to scale","Increasing returns to scale","Decreasing returns to scale","Variable returns to scale"],
+    "answer": "Constant returns to scale",
+    "explanation": "The Ricardian model assumes constant returns to scale, meaning that doubling inputs will exactly double outputs, which simplifies the analysis of comparative advantage based on differences in labor productivity."
+},
+{
+    "question": "What is the principal-agent problem?",
+    "options": ["A conflict of interest between two firms competing in the same market","A conflict of interest between a lender and a borrower","A conflict of interest between a manager and the shareholders of a company","A conflict of interest between two countries engaged in international trade"],
+    "answer": "A conflict of interest between a manager and the shareholders of a company",
+    "explanation": "The principal-agent problem arises when the agent (e.g., manager) has different incentives and information than the principal (e.g., shareholders), leading to potential inefficiencies."
+},
+{
+    "question": "In the context of game theory, what is a Nash Equilibrium?",
+    "options": ["A situation where one player always wins","A situation where all players cooperate to maximize joint payoffs","A situation where no player can improve their payoff by unilaterally changing their strategy, given the other players' strategies","A situation where the outcome is Pareto optimal"],
+    "answer": "A situation where no player can improve their payoff by unilaterally changing their strategy, given the other players' strategies",
+    "explanation": "A Nash Equilibrium represents a stable state in a game where no player has an incentive to deviate from their chosen strategy, assuming the other players' strategies remain constant."
+},
+{
+    "question": "What does the Ramsey-Cass-Koopmans model primarily aim to explain?",
+    "options": ["The business cycle fluctuations","The optimal rate of consumption and savings in an economy over time","The determination of exchange rates","The impact of government spending on economic growth"],
+    "answer": "The optimal rate of consumption and savings in an economy over time",
+    "explanation": "The Ramsey-Cass-Koopmans model is a neoclassical growth model that focuses on determining the optimal savings rate that maximizes consumption over an infinite time horizon, taking into account individual preferences and technological constraints."
+},
+{
+    "question": "Which of the following best describes the concept of 'time inconsistency' in dynamic optimization?",
+    "options": ["Preferences change randomly over time","Optimal plans made in the present are not optimal when reconsidered in the future","Individuals have no preference for consumption today versus consumption tomorrow","Individuals are unable to accurately predict future economic conditions"],
+    "answer": "Optimal plans made in the present are not optimal when reconsidered in the future",
+    "explanation": "Time inconsistency refers to the situation where a decision-maker's preferences change over time, leading to a change in their optimal plan as time progresses, even if no new information is received."
+},
+{
+    "question": "What is meant by 'moral hazard' in economics?",
+    "options": ["The risk that a borrower will default on a loan","The risk that a bank will fail","The tendency for people to take more risks when they are insured","The tendency for people to engage in illegal activities"],
+    "answer": "The tendency for people to take more risks when they are insured",
+    "explanation": "Moral hazard arises when one party takes on more risk because they are shielded from the consequences of that risk, often due to insurance or some other form of protection."
+},
+{
+    "question": "Which of the following is a key implication of the efficient market hypothesis?",
+    "options": ["Stock prices are always undervalued","Stock prices always reflect all available information","It is possible to consistently beat the market using technical analysis","Government regulation of financial markets is unnecessary"],
+    "answer": "Stock prices always reflect all available information",
+    "explanation": "The efficient market hypothesis states that asset prices fully reflect all available information, making it impossible to consistently earn abnormal returns using that information."
+},
+{
+    "question": "What is the 'Dutch Disease' primarily associated with?",
+    "options": ["A currency crisis in the Netherlands","The decline of manufacturing in a resource-rich country due to appreciation of the currency","The spread of infectious diseases in developing countries","A severe recession caused by government austerity measures"],
+    "answer": "The decline of manufacturing in a resource-rich country due to appreciation of the currency",
+    "explanation": "The Dutch Disease describes the situation where a boom in a natural resource sector leads to an appreciation of the domestic currency, making other export sectors (like manufacturing) less competitive."
+},
+{
+    "question": "In the Solow growth model, what is the effect of an increase in the savings rate on the steady-state level of capital per worker?",
+    "options": ["It decreases the steady-state level of capital per worker","It increases the steady-state level of capital per worker","It has no effect on the steady-state level of capital per worker","It temporarily increases the level of capital per worker but has no long-run effect"],
+    "answer": "It increases the steady-state level of capital per worker",
+    "explanation": "In the Solow model, a higher savings rate leads to a higher investment rate, which increases the steady-state level of capital per worker until depreciation offsets the increased investment."
+},
+{
+    "question": "What is the 'peso problem' in international finance?",
+    "options": ["The difficulty of converting pesos into other currencies","A situation where expectations of a future devaluation of a currency are not immediately reflected in the current spot rate","The chronic inflation experienced by many Latin American countries","The shortage of pesos in international markets"],
+    "answer": "A situation where expectations of a future devaluation of a currency are not immediately reflected in the current spot rate",
+    "explanation": "The peso problem arises when market participants anticipate a future event, such as a currency devaluation, but the event does not occur for an extended period. This leads to deviations from uncovered interest parity."
+},
+{
+    "question": "What is the 'Stolper-Samuelson theorem'?",
+    "options": ["A theorem about the optimal tariff rate","A theorem that links international trade to income distribution","A theorem about the relationship between inflation and unemployment","A theorem about the stability of exchange rates"],
+    "answer": "A theorem that links international trade to income distribution",
+    "explanation": "The Stolper-Samuelson theorem states that opening to international trade will raise the return to a country's relatively abundant factors and lower the return to its relatively scarce factors."
+},
+{
+    "question": "What is the 'Laffer Curve'?",
+    "options": ["A curve showing the relationship between inflation and unemployment","A curve showing the relationship between tax rates and tax revenue","A curve showing the relationship between interest rates and investment","A curve showing the relationship between exchange rates and trade balance"],
+    "answer": "A curve showing the relationship between tax rates and tax revenue",
+    "explanation": "The Laffer Curve illustrates the theoretical relationship between tax rates and the resulting government tax revenue. It suggests that, at some point, increasing tax rates may lead to decreased tax revenue."
+},
+{
+    "question": "What does the 'Gini coefficient' measure?",
+    "options": ["The rate of economic growth","The level of inflation","The degree of income inequality in a population","The unemployment rate"],
+    "answer": "The degree of income inequality in a population",
+    "explanation": "The Gini coefficient is a measure of statistical dispersion intended to represent the income or wealth distribution of a nation's residents, and is the most commonly used measure of inequality."
+},
+{
+    "question": "What is 'behavioral economics' primarily concerned with?",
+    "options": ["The study of animal behavior in economic settings","The study of how psychological factors influence economic decision-making","The study of the behavior of firms in competitive markets","The study of the behavior of governments in regulating the economy"],
+    "answer": "The study of how psychological factors influence economic decision-making",
+    "explanation": "Behavioral economics integrates psychological insights into economic analysis to explain why people sometimes make irrational decisions that deviate from the assumptions of traditional economic models."
+},
+{
+    "question": "What is 'quantity theory of money'?",
+    "options": ["A theory explaining the optimal quantity of money a central bank should issue","A theory stating that changes in the money supply directly affect the price level","A theory about the relationship between the quantity of labor and output","A theory about the optimal quantity of goods a consumer should purchase"],
+    "answer": "A theory stating that changes in the money supply directly affect the price level",
+    "explanation": "The quantity theory of money posits that changes in the money supply lead to proportional changes in the price level, assuming velocity and real output are relatively constant."
+},
+{
+    "question": "What is the 'tragedy of the commons'?",
+    "options": ["A situation where a common resource is overused because individuals do not bear the full cost of their actions","A situation where government intervention leads to inefficient outcomes","A situation where a monopoly restricts output to raise prices","A situation where individuals fail to save enough for retirement"],
+    "answer": "A situation where a common resource is overused because individuals do not bear the full cost of their actions",
+    "explanation": "The tragedy of the commons describes the depletion of a shared resource by individuals acting independently and rationally according to their self-interest, despite knowing that depleting the resource is contrary to the group's long-term best interests."
+},
+{
+    "question": "What is 'adverse selection'?",
+    "options": ["A situation where individuals select the wrong career path","A situation where buyers have more information than sellers","A situation where sellers have more information than buyers","A situation where individuals choose to engage in risky behavior"],
+    "answer": "A situation where sellers have more information than buyers",
+    "explanation": "Adverse selection occurs when one party in a transaction has more information than the other, leading to a situation where the informed party can exploit the uninformed party, resulting in inefficient outcomes."
+},
+{
+    "question": "What is the Fisher effect?",
+    "options": ["The relationship between interest rates and exchange rates","The relationship between inflation and interest rates","The relationship between unemployment and inflation","The relationship between savings and investment"],
+    "answer": "The relationship between inflation and interest rates",
+    "explanation": "The Fisher effect states that the nominal interest rate is approximately equal to the real interest rate plus the expected inflation rate. It suggests that nominal interest rates tend to rise with inflation."
+},
+{
+    "question": "What is the 'Coase Theorem'?",
+    "options": ["A theorem about the optimal allocation of resources in a perfectly competitive market","A theorem about the efficient allocation of resources when property rights are well-defined and transaction costs are low","A theorem about the relationship between unemployment and inflation","A theorem about the optimal level of government intervention in the economy"],
+    "answer": "A theorem about the efficient allocation of resources when property rights are well-defined and transaction costs are low",
+    "explanation": "The Coase Theorem asserts that, in the presence of complete property rights and zero transaction costs, an efficient resource allocation will occur regardless of the initial assignment of property rights."
+},
+{
+    "question": "What is the 'debt overhang' problem?",
+    "options": ["A situation where a country's debt is too low","A situation where a country's debt is so high that it discourages investment and economic growth","A situation where a country's debt is denominated in a foreign currency","A situation where a country's debt is held by domestic investors"],
+    "answer": "A situation where a country's debt is so high that it discourages investment and economic growth",
+    "explanation": "Debt overhang occurs when a country's existing debt is so large that potential future returns from investment accrue primarily to creditors, discouraging new investment and hindering economic growth."
+},
+{
+    "question": "What is the 'Lucas paradox' in international finance?",
+    "options": ["The observation that capital does not flow from rich countries to poor countries as predicted by neoclassical models","The observation that exchange rates are more volatile than predicted by economic models","The observation that inflation rates are higher in developing countries than in developed countries","The observation that interest rates are lower in developing countries than in developed countries"],
+    "answer": "The observation that capital does not flow from rich countries to poor countries as predicted by neoclassical models",
+    "explanation": "The Lucas paradox refers to the observation that capital does not flow from developed countries to developing countries as predicted by standard neoclassical economic models, despite the higher returns to capital expected in developing countries."
+},
+{
+    "question": "What is meant by 'hysteresis' in economics?",
+    "options": ["The tendency for economic variables to remain constant over time","The tendency for economic variables to revert to their long-run average","The dependence of the state of a system on its past history","The tendency for economic models to oversimplify reality"],
+    "answer": "The dependence of the state of a system on its past history",
+    "explanation": "Hysteresis describes the situation where the current state of an economic system is influenced by its past history, even after the initial cause of the change has disappeared. For example, high unemployment can lead to persistent long-term unemployment."
+},
+{
+    "question": "What is the 'Balassa-Samuelson effect'?",
+    "options": ["A theory explaining the relationship between interest rates and exchange rates","A theory explaining the relationship between productivity and exchange rates","A theory explaining the relationship between inflation and unemployment","A theory explaining the relationship between savings and investment"],
+    "answer": "A theory explaining the relationship between productivity and exchange rates",
+    "explanation": "The Balassa-Samuelson effect posits that countries with higher productivity in tradable goods tend to have higher price levels and appreciated real exchange rates."
+},
+{
+    "question": "What is the Modigliani-Miller theorem?",
+    "options": ["A theory explaining the optimal capital structure of a firm in a perfect market","A theory explaining the relationship between savings and investment","A theory explaining the relationship between unemployment and inflation","A theory explaining the relationship between interest rates and exchange rates"],
+    "answer": "A theory explaining the optimal capital structure of a firm in a perfect market",
+    "explanation": "The Modigliani-Miller theorem (in its simplest form) states that, in a perfect market, the value of a firm is independent of its capital structure (i.e., the mix of debt and equity financing)."
+},
+{
+    "question": "In contract theory, what is 'mechanism design' primarily concerned with?",
+    "options": ["Designing optimal contracts to align the incentives of different parties","Designing algorithms for efficient resource allocation in centralized economies","Designing fiscal policies to stimulate economic growth","Designing monetary policies to control inflation"],
+    "answer": "Designing optimal contracts to align the incentives of different parties",
+    "explanation": "Mechanism design is a field of economics that deals with designing institutions or mechanisms (e.g., auctions, contracts) to achieve specific outcomes, taking into account the strategic behavior of individuals and their private information."
+},
+{
+    "question": "What is the 'Green Paradox'?",
+    "options": ["A situation where environmental regulations lead to increased pollution","A situation where efforts to reduce future fossil fuel consumption lead to increased current fossil fuel consumption","A situation where sustainable technologies are more expensive than traditional technologies","A situation where economic growth leads to environmental degradation"],
+    "answer": "A situation where efforts to reduce future fossil fuel consumption lead to increased current fossil fuel consumption",
+    "explanation": "The Green Paradox suggests that policies aimed at reducing future fossil fuel consumption may inadvertently incentivize fossil fuel producers to extract and sell their reserves more quickly in the present, leading to increased near-term emissions."
+},
+{
+    "question": "What does 'rational expectations' imply?",
+    "options": ["Individuals always make perfectly accurate forecasts","Individuals use all available information to form their best possible forecasts","Individuals are always rational in their decision-making","Individuals are always self-interested"],
+    "answer": "Individuals use all available information to form their best possible forecasts",
+    "explanation": "Rational expectations assumes that individuals use all available information, including their understanding of how the economy works, to form expectations about the future. While these expectations may not always be correct, they represent the best possible forecasts given the available data."
+}
+]

@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which defense mechanism involves attributing one's own unacceptable thoughts or feelings to another person?",
+    "options": ["Repression","Projection","Displacement","Sublimation"],
+    "answer": "Projection",
+    "explanation": "Projection is attributing one's own unacceptable thoughts or feelings to another person."
+},
+{
+    "question": "What is the term for a relatively permanent change in behavior or knowledge due to experience?",
+    "options": ["Instinct","Reflex","Learning","Maturation"],
+    "answer": "Learning",
+    "explanation": "Learning is a relatively permanent change in behavior or knowledge due to experience."
+},
+{
+    "question": "Which type of memory holds information for a very brief period of time?",
+    "options": ["Sensory memory","Short-term memory","Long-term memory","Working memory"],
+    "answer": "Sensory memory",
+    "explanation": "Sensory memory holds information for a very brief period of time, typically only a few seconds."
+},
+{
+    "question": "What is the name of the psychologist best known for his research on obedience to authority?",
+    "options": ["Philip Zimbardo","Stanley Milgram","Solomon Asch","Albert Bandura"],
+    "answer": "Stanley Milgram",
+    "explanation": "Stanley Milgram is best known for his experiments on obedience to authority figures."
+},
+{
+    "question": "Which of the following is NOT one of the Big Five personality traits?",
+    "options": ["Openness","Conscientiousness","Agreeableness","Intelligence"],
+    "answer": "Intelligence",
+    "explanation": "The Big Five personality traits are Openness, Conscientiousness, Extraversion, Agreeableness, and Neuroticism."
+},
+{
+    "question": "What is the primary focus of cognitive psychology?",
+    "options": ["Unconscious desires","Observable behavior","Mental processes","Social interactions"],
+    "answer": "Mental processes",
+    "explanation": "Cognitive psychology focuses on mental processes such as memory, perception, and problem-solving."
+},
+{
+    "question": "Which of the following is a characteristic of groupthink?",
+    "options": ["Critical evaluation","Independent thinking","Illusion of unanimity","Open debate"],
+    "answer": "Illusion of unanimity",
+    "explanation": "Groupthink is characterized by an illusion of unanimity, where the group believes everyone is in agreement even if they are not."
+},
+{
+    "question": "What is the term for the tendency to search for information that confirms one's existing beliefs?",
+    "options": ["Availability heuristic","Confirmation bias","Representative heuristic","Anchoring bias"],
+    "answer": "Confirmation bias",
+    "explanation": "Confirmation bias is the tendency to favor information that confirms existing beliefs or biases."
+},
+{
+    "question": "Which neurotransmitter is most closely associated with reward and pleasure?",
+    "options": ["Serotonin","Dopamine","Norepinephrine","GABA"],
+    "answer": "Dopamine",
+    "explanation": "Dopamine is a neurotransmitter associated with reward, motivation, and pleasure."
+},
+{
+    "question": "What is the term for the process of encoding, storing, and retrieving information?",
+    "options": ["Perception","Cognition","Memory","Sensation"],
+    "answer": "Memory",
+    "explanation": "Memory involves the processes of encoding, storing, and retrieving information."
+},
+{
+    "question": "Which psychological perspective emphasizes the importance of unconscious drives and early childhood experiences?",
+    "options": ["Behavioral","Cognitive","Humanistic","Psychodynamic"],
+    "answer": "Psychodynamic",
+    "explanation": "The psychodynamic perspective emphasizes the role of unconscious drives and early childhood experiences in shaping personality and behavior."
+},
+{
+    "question": "What is the name of the phenomenon where the presence of others discourages an individual from intervening in an emergency situation?",
+    "options": ["Diffusion of responsibility","Social facilitation","Group polarization","Bystander effect"],
+    "answer": "Bystander effect",
+    "explanation": "The bystander effect is the phenomenon where the presence of others discourages an individual from intervening in an emergency situation."
+},
+{
+    "question": "What is the main focus of humanistic psychology?",
+    "options": ["Unconscious conflicts","Learned behaviors","Self-actualization","Cognitive processes"],
+    "answer": "Self-actualization",
+    "explanation": "Humanistic psychology emphasizes the importance of self-actualization and personal growth."
+},
+{
+    "question": "Which of the following is an example of classical conditioning?",
+    "options": ["Learning through observation","Learning through reinforcement","Learning through association","Learning through punishment"],
+    "answer": "Learning through association",
+    "explanation": "Classical conditioning involves learning through association, where a neutral stimulus becomes associated with a meaningful stimulus."
+},
+{
+    "question": "What is the term for a mental shortcut or rule of thumb that simplifies decision-making?",
+    "options": ["Algorithm","Heuristic","Insight","Cognitive dissonance"],
+    "answer": "Heuristic",
+    "explanation": "A heuristic is a mental shortcut or rule of thumb used to simplify decision-making."
+},
+{
+    "question": "Which brain structure is primarily responsible for processing emotions?",
+    "options": ["Hippocampus","Amygdala","Cerebellum","Thalamus"],
+    "answer": "Amygdala",
+    "explanation": "The amygdala is primarily responsible for processing emotions, especially fear and aggression."
+},
+{
+    "question": "What is the term for the discomfort experienced when holding conflicting beliefs or attitudes?",
+    "options": ["Cognitive dissonance","Confirmation bias","Fundamental attribution error","Self-serving bias"],
+    "answer": "Cognitive dissonance",
+    "explanation": "Cognitive dissonance is the discomfort experienced when holding conflicting beliefs or attitudes."
+},
+{
+    "question": "Which developmental psychologist is known for his theory of cognitive development?",
+    "options": ["Erik Erikson","Jean Piaget","Lawrence Kohlberg","John Bowlby"],
+    "answer": "Jean Piaget",
+    "explanation": "Jean Piaget is known for his theory of cognitive development, which describes the stages children go through as they develop their thinking abilities."
+},
+{
+    "question": "What type of therapy focuses on changing maladaptive thoughts and behaviors?",
+    "options": ["Psychoanalysis","Humanistic therapy","Cognitive-behavioral therapy","Gestalt therapy"],
+    "answer": "Cognitive-behavioral therapy",
+    "explanation": "Cognitive-behavioral therapy (CBT) focuses on changing maladaptive thoughts and behaviors."
+},
+{
+    "question": "What is the primary symptom of Autism Spectrum Disorder?",
+    "options": ["Excessive empathy","Impaired social communication","High intelligence","Advanced language skills"],
+    "answer": "Impaired social communication",
+    "explanation": "A primary symptom of Autism Spectrum Disorder is impaired social communication and interaction."
+},
+{
+    "question": "What is the definition of 'operant conditioning'?",
+    "options": ["Learning through association","Learning by observing others","Learning through consequences","Learning through insight"],
+    "answer": "Learning through consequences",
+    "explanation": "Operant conditioning is learning through consequences (reinforcement and punishment)."
+},
+{
+    "question": "Which of the following is NOT a type of long-term memory?",
+    "options": ["Semantic memory","Episodic memory","Procedural memory","Sensory memory"],
+    "answer": "Sensory memory",
+    "explanation": "Sensory memory is a type of short-term memory, not long-term memory. Semantic, episodic, and procedural memories are types of long-term memory."
+},
+{
+    "question": "What does the term 'etiology' refer to in psychology?",
+    "options": ["Treatment of a disorder","Cause of a disorder","Symptoms of a disorder","Classification of a disorder"],
+    "answer": "Cause of a disorder",
+    "explanation": "Etiology refers to the cause or origin of a disease or disorder."
+},
+{
+    "question": "What is the placebo effect?",
+    "options": ["The side effects of a drug","A genuine physiological response","A perceived benefit from an inactive substance","The process of drug testing"],
+    "answer": "A perceived benefit from an inactive substance",
+    "explanation": "The placebo effect is a perceived or actual improvement in a medical condition that cannot be attributed to a treatment."
+},
+{
+    "question": "What is the main function of the corpus callosum?",
+    "options": ["Regulating sleep","Connecting the two brain hemispheres","Controlling motor movements","Processing visual information"],
+    "answer": "Connecting the two brain hemispheres",
+    "explanation": "The corpus callosum is a large bundle of nerve fibers that connects the left and right cerebral hemispheres and allows them to communicate."
+},
+{
+    "question": "What is 'learned helplessness'?",
+    "options": ["Learning through rewards","A condition of passivity after repeated aversive stimuli","Learning complex motor skills","A form of cognitive therapy"],
+    "answer": "A condition of passivity after repeated aversive stimuli",
+    "explanation": "Learned helplessness is a condition in which a person suffers from a sense of powerlessness, arising from a traumatic event or persistent failure to succeed."
+},
+{
+    "question": "Which research method allows researchers to determine cause-and-effect relationships?",
+    "options": ["Correlational study","Case study","Experiment","Naturalistic observation"],
+    "answer": "Experiment",
+    "explanation": "Only experiments, with manipulation of variables and random assignment, can establish cause-and-effect relationships."
+},
+{
+    "question": "What is the definition of 'social loafing'?",
+    "options": ["Working harder in a group","Exerting less effort in a group than when alone","Avoiding social interactions","Helping others in need"],
+    "answer": "Exerting less effort in a group than when alone",
+    "explanation": "Social loafing is the tendency for individuals to exert less effort when working collectively in a group than when working alone."
+},
+{
+    "question": "What is the primary goal of psychoanalysis?",
+    "options": ["Changing behavior through reinforcement","Achieving self-actualization","Uncovering unconscious conflicts","Improving cognitive functions"],
+    "answer": "Uncovering unconscious conflicts",
+    "explanation": "The primary goal of psychoanalysis is to bring unconscious conflicts into conscious awareness."
+},
+{
+    "question": "Which type of amnesia involves the inability to form new memories?",
+    "options": ["Retrograde amnesia","Anterograde amnesia","Source amnesia","Childhood amnesia"],
+    "answer": "Anterograde amnesia",
+    "explanation": "Anterograde amnesia is the inability to form new memories after the onset of the amnesia."
+}
+]

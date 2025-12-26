@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the primary function of the myelin sheath?",
+    "options": ["To provide structural support to neurons","To insulate nerve fibers and increase the speed of impulse transmission","To produce neurotransmitters","To protect the brain from injury"],
+    "answer": "To insulate nerve fibers and increase the speed of impulse transmission",
+    "explanation": "The myelin sheath acts as an insulator around nerve fibers, allowing for faster and more efficient transmission of electrical impulses."
+},
+{
+    "question": "Which of the following is a common symptom of type 1 diabetes?",
+    "options": ["Weight gain","Increased thirst and frequent urination","Decreased appetite","Low blood pressure"],
+    "answer": "Increased thirst and frequent urination",
+    "explanation": "Type 1 diabetes is characterized by the body's inability to produce insulin, leading to high blood sugar levels and symptoms like increased thirst and frequent urination."
+},
+{
+    "question": "What does the Glasgow Coma Scale (GCS) assess?",
+    "options": ["Muscle strength","Level of consciousness","Respiratory rate","Cardiac output"],
+    "answer": "Level of consciousness",
+    "explanation": "The Glasgow Coma Scale is a neurological scale used to assess the level of consciousness in patients, particularly after a head injury."
+},
+{
+    "question": "What is the primary mechanism of action of penicillin antibiotics?",
+    "options": ["Inhibition of protein synthesis","Disruption of the cell membrane","Inhibition of cell wall synthesis","Interference with DNA replication"],
+    "answer": "Inhibition of cell wall synthesis",
+    "explanation": "Penicillin antibiotics work by interfering with the synthesis of the bacterial cell wall, leading to cell death."
+},
+{
+    "question": "Which of the following is a characteristic sign of Parkinson's disease?",
+    "options": ["Muscle hypertrophy","Resting tremor","Increased reflexes","Rapid weight gain"],
+    "answer": "Resting tremor",
+    "explanation": "Parkinson's disease is characterized by symptoms like resting tremor, rigidity, bradykinesia, and postural instability."
+},
+{
+    "question": "What is the role of platelets in the blood?",
+    "options": ["Oxygen transport","Blood clotting","Immune defense","Nutrient transport"],
+    "answer": "Blood clotting",
+    "explanation": "Platelets are essential for blood clotting. They aggregate at the site of injury to form a plug and initiate the coagulation cascade."
+},
+{
+    "question": "What is the primary function of the gallbladder?",
+    "options": ["To produce bile","To store and concentrate bile","To secrete insulin","To filter blood"],
+    "answer": "To store and concentrate bile",
+    "explanation": "The gallbladder stores and concentrates bile produced by the liver, releasing it into the small intestine to aid in digestion of fats."
+},
+{
+    "question": "What is the main cause of chronic obstructive pulmonary disease (COPD)?",
+    "options": ["Genetic predisposition","Bacterial infection","Cigarette smoking","Viral infection"],
+    "answer": "Cigarette smoking",
+    "explanation": "The primary cause of COPD is long-term exposure to irritants, especially cigarette smoke."
+},
+{
+    "question": "What does the term 'idiopathic' mean in medical terminology?",
+    "options": ["Caused by infection","Of unknown cause","Related to genetics","Caused by trauma"],
+    "answer": "Of unknown cause",
+    "explanation": "The term 'idiopathic' is used when the cause of a disease or condition is unknown."
+},
+{
+    "question": "Which of the following vitamins is essential for blood clotting?",
+    "options": ["Vitamin A","Vitamin B12","Vitamin C","Vitamin K"],
+    "answer": "Vitamin K",
+    "explanation": "Vitamin K is essential for the production of clotting factors in the liver, which are necessary for blood coagulation."
+},
+{
+    "question": "What is the primary function of the kidneys?",
+    "options": ["To produce red blood cells","To regulate blood pressure","To filter waste and regulate fluid balance","To digest food"],
+    "answer": "To filter waste and regulate fluid balance",
+    "explanation": "The kidneys filter waste products from the blood and regulate fluid and electrolyte balance in the body."
+},
+{
+    "question": "Which of the following is a common symptom of hypothyroidism?",
+    "options": ["Weight loss","Increased heart rate","Heat intolerance","Fatigue and weight gain"],
+    "answer": "Fatigue and weight gain",
+    "explanation": "Hypothyroidism, or underactive thyroid, is characterized by symptoms like fatigue, weight gain, and cold intolerance."
+},
+{
+    "question": "What is the name of the procedure to remove the appendix?",
+    "options": ["Cholecystectomy","Appendectomy","Hysterectomy","Tonsillectomy"],
+    "answer": "Appendectomy",
+    "explanation": "An appendectomy is the surgical removal of the appendix."
+},
+{
+    "question": "What is the purpose of a lumbar puncture?",
+    "options": ["To measure lung capacity","To diagnose infections of the brain or spinal cord","To assess heart function","To examine the liver"],
+    "answer": "To diagnose infections of the brain or spinal cord",
+    "explanation": "A lumbar puncture, also known as a spinal tap, is used to collect cerebrospinal fluid (CSF) to diagnose infections or other conditions affecting the brain and spinal cord."
+},
+{
+    "question": "What is the function of insulin in the body?",
+    "options": ["To increase blood glucose levels","To decrease blood glucose levels","To increase blood pressure","To decrease blood pressure"],
+    "answer": "To decrease blood glucose levels",
+    "explanation": "Insulin helps glucose enter cells from the blood, thereby lowering blood glucose levels."
+},
+{
+    "question": "Which of the following is a symptom of a myocardial infarction (heart attack)?",
+    "options": ["Increased appetite","Chest pain or discomfort","Improved vision","Increased energy"],
+    "answer": "Chest pain or discomfort",
+    "explanation": "A myocardial infarction, or heart attack, is often characterized by chest pain or discomfort, shortness of breath, and other symptoms."
+},
+{
+    "question": "What is the role of the thymus gland?",
+    "options": ["To produce digestive enzymes","To regulate blood sugar","To mature T-cells","To filter blood"],
+    "answer": "To mature T-cells",
+    "explanation": "The thymus gland is responsible for the maturation of T-cells, which are crucial for the adaptive immune system."
+},
+{
+    "question": "What is the medical term for high blood pressure?",
+    "options": ["Hypotension","Hypertension","Hyperglycemia","Hypoglycemia"],
+    "answer": "Hypertension",
+    "explanation": "Hypertension is the medical term for high blood pressure."
+},
+{
+    "question": "What is the primary function of red blood cells?",
+    "options": ["To fight infection","To transport oxygen","To clot blood","To produce hormones"],
+    "answer": "To transport oxygen",
+    "explanation": "Red blood cells contain hemoglobin, which binds to oxygen and transports it throughout the body."
+},
+{
+    "question": "What is the term for the surgical removal of the uterus?",
+    "options": ["Hysterectomy","Oophorectomy","Mastectomy","Vasectomy"],
+    "answer": "Hysterectomy",
+    "explanation": "A hysterectomy is the surgical removal of the uterus."
+},
+{
+    "question": "Which of the following is a common symptom of anemia?",
+    "options": ["Excessive energy","Increased appetite","Fatigue","Blurred vision"],
+    "answer": "Fatigue",
+    "explanation": "Anemia, a deficiency of red blood cells or hemoglobin, often leads to fatigue and weakness."
+},
+{
+    "question": "What is the function of the cornea?",
+    "options": ["To focus light onto the retina","To control the amount of light entering the eye","To protect the eye","To detect color"],
+    "answer": "To focus light onto the retina",
+    "explanation": "The cornea is the transparent front part of the eye that helps to focus light onto the retina."
+},
+{
+    "question": "What is the primary function of the large intestine?",
+    "options": ["Nutrient absorption","Water absorption","Protein digestion","Enzyme production"],
+    "answer": "Water absorption",
+    "explanation": "The large intestine primarily absorbs water and electrolytes from undigested food material."
+},
+{
+    "question": "Which of the following is a common symptom of asthma?",
+    "options": ["Excessive sweating","Difficulty breathing","Increased appetite","Weight gain"],
+    "answer": "Difficulty breathing",
+    "explanation": "Asthma is characterized by inflammation and narrowing of the airways, leading to symptoms like wheezing and difficulty breathing."
+},
+{
+    "question": "What is the name of the valve between the left atrium and left ventricle?",
+    "options": ["Tricuspid valve","Pulmonary valve","Mitral valve","Aortic valve"],
+    "answer": "Mitral valve",
+    "explanation": "The mitral valve, also known as the bicuspid valve, is located between the left atrium and left ventricle."
+},
+{
+    "question": "What is the name for the condition characterized by progressive loss of bone density?",
+    "options": ["Osteoarthritis","Osteoporosis","Arthritis","Scoliosis"],
+    "answer": "Osteoporosis",
+    "explanation": "Osteoporosis is a condition characterized by decreased bone density and increased risk of fractures."
+},
+{
+    "question": "What is the role of antibodies in the immune system?",
+    "options": ["To directly kill pathogens","To mark pathogens for destruction","To produce red blood cells","To transport oxygen"],
+    "answer": "To mark pathogens for destruction",
+    "explanation": "Antibodies bind to antigens on pathogens, marking them for destruction by other immune cells."
+},
+{
+    "question": "Which of the following is a common side effect of chemotherapy?",
+    "options": ["Increased appetite","Hair growth","Weight gain","Nausea and vomiting"],
+    "answer": "Nausea and vomiting",
+    "explanation": "Chemotherapy can cause various side effects, including nausea, vomiting, fatigue, and hair loss."
+},
+{
+    "question": "What is the name of the condition caused by increased pressure inside the eye?",
+    "options": ["Cataracts","Glaucoma","Macular degeneration","Astigmatism"],
+    "answer": "Glaucoma",
+    "explanation": "Glaucoma is a condition characterized by increased intraocular pressure, which can damage the optic nerve and lead to vision loss."
+},
+{
+    "question": "What is the purpose of the Heimlich maneuver?",
+    "options": ["To stop bleeding","To restore breathing","To dislodge an object from the airway","To lower blood pressure"],
+    "answer": "To dislodge an object from the airway",
+    "explanation": "The Heimlich maneuver is used to expel a foreign object that is blocking a person's airway."
+}
+]

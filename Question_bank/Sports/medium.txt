@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which country has won the most FIFA World Cup titles?",
+    "options": ["Germany","Italy","Brazil","Argentina"],
+    "answer": "Brazil",
+    "explanation": "Brazil has won the FIFA World Cup five times."
+},
+{
+    "question": "In baseball, what is a perfect game?",
+    "options": ["When a team scores over 10 runs","When a pitcher throws nine innings with no hits","When a player hits a home run with the bases loaded","When a game is won in extra innings"],
+    "answer": "When a pitcher throws nine innings with no hits",
+    "explanation": "A perfect game is when a pitcher allows no hits, walks, or errors to reach base."
+},
+{
+    "question": "What is the name of the trophy awarded to the winner of the Super Bowl?",
+    "options": ["Lombardi Trophy","Heisman Trophy","Stanley Cup","Commissioner's Trophy"],
+    "answer": "Lombardi Trophy",
+    "explanation": "The Super Bowl trophy is named after legendary coach Vince Lombardi."
+},
+{
+    "question": "How many points is a touchdown worth in American football?",
+    "options": ["3 points","6 points","7 points","8 points"],
+    "answer": "6 points",
+    "explanation": "A touchdown is worth 6 points, with the opportunity for an extra point or a two-point conversion."
+},
+{
+    "question": "Which tennis player holds the record for the most Grand Slam singles titles?",
+    "options": ["Serena Williams","Rafael Nadal","Roger Federer","Novak Djokovic"],
+    "answer": "Novak Djokovic",
+    "explanation": "Novak Djokovic holds the record with 24 Grand Slam singles titles."
+},
+{
+    "question": "What is the term for a score of zero in tennis?",
+    "options": ["Love","Deuce","Advantage","Nil"],
+    "answer": "Love",
+    "explanation": "A score of zero in tennis is called 'Love'."
+},
+{
+    "question": "Which boxer was known as 'The Greatest'?",
+    "options": ["Mike Tyson","Muhammad Ali","Joe Frazier","George Foreman"],
+    "answer": "Muhammad Ali",
+    "explanation": "Muhammad Ali was known as 'The Greatest' for his boxing skills and social activism."
+},
+{
+    "question": "In which sport would you use a 'shuttlecock'?",
+    "options": ["Tennis","Badminton","Squash","Table Tennis"],
+    "answer": "Badminton",
+    "explanation": "A shuttlecock, also known as a birdie, is used in Badminton."
+},
+{
+    "question": "What is the name of the annual cycling race held in France?",
+    "options": ["Giro d'Italia","Vuelta a España","Tour de France","Paris-Roubaix"],
+    "answer": "Tour de France",
+    "explanation": "The Tour de France is an annual multiple stage bicycle race primarily held in France."
+},
+{
+    "question": "What is the maximum number of clubs a golfer is allowed to carry in a round?",
+    "options": ["12","14","16","18"],
+    "answer": "14",
+    "explanation": "A golfer is limited to carrying 14 clubs during a round."
+},
+{
+    "question": "Which country is known for Sumo wrestling?",
+    "options": ["China","Korea","Japan","Thailand"],
+    "answer": "Japan",
+    "explanation": "Sumo wrestling is a Japanese style of wrestling and Japan is where it originated."
+},
+{
+    "question": "What does 'RBI' stand for in baseball?",
+    "options": ["Runs Batted In","Runs Between Innings","Runs Beyond Imagination","Runs Base In"],
+    "answer": "Runs Batted In",
+    "explanation": "RBI stands for Runs Batted In, a statistic in baseball."
+},
+{
+    "question": "What is the standard distance of a marathon in miles?",
+    "options": ["24.2 miles","25.7 miles","26.2 miles","27.1 miles"],
+    "answer": "26.2 miles",
+    "explanation": "The standard distance of a marathon is 26.2 miles."
+},
+{
+    "question": "Which sport is played at Wimbledon?",
+    "options": ["Golf","Tennis","Cricket","Polo"],
+    "answer": "Tennis",
+    "explanation": "Wimbledon is one of the most prestigious tennis tournaments in the world."
+},
+{
+    "question": "What is the name of the Chicago Bulls' former home stadium?",
+    "options": ["United Center","Wrigley Field","Soldier Field","Chicago Stadium"],
+    "answer": "Chicago Stadium",
+    "explanation": "Before the United Center, the Chicago Bulls played at Chicago Stadium."
+},
+{
+    "question": "How many players are on a basketball team on the court?",
+    "options": ["4","5","6","7"],
+    "answer": "5",
+    "explanation": "A basketball team has 5 players on the court at any given time."
+},
+{
+    "question": "In what sport would you perform a 'slam dunk'?",
+    "options": ["Ice Hockey","Basketball","Volleyball","Lacrosse"],
+    "answer": "Basketball",
+    "explanation": "A slam dunk is a common play in Basketball."
+},
+{
+    "question": "What is the name for a strike in bowling?",
+    "options": ["Turkey","Spare","Gutter Ball","Perfect Throw"],
+    "answer": "Strike",
+    "explanation": "A strike in bowling is when all ten pins are knocked down on the first ball."
+},
+{
+    "question": "Which country hosted the 2016 Summer Olympics?",
+    "options": ["China","England","Brazil","Greece"],
+    "answer": "Brazil",
+    "explanation": "The 2016 Summer Olympics were held in Rio de Janeiro, Brazil."
+},
+{
+    "question": "In soccer, what is a 'hat trick'?",
+    "options": ["Saving a penalty kick","Scoring three goals in a game","Assisting on three goals in a game","Receiving three yellow cards"],
+    "answer": "Scoring three goals in a game",
+    "explanation": "A hat trick in soccer is when a player scores three goals in a single game."
+},
+{
+    "question": "What is the object that players hit in the sport of polo?",
+    "options": ["A ball","A puck","A shuttlecock","A cube"],
+    "answer": "A ball",
+    "explanation": "Players in polo use mallets to hit a ball through the goal posts."
+},
+{
+    "question": "What is the name of the event where athletes compete in ten different track and field events?",
+    "options": ["Triathlon","Decathlon","Heptathlon","Pentathlon"],
+    "answer": "Decathlon",
+    "explanation": "A Decathlon includes ten different track and field events."
+},
+{
+    "question": "Which of these is NOT a stroke in swimming?",
+    "options": ["Butterfly","Freestyle","Backstroke","Sidestroke"],
+    "answer": "Sidestroke",
+    "explanation": "Butterfly, freestyle, and backstroke are standard competitive swimming strokes but sidestroke is generally taught for water safety."
+},
+{
+    "question": "In ice hockey, what is a 'puck'?",
+    "options": ["The stick","The net","The ball","The disc"],
+    "answer": "The disc",
+    "explanation": "The puck is a vulcanized rubber disc used in ice hockey."
+},
+{
+    "question": "What does 'DNF' stand for in racing terminology?",
+    "options": ["Did Not Finish","Distance Not Final","Drive Never Faultless","Dangerously Near Finish"],
+    "answer": "Did Not Finish",
+    "explanation": "DNF is an abbreviation for Did Not Finish."
+},
+{
+    "question": "Which city hosted the 1932 Summer Olympics and the 1984 Summer Olympics?",
+    "options": ["Paris","London","Los Angeles","Berlin"],
+    "answer": "Los Angeles",
+    "explanation": "Los Angeles has hosted the Summer Olympics twice."
+},
+{
+    "question": "What is the term for preventing the opposing team from scoring in hockey?",
+    "options": ["Shutout","Power Play","Penalty Kill","Face-off"],
+    "answer": "Shutout",
+    "explanation": "A shutout in hockey occurs when one team prevents the other from scoring."
+},
+{
+    "question": "In what sport is the Davis Cup awarded?",
+    "options": ["Golf","Tennis","Cricket","Badminton"],
+    "answer": "Tennis",
+    "explanation": "The Davis Cup is an international men's tennis tournament."
+},
+{
+    "question": "What is the 'triple crown' in horse racing?",
+    "options": ["Kentucky Derby, Preakness Stakes, Belmont Stakes","Breeders' Cup, Dubai World Cup, Prix de l'Arc de Triomphe","Royal Ascot, Epsom Derby, Irish Derby","Melbourne Cup, Caulfield Cup, Cox Plate"],
+    "answer": "Kentucky Derby, Preakness Stakes, Belmont Stakes",
+    "explanation": "The Triple Crown in US horse racing consists of the Kentucky Derby, Preakness Stakes, and Belmont Stakes."
+},
+{
+    "question": "What is the highest possible break in snooker?",
+    "options": ["140","147","155","162"],
+    "answer": "147",
+    "explanation": "The highest possible break in snooker is 147, achieved by potting all reds with blacks and then clearing the colors."
+}
+]

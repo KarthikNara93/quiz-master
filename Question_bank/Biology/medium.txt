@@ -1,0 +1,182 @@
+[
+{
+    "question": "What process is responsible for the movement of water from the roots to the leaves of a plant?",
+    "options": ["Transpiration","Photosynthesis","Respiration","Osmosis"],
+    "answer": "Transpiration",
+    "explanation": "Transpiration is the process by which water is carried through plants from roots to small pores on the underside of leaves, where it changes to vapor and is released to the atmosphere."
+},
+{
+    "question": "Which of the following is the primary function of mitochondria in a cell?",
+    "options": ["Protein synthesis","Energy production","Waste disposal","DNA replication"],
+    "answer": "Energy production",
+    "explanation": "Mitochondria are responsible for generating most of the cell's supply of adenosine triphosphate (ATP), used as a source of chemical energy."
+},
+{
+    "question": "What is the role of ribosomes in a cell?",
+    "options": ["Lipid synthesis","Protein synthesis","Carbohydrate metabolism","DNA replication"],
+    "answer": "Protein synthesis",
+    "explanation": "Ribosomes are responsible for translating RNA into proteins."
+},
+{
+    "question": "Which type of cell division results in daughter cells with half the number of chromosomes as the parent cell?",
+    "options": ["Mitosis","Meiosis","Binary fission","Cytokinesis"],
+    "answer": "Meiosis",
+    "explanation": "Meiosis is a type of cell division that reduces the chromosome number by half, creating four haploid cells."
+},
+{
+    "question": "What is the function of xylem in plants?",
+    "options": ["Transporting sugars","Transporting water and minerals","Providing structural support","Producing food"],
+    "answer": "Transporting water and minerals",
+    "explanation": "Xylem is the vascular tissue in plants that conducts water and dissolved minerals upward from the root."
+},
+{
+    "question": "What is the endosymbiotic theory primarily used to explain?",
+    "options": ["The origin of viruses","The origin of eukaryotic organelles","The origin of prokaryotic cells","The origin of multicellularity"],
+    "answer": "The origin of eukaryotic organelles",
+    "explanation": "The endosymbiotic theory explains the origin of mitochondria and chloroplasts as prokaryotic cells engulfed by an ancestral eukaryotic cell."
+},
+{
+    "question": "Which of the following is an example of a vestigial structure in humans?",
+    "options": ["Brain","Heart","Appendix","Liver"],
+    "answer": "Appendix",
+    "explanation": "The appendix is considered a vestigial structure because it has lost its original function through evolution."
+},
+{
+    "question": "What is the main function of the enzyme DNA polymerase?",
+    "options": ["Breaking down DNA","Replicating DNA","Transcribing RNA","Synthesizing proteins"],
+    "answer": "Replicating DNA",
+    "explanation": "DNA polymerase is an enzyme that synthesizes DNA molecules from deoxyribonucleotides, the building blocks of DNA."
+},
+{
+    "question": "Which of the following is the primary function of the Golgi apparatus?",
+    "options": ["Protein synthesis","Lipid synthesis","Packaging and modifying proteins","Energy production"],
+    "answer": "Packaging and modifying proteins",
+    "explanation": "The Golgi apparatus is responsible for modifying, sorting, and packaging proteins and lipids for delivery to targeted destinations."
+},
+{
+    "question": "What is the term for a group of organisms of the same species living in the same area?",
+    "options": ["Community","Ecosystem","Population","Biome"],
+    "answer": "Population",
+    "explanation": "A population is defined as a group of individuals of the same species living and interbreeding within a given area."
+},
+{
+    "question": "What is the role of chlorophyll in photosynthesis?",
+    "options": ["Absorbing light energy","Transporting water","Fixing carbon dioxide","Releasing oxygen"],
+    "answer": "Absorbing light energy",
+    "explanation": "Chlorophyll is the pigment that absorbs light energy, which is then used to convert carbon dioxide and water into glucose and oxygen."
+},
+{
+    "question": "Which of the following is the correct order of organization in living things, from simplest to most complex?",
+    "options": ["Cell, tissue, organ, organ system, organism","Tissue, cell, organ, organism, organ system","Cell, organ, tissue, organ system, organism","Tissue, cell, organ system, organ, organism"],
+    "answer": "Cell, tissue, organ, organ system, organism",
+    "explanation": "The levels of organization in living things progress from cells to tissues, then to organs, organ systems, and finally, the entire organism."
+},
+{
+    "question": "What is the function of stomata in plants?",
+    "options": ["Absorbing nutrients","Controlling gas exchange","Transporting water","Providing structural support"],
+    "answer": "Controlling gas exchange",
+    "explanation": "Stomata are pores on the surface of leaves that regulate gas exchange, allowing carbon dioxide to enter and oxygen to exit."
+},
+{
+    "question": "Which of the following is an example of a density-dependent limiting factor?",
+    "options": ["Temperature","Natural disaster","Competition","Sunlight"],
+    "answer": "Competition",
+    "explanation": "Competition for resources is a density-dependent limiting factor because its effect on a population depends on the population's size."
+},
+{
+    "question": "What is the term for the process by which bacteria convert nitrogen gas into ammonia?",
+    "options": ["Nitrification","Denitrification","Nitrogen fixation","Ammonification"],
+    "answer": "Nitrogen fixation",
+    "explanation": "Nitrogen fixation is the conversion of atmospheric nitrogen into ammonia, a form usable by plants, primarily by bacteria."
+},
+{
+    "question": "What is the main function of lysosomes in a cell?",
+    "options": ["Protein synthesis","Waste breakdown","Energy production","Lipid synthesis"],
+    "answer": "Waste breakdown",
+    "explanation": "Lysosomes contain enzymes that break down waste materials and cellular debris."
+},
+{
+    "question": "What is the role of tRNA in protein synthesis?",
+    "options": ["Carrying amino acids to the ribosome","Transcribing DNA into RNA","Replicating DNA","Breaking down proteins"],
+    "answer": "Carrying amino acids to the ribosome",
+    "explanation": "Transfer RNA (tRNA) molecules carry amino acids to the ribosome, where they are added to the growing polypeptide chain."
+},
+{
+    "question": "What is the purpose of gel electrophoresis?",
+    "options": ["To amplify DNA","To separate DNA fragments by size","To sequence DNA","To transcribe RNA"],
+    "answer": "To separate DNA fragments by size",
+    "explanation": "Gel electrophoresis separates DNA fragments based on their size, allowing scientists to analyze DNA samples."
+},
+{
+    "question": "What is the role of the enzyme amylase?",
+    "options": ["Breaking down proteins","Breaking down carbohydrates","Breaking down lipids","Breaking down nucleic acids"],
+    "answer": "Breaking down carbohydrates",
+    "explanation": "Amylase is an enzyme that catalyzes the hydrolysis of starch into sugars."
+},
+{
+    "question": "Which of the following is a characteristic of a monocot plant?",
+    "options": ["Net-like leaf venation","Two cotyledons","Vascular bundles arranged in a ring","Parallel leaf venation"],
+    "answer": "Parallel leaf venation",
+    "explanation": "Monocots typically have parallel leaf venation, while dicots have net-like venation."
+},
+{
+    "question": "What is the function of antibodies in the immune system?",
+    "options": ["To engulf pathogens","To kill infected cells","To recognize and bind to antigens","To produce histamine"],
+    "answer": "To recognize and bind to antigens",
+    "explanation": "Antibodies are proteins produced by the immune system to recognize and bind to specific antigens, marking them for destruction."
+},
+{
+    "question": "What is the term for a symbiotic relationship where one organism benefits and the other is neither harmed nor helped?",
+    "options": ["Mutualism","Commensalism","Parasitism","Competition"],
+    "answer": "Commensalism",
+    "explanation": "Commensalism is a symbiotic relationship where one organism benefits, and the other is unaffected."
+},
+{
+    "question": "What is the main function of the hormone insulin?",
+    "options": ["To increase blood glucose levels","To decrease blood glucose levels","To regulate blood pressure","To stimulate growth"],
+    "answer": "To decrease blood glucose levels",
+    "explanation": "Insulin is a hormone that lowers blood glucose levels by promoting the uptake of glucose by cells."
+},
+{
+    "question": "What is the function of the Cas9 protein in CRISPR-Cas9 gene editing?",
+    "options": ["To synthesize DNA","To cut DNA at a specific location","To transcribe RNA","To translate mRNA"],
+    "answer": "To cut DNA at a specific location",
+    "explanation": "Cas9 is an enzyme that acts like molecular scissors, cutting DNA at a specific location guided by an RNA molecule."
+},
+{
+    "question": "What is the term for the process by which a cell engulfs large particles or other cells?",
+    "options": ["Osmosis","Diffusion","Endocytosis","Exocytosis"],
+    "answer": "Endocytosis",
+    "explanation": "Endocytosis is the process by which cells engulf substances from their surroundings."
+},
+{
+    "question": "What is the role of the nucleolus in a cell?",
+    "options": ["Protein synthesis","Ribosome assembly","DNA replication","Energy production"],
+    "answer": "Ribosome assembly",
+    "explanation": "The nucleolus is the site of ribosome synthesis and assembly within the nucleus."
+},
+{
+    "question": "What is the primary function of the myelin sheath?",
+    "options": ["To transmit nerve impulses","To protect the neuron","To speed up nerve impulse transmission","To produce neurotransmitters"],
+    "answer": "To speed up nerve impulse transmission",
+    "explanation": "The myelin sheath insulates nerve fibers and speeds up the transmission of nerve impulses through saltatory conduction."
+},
+{
+    "question": "Which of the following is an example of a homozygous genotype?",
+    "options": ["Aa","AB","aA","aa"],
+    "answer": "aa",
+    "explanation": "A homozygous genotype consists of two identical alleles for a particular gene (e.g., aa or AA)."
+},
+{
+    "question": "What is the function of the contractile vacuole in protists?",
+    "options": ["Digestion","Reproduction","Excretion of excess water","Photosynthesis"],
+    "answer": "Excretion of excess water",
+    "explanation": "Contractile vacuoles pump out excess water to maintain osmotic balance in protists."
+},
+{
+    "question": "What is the role of restriction enzymes in genetic engineering?",
+    "options": ["To amplify DNA","To cut DNA at specific sequences","To join DNA fragments","To synthesize proteins"],
+    "answer": "To cut DNA at specific sequences",
+    "explanation": "Restriction enzymes are used to cut DNA at specific recognition sequences, creating fragments for gene cloning and manipulation."
+}
+]

@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which philosophical concept, central to John Rawls's 'A Theory of Justice,' posits a hypothetical scenario where individuals decide on principles of justice without knowing their future position in society?",
+    "options": ["The Social Contract","The Veil of Ignorance","The Prisoner's Dilemma","The Tragedy of the Commons"],
+    "answer": "The Veil of Ignorance",
+    "explanation": "The Veil of Ignorance is Rawls's device to ensure fairness in the selection of justice principles by removing personal bias."
+},
+{
+    "question": "What is the primary function of 'sunset clauses' in legislation?",
+    "options": ["To automatically repeal a law after a specified period","To expedite the legislative process","To limit the power of the executive branch","To provide a legal loophole for certain groups"],
+    "answer": "To automatically repeal a law after a specified period",
+    "explanation": "Sunset clauses ensure that laws are reviewed periodically and don't remain in effect indefinitely without re-evaluation."
+},
+{
+    "question": "In international relations, what does the 'democratic peace theory' primarily assert?",
+    "options": ["Democracies are inherently peaceful and never go to war","Democracies are less likely to engage in conflict with other democracies","Democracies are more likely to win wars","Democracies are more susceptible to internal conflict"],
+    "answer": "Democracies are less likely to engage in conflict with other democracies",
+    "explanation": "The democratic peace theory suggests that shared norms and institutions among democracies reduce the likelihood of war between them."
+},
+{
+    "question": "Which concept describes the phenomenon of voters supporting all candidates of the same party across different offices on a ballot?",
+    "options": ["Ticket Splitting","Straight-Ticket Voting","Candidate Crossover","Party Loyalty Shift"],
+    "answer": "Straight-Ticket Voting",
+    "explanation": "Straight-ticket voting is when a voter chooses all candidates from the same political party in an election."
+},
+{
+    "question": "What is 'regulatory capture' and what effect does it have?",
+    "options": ["When regulatory agencies are controlled by the industries they are meant to regulate, leading to policies favoring those industries.","When regulatory agencies successfully prevent corruption in regulated industries.","When regulations are intentionally complex to confuse the public.","When regulations are excessively strict, hindering economic growth."],
+    "answer": "When regulatory agencies are controlled by the industries they are meant to regulate, leading to policies favoring those industries.",
+    "explanation": "Regulatory capture leads to regulations benefiting the regulated industries rather than serving the public interest."
+},
+{
+    "question": "Which of the following best describes the 'median voter theorem'?",
+    "options": ["Candidates will always adopt extreme positions to energize their base.","Candidates will converge on the policy position preferred by the median voter.","Voters always choose the candidate with the most moderate views.","Voters are easily swayed by emotional appeals rather than rational policy positions."],
+    "answer": "Candidates will converge on the policy position preferred by the median voter.",
+    "explanation": "The median voter theorem suggests that in a single-dimensional policy space, candidates will gravitate toward the center to capture the most votes."
+},
+{
+    "question": "What is the significance of 'Whip Counts' in legislative bodies?",
+    "options": ["They are used to determine the physical fitness of legislators.","They are used to measure public opinion on specific bills.","They are used to estimate the number of votes for or against a specific bill.","They are used to ensure that all legislators are present for a vote."],
+    "answer": "They are used to estimate the number of votes for or against a specific bill.",
+    "explanation": "Whip counts help party leaders gauge support for legislation and persuade undecided members."
+},
+{
+    "question": "Which of the following is a key tenet of 'Realpolitik' in international relations?",
+    "options": ["Prioritizing moral and ethical considerations above all else.","Focusing on practical and material factors rather than ideology or ethics.","Promoting global democracy and human rights at any cost.","Seeking to establish a world government based on international law."],
+    "answer": "Focusing on practical and material factors rather than ideology or ethics.",
+    "explanation": "Realpolitik emphasizes national interest, power, and pragmatism in foreign policy decision-making."
+},
+{
+    "question": "What does the concept of 'path dependency' suggest about policy choices?",
+    "options": ["Policy choices are always made rationally based on current conditions.","Past policy choices can significantly constrain future options.","Policy choices are entirely random and unpredictable.","Policy choices are primarily determined by public opinion."],
+    "answer": "Past policy choices can significantly constrain future options.",
+    "explanation": "Path dependency implies that initial decisions can create a self-reinforcing cycle, limiting future alternatives."
+},
+{
+    "question": "What is the 'resource curse' and what factors contribute to it?",
+    "options": ["Countries with abundant natural resources often experience slower economic growth and development due to corruption, conflict, and poor governance.","Countries with few natural resources are destined for poverty.","Natural resources always lead to economic prosperity.","Natural resources have no impact on a country's development."],
+    "answer": "Countries with abundant natural resources often experience slower economic growth and development due to corruption, conflict, and poor governance.",
+    "explanation": "The resource curse suggests that resource wealth can lead to negative economic and political outcomes."
+},
+{
+    "question": "Which concept, often associated with Mancur Olson, describes the situation where small, organized groups are more effective at lobbying for policies that benefit them at the expense of a larger, less organized group?",
+    "options": ["Collective Action Problem","Tragedy of the Commons","Free Rider Problem","Rent-Seeking Behavior"],
+    "answer": "Collective Action Problem",
+    "explanation": "The collective action problem explains why small, concentrated groups can be more effective at influencing policy."
+},
+{
+    "question": "What is 'gerrymandering' and what is its primary goal?",
+    "options": ["Redrawing electoral district boundaries to favor a particular party or group.","Ensuring fair and equal representation for all citizens.","Increasing voter turnout in disadvantaged communities.","Promoting bipartisan cooperation in the legislative process."],
+    "answer": "Redrawing electoral district boundaries to favor a particular party or group.",
+    "explanation": "Gerrymandering manipulates district lines to create an unfair advantage for one party or group."
+},
+{
+    "question": "What is 'agency slack' in the context of bureaucratic organizations?",
+    "options": ["The efficiency of government agencies.","The degree to which government agencies adhere to legislative mandates.","The amount of discretion that bureaucrats have in implementing policy.","The tendency of government agencies to grow in size and budget over time."],
+    "answer": "The amount of discretion that bureaucrats have in implementing policy.",
+    "explanation": "Agency slack refers to the leeway that bureaucrats have, allowing them to deviate from legislative intent."
+},
+{
+    "question": "In comparative politics, what is a 'failed state'?",
+    "options": ["A state that has lost control of its territory and is unable to provide basic services to its citizens.","A state that has a very small economy.","A state that has recently experienced a revolution.","A state that is not recognized by the United Nations."],
+    "answer": "A state that has lost control of its territory and is unable to provide basic services to its citizens.",
+    "explanation": "A failed state is characterized by a breakdown of governance, security, and essential services."
+},
+{
+    "question": "What is 'securitization' in international relations and security studies?",
+    "options": ["The process of making an issue a matter of national security, thereby justifying extraordinary measures.","The process of demilitarizing a region or area.","The process of increasing military spending.","The process of creating international security alliances."],
+    "answer": "The process of making an issue a matter of national security, thereby justifying extraordinary measures.",
+    "explanation": "Securitization involves framing an issue as an existential threat to justify actions that might otherwise be considered unacceptable."
+},
+{
+    "question": "What is the difference between 'parliamentary sovereignty' and 'constitutional supremacy'?",
+    "options": ["Parliamentary sovereignty means the parliament has absolute power, while constitutional supremacy means the constitution is the highest law.","Parliamentary sovereignty and constitutional supremacy are the same thing.","Parliamentary sovereignty means the constitution is the highest law, while constitutional supremacy means the parliament has absolute power.","Neither affect government decision making."],
+    "answer": "Parliamentary sovereignty means the parliament has absolute power, while constitutional supremacy means the constitution is the highest law.",
+    "explanation": "These are competing concepts of the source of ultimate legal authority within a state."
+},
+{
+    "question": "What does the term 'rent-seeking' describe in political economy?",
+    "options": ["Seeking to increase the economic output of a nation.","Seeking to gain wealth without creating any new wealth, often through political influence.","Seeking to lower taxes for businesses.","Seeking to improve the welfare of the poor."],
+    "answer": "Seeking to gain wealth without creating any new wealth, often through political influence.",
+    "explanation": "Rent-seeking is the pursuit of economic gain by manipulating the political or economic environment, rather than through productive activity."
+},
+{
+    "question": "What is the 'Iron Triangle' in US politics?",
+    "options": ["The alliance between Congress, the President, and the Supreme Court.","The alliance between interest groups, congressional committees, and bureaucratic agencies.","The alliance between the military, defense contractors, and Congress.","The alliance between political parties, the media, and big business."],
+    "answer": "The alliance between interest groups, congressional committees, and bureaucratic agencies.",
+    "explanation": "The Iron Triangle describes a mutually beneficial relationship that can lead to policy outcomes favoring specific interests."
+},
+{
+    "question": "What is 'moral hazard' in the context of government policy?",
+    "options": ["When policies incentivize risky behavior because individuals or institutions are shielded from the full consequences of their actions.","When policies are based on ethical principles.","When policies are designed to punish unethical behavior.","When policies are implemented without considering their potential consequences."],
+    "answer": "When policies incentivize risky behavior because individuals or institutions are shielded from the full consequences of their actions.",
+    "explanation": "Moral hazard can arise when government intervention reduces the incentive for responsible behavior."
+},
+{
+    "question": "What is the 'principal-agent problem' and how does it relate to public administration?",
+    "options": ["It describes the conflict of interest that arises when one person (the agent) is supposed to act on behalf of another (the principal), but the agent has incentives to act in their own self-interest. This can occur between voters and elected officials, or between elected officials and bureaucrats.","It describes the problem of finding qualified candidates for public office.","It describes the difficulty of coordinating different government agencies.","It describes the problem of ensuring that government policies are fair and equitable."],
+    "answer": "It describes the conflict of interest that arises when one person (the agent) is supposed to act on behalf of another (the principal), but the agent has incentives to act in their own self-interest. This can occur between voters and elected officials, or between elected officials and bureaucrats.",
+    "explanation": "The principal-agent problem is a fundamental challenge in public administration, as it is difficult to perfectly align the interests of agents with those of their principals."
+},
+{
+    "question": "What is the 'Tragedy of the Commons' and how does it apply to environmental policy?",
+    "options": ["It describes the situation where individuals acting independently and rationally according to their own self-interest deplete a shared resource, even when it is clear that it is not in anyone's long-term interest. This can lead to overfishing, deforestation, and pollution.","It describes the tragedy of natural disasters.","It describes the tragedy of economic inequality.","It describes the tragedy of political corruption."],
+    "answer": "It describes the situation where individuals acting independently and rationally according to their own self-interest deplete a shared resource, even when it is clear that it is not in anyone's long-term interest. This can lead to overfishing, deforestation, and pollution.",
+    "explanation": "The Tragedy of the Commons illustrates the challenges of managing common resources sustainably."
+},
+{
+    "question": "What is the 'two-level game' theory in international relations?",
+    "options": ["A theory that explains international relations through the lens of video games.","A theory that suggests international negotiations are influenced by both domestic and international constraints.","A theory that divides the world into two distinct levels of development.","A theory that explains the balance of power between two major countries."],
+    "answer": "A theory that suggests international negotiations are influenced by both domestic and international constraints.",
+    "explanation": "The two-level game theory recognizes that negotiators must simultaneously satisfy domestic and international audiences."
+},
+{
+    "question": "What is 'elite theory' and how does it contrast with pluralism?",
+    "options": ["Elite theory argues that power is concentrated in the hands of a small, wealthy elite, while pluralism argues that power is distributed among many competing groups.","Elite theory argues that everyone is equal.","Elite theory suggests power is distributed equally.","Elite theory argues in favor of a single elite."],
+    "answer": "Elite theory argues that power is concentrated in the hands of a small, wealthy elite, while pluralism argues that power is distributed among many competing groups.",
+    "explanation": "These are contrasting perspectives on the distribution of power in society."
+},
+{
+    "question": "What is 'bureaucratic drift'?",
+    "options": ["The tendency of bureaucrats to implement policies in a way that deviates from the preferences of elected officials.","The tendency of bureaucracies to become more efficient over time.","The tendency of bureaucrats to move from one agency to another.","The tendency of bureaucracies to shrink in size and scope."],
+    "answer": "The tendency of bureaucrats to implement policies in a way that deviates from the preferences of elected officials.",
+    "explanation": "Bureaucratic drift occurs when bureaucrats' policy preferences differ from those of the elected officials who oversee them."
+},
+{
+    "question": "What is 'social capital' and how does it relate to political participation?",
+    "options": ["Social capital refers to the networks of relationships among people who live and work in a particular society, enabling that society to function effectively. High social capital is often associated with increased political participation.","Social capital refers to the financial resources available to a society.","Social capital refers to the physical infrastructure of a society.","Social capital refers to the natural resources of a society."],
+    "answer": "Social capital refers to the networks of relationships among people who live and work in a particular society, enabling that society to function effectively. High social capital is often associated with increased political participation.",
+    "explanation": "Social capital facilitates cooperation, trust, and collective action, which are essential for political engagement."
+},
+{
+    "question": "What is 'competitive authoritarianism'?",
+    "options": ["A system where authoritarian regimes hold elections that are unfair but still competitive, allowing some space for opposition.","A system where authoritarian regimes have no elections at all.","A system where authoritarian regimes are always overthrown by democratic movements.","A system where authoritarian regimes are extremely efficient and effective."],
+    "answer": "A system where authoritarian regimes hold elections that are unfair but still competitive, allowing some space for opposition.",
+    "explanation": "Competitive authoritarianism combines elements of both democracy and authoritarianism, creating an uneven playing field for political competition."
+},
+{
+    "question": "What is 'bounded rationality' and how does it affect political decision-making?",
+    "options": ["It suggests that individuals make perfectly rational decisions based on complete information.","It suggests that individuals make decisions based on limited information and cognitive abilities, leading to suboptimal choices.","It suggests that political decisions are always made in the best interests of society.","It suggests that individuals are always irrational when making political decisions."],
+    "answer": "It suggests that individuals make decisions based on limited information and cognitive abilities, leading to suboptimal choices.",
+    "explanation": "Bounded rationality recognizes that decision-makers operate under constraints that limit their ability to make fully rational choices."
+},
+{
+    "question": "What is 'regime theory' in international relations?",
+    "options": ["A theory that explains how international institutions and norms shape state behavior, even in the absence of a world government.","A theory that argues international cooperation is impossible.","A theory that focuses on the rise and fall of great powers.","A theory that explains the causes of war."],
+    "answer": "A theory that explains how international institutions and norms shape state behavior, even in the absence of a world government.",
+    "explanation": "Regime theory suggests that international cooperation can emerge through the development of shared rules and expectations."
+},
+{
+    "question": "What is 'elite capture' in the context of development economics and foreign aid?",
+    "options": ["When foreign aid is stolen or misused by powerful elites in developing countries, preventing it from reaching the intended beneficiaries.","When foreign aid is used to support democratic reforms in developing countries.","When foreign aid is used to build infrastructure in developing countries.","When foreign aid is used to promote education in developing countries."],
+    "answer": "When foreign aid is stolen or misused by powerful elites in developing countries, preventing it from reaching the intended beneficiaries.",
+    "explanation": "Elite capture undermines the effectiveness of development assistance and perpetuates inequality."
+},
+{
+    "question": "What is 'constitutionalism' and why is it important for democracy?",
+    "options": ["Constitutionalism is the idea that government power should be limited by a constitution, which protects individual rights and freedoms. It is important for democracy because it prevents tyranny and ensures that government is accountable to the people.","Constitutionalism is the idea that government should have unlimited power.","Constitutionalism is only important for authoritarian regimes.","Constitutionalism is unimportant in the modern world."],
+    "answer": "Constitutionalism is the idea that government power should be limited by a constitution, which protects individual rights and freedoms. It is important for democracy because it prevents tyranny and ensures that government is accountable to the people.",
+    "explanation": "Constitutionalism is a cornerstone of democratic governance, ensuring that power is exercised within established boundaries."
+}
+]

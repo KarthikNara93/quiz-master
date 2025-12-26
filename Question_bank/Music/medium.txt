@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which band released the album 'The Joshua Tree'?",
+    "options": ["The Police","U2","R.E.M.","The Smiths"],
+    "answer": "U2",
+    "explanation": "'The Joshua Tree' is one of U2's most iconic and successful albums."
+},
+{
+    "question": "What is the name of Beyoncé's first solo album?",
+    "options": ["Dangerously in Love","B'Day","I Am... Sasha Fierce","Lemonade"],
+    "answer": "Dangerously in Love",
+    "explanation": "Beyoncé released 'Dangerously in Love' in 2003 after Destiny's Child disbanded."
+},
+{
+    "question": "Which composer is known for the 'Four Seasons'?",
+    "options": ["Bach","Beethoven","Vivaldi","Mozart"],
+    "answer": "Vivaldi",
+    "explanation": "Antonio Vivaldi composed 'The Four Seasons', a set of four violin concertos."
+},
+{
+    "question": "What musical instrument does Yo-Yo Ma play?",
+    "options": ["Violin","Cello","Piano","Viola"],
+    "answer": "Cello",
+    "explanation": "Yo-Yo Ma is a world-renowned cellist."
+},
+{
+    "question": "What is the name of the studio where The Beatles recorded most of their music?",
+    "options": ["Abbey Road Studios","Trident Studios","Olympic Studios","EMI Studios"],
+    "answer": "Abbey Road Studios",
+    "explanation": "The Beatles recorded the vast majority of their music at Abbey Road Studios in London."
+},
+{
+    "question": "Which genre is Miles Davis primarily known for?",
+    "options": ["Classical","Jazz","Blues","Rock"],
+    "answer": "Jazz",
+    "explanation": "Miles Davis was a highly influential figure in jazz music."
+},
+{
+    "question": "Who is the lead singer of the band Coldplay?",
+    "options": ["Bono","Chris Martin","Thom Yorke","Dave Grohl"],
+    "answer": "Chris Martin",
+    "explanation": "Chris Martin is the lead singer and pianist of the British band Coldplay."
+},
+{
+    "question": "What is the term for a song sung by two people?",
+    "options": ["Solo","Duet","Ensemble","Trio"],
+    "answer": "Duet",
+    "explanation": "A duet is a musical composition for two performers."
+},
+{
+    "question": "Which of these singers is known as the 'Queen of Pop'?",
+    "options": ["Britney Spears","Lady Gaga","Madonna","Katy Perry"],
+    "answer": "Madonna",
+    "explanation": "Madonna is often referred to as the 'Queen of Pop' due to her long and influential career."
+},
+{
+    "question": "Which country is the birthplace of Tango?",
+    "options": ["Brazil","Spain","Argentina","Cuba"],
+    "answer": "Argentina",
+    "explanation": "The Tango originated in the late 19th century in the slums of Buenos Aires, Argentina."
+},
+{
+    "question": "What type of musical instrument is a trombone?",
+    "options": ["String","Woodwind","Brass","Percussion"],
+    "answer": "Brass",
+    "explanation": "A trombone is a brass instrument that produces sound through buzzing lips and a sliding tube."
+},
+{
+    "question": "Which of these artists is best known for the song 'Purple Rain'?",
+    "options": ["Michael Jackson","Prince","Jimi Hendrix","Stevie Wonder"],
+    "answer": "Prince",
+    "explanation": "Prince is iconic for his hit song 'Purple Rain'."
+},
+{
+    "question": "What is the name of Adele's second studio album?",
+    "options": ["19","21","25","30"],
+    "answer": "21",
+    "explanation": "Adele's second studio album, titled '21', was released in 2011."
+},
+{
+    "question": "Which musical features a song called 'Defying Gravity'?",
+    "options": ["Hamilton","Wicked","Rent","Cats"],
+    "answer": "Wicked",
+    "explanation": "'Defying Gravity' is a popular song from the musical 'Wicked'."
+},
+{
+    "question": "Who composed the music for the ballet 'The Nutcracker'?",
+    "options": ["Stravinsky","Tchaikovsky","Debussy","Prokofiev"],
+    "answer": "Tchaikovsky",
+    "explanation": "Pyotr Ilyich Tchaikovsky composed the music for 'The Nutcracker'."
+},
+{
+    "question": "What is the name of the first album by the band Guns N' Roses?",
+    "options": ["Appetite for Destruction","Use Your Illusion I","Lies","Chinese Democracy"],
+    "answer": "Appetite for Destruction",
+    "explanation": "Guns N' Roses' debut album 'Appetite for Destruction' was released in 1987."
+},
+{
+    "question": "Which of these instruments is NOT typically found in an orchestra?",
+    "options": ["Harp","Electric Guitar","Tuba","Oboe"],
+    "answer": "Electric Guitar",
+    "explanation": "An electric guitar is rarely used in traditional orchestral settings."
+},
+{
+    "question": "Who is known as the 'King of Pop'?",
+    "options": ["Elvis Presley","Prince","Michael Jackson","Stevie Wonder"],
+    "answer": "Michael Jackson",
+    "explanation": "Michael Jackson is widely recognized as the 'King of Pop'."
+},
+{
+    "question": "Which type of music is Bob Marley most famous for?",
+    "options": ["Reggae","Ska","Blues","Rock"],
+    "answer": "Reggae",
+    "explanation": "Bob Marley is an icon of Reggae music."
+},
+{
+    "question": "What is the name of the singing style that originated in the Swiss Alps?",
+    "options": ["Yodeling","Opera","Chanting","Crooning"],
+    "answer": "Yodeling",
+    "explanation": "Yodeling is a singing style that involves rapid and repeated changes in pitch, originating in the Alps."
+},
+{
+    "question": "Which of these is a famous opera by Giacomo Puccini?",
+    "options": ["The Marriage of Figaro","La Bohème","The Barber of Seville","Don Giovanni"],
+    "answer": "La Bohème",
+    "explanation": "'La Bohème' is one of Puccini's most famous and beloved operas."
+},
+{
+    "question": "Which band is known for the song 'Bohemian Rhapsody'?",
+    "options": ["The Rolling Stones","Led Zeppelin","Queen","Pink Floyd"],
+    "answer": "Queen",
+    "explanation": "'Bohemian Rhapsody' is one of Queen's most iconic and complex songs."
+},
+{
+    "question": "What is the name of Taylor Swift's debut album?",
+    "options": ["Fearless","Speak Now","Taylor Swift","Red"],
+    "answer": "Taylor Swift",
+    "explanation": "Taylor Swift's self-titled debut album was released in 2006."
+},
+{
+    "question": "Which of these is a type of Japanese drumming?",
+    "options": ["Shamisen","Koto","Taiko","Sakuhachi"],
+    "answer": "Taiko",
+    "explanation": "Taiko are a range of Japanese drums."
+},
+{
+    "question": "Which of these artists is known for playing the guitar with his teeth?",
+    "options": ["Eric Clapton","Jimi Hendrix","Jimmy Page","Jeff Beck"],
+    "answer": "Jimi Hendrix",
+    "explanation": "Jimi Hendrix was famous for his flamboyant guitar playing, including playing with his teeth."
+},
+{
+    "question": "Which artist sang the song 'Like a Rolling Stone'?",
+    "options": ["Chuck Berry","Bob Dylan","Bruce Springsteen","Neil Young"],
+    "answer": "Bob Dylan",
+    "explanation": "'Like a Rolling Stone' is one of Bob Dylan's most famous songs."
+},
+{
+    "question": "What is the name of the main stringed instrument in a symphony orchestra?",
+    "options": ["Viola","Cello","Violin","Double Bass"],
+    "answer": "Violin",
+    "explanation": "The violin is the primary and most numerous stringed instrument in an orchestra."
+},
+{
+    "question": "Which of these singers is known for her powerful vocals and the song 'Respect'?",
+    "options": ["Diana Ross","Aretha Franklin","Tina Turner","Etta James"],
+    "answer": "Aretha Franklin",
+    "explanation": "Aretha Franklin, the 'Queen of Soul,' is famous for her powerful vocals and the song 'Respect'."
+},
+{
+    "question": "Which of these is a type of Korean folk song?",
+    "options": ["Arirang","Pansori","Sanjo","Samul Nori"],
+    "answer": "Arirang",
+    "explanation": "Arirang is a well-known Korean folk song, often considered the unofficial national anthem."
+},
+{
+    "question": "What is the term for a short, recurring musical phrase?",
+    "options": ["Cadenza","Motif","Aria","Coda"],
+    "answer": "Motif",
+    "explanation": "A motif is a short musical idea, a recurring figure, musical fragment or succession of notes that has some special importance in or is characteristic of a composition."
+}
+]

@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the basic unit of life?",
+    "options": ["Cell","Tissue","Organ","Organism"],
+    "answer": "Cell",
+    "explanation": "The cell is the smallest structural and functional unit of an organism."
+},
+{
+    "question": "What process do plants use to make their own food?",
+    "options": ["Respiration","Photosynthesis","Digestion","Circulation"],
+    "answer": "Photosynthesis",
+    "explanation": "Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide to create oxygen and energy in the form of sugar."
+},
+{
+    "question": "Which gas do plants release during photosynthesis?",
+    "options": ["Carbon Dioxide","Nitrogen","Oxygen","Hydrogen"],
+    "answer": "Oxygen",
+    "explanation": "Plants take in carbon dioxide and release oxygen during photosynthesis."
+},
+{
+    "question": "What is the name for the green pigment found in plants?",
+    "options": ["Melanin","Chlorophyll","Carotene","Hemoglobin"],
+    "answer": "Chlorophyll",
+    "explanation": "Chlorophyll is the green pigment that allows plants to absorb energy from sunlight."
+},
+{
+    "question": "Which part of the cell controls its activities?",
+    "options": ["Cell membrane","Cytoplasm","Nucleus","Mitochondria"],
+    "answer": "Nucleus",
+    "explanation": "The nucleus contains the cell's genetic material and controls its growth and reproduction."
+},
+{
+    "question": "What is the function of red blood cells?",
+    "options": ["Fight infection","Carry oxygen","Clot blood","Digest food"],
+    "answer": "Carry oxygen",
+    "explanation": "Red blood cells contain hemoglobin, which binds to oxygen and transports it throughout the body."
+},
+{
+    "question": "What is the name of the process where organisms pass traits to their offspring?",
+    "options": ["Mutation","Evolution","Heredity","Adaptation"],
+    "answer": "Heredity",
+    "explanation": "Heredity is the passing on of traits from parents to their offspring."
+},
+{
+    "question": "What is the main function of the skeleton?",
+    "options": ["Digestion","Support and protection","Respiration","Circulation"],
+    "answer": "Support and protection",
+    "explanation": "The skeleton provides a framework for the body and protects vital organs."
+},
+{
+    "question": "Which of the following is a mammal?",
+    "options": ["Snake","Fish","Bird","Dog"],
+    "answer": "Dog",
+    "explanation": "Mammals are warm-blooded vertebrates that have hair or fur and nurse their young with milk."
+},
+{
+    "question": "What is the largest organ in the human body?",
+    "options": ["Heart","Brain","Liver","Skin"],
+    "answer": "Skin",
+    "explanation": "The skin is the largest organ, covering the entire body and protecting it from the external environment."
+},
+{
+    "question": "What is the process by which animals break down food?",
+    "options": ["Respiration","Digestion","Circulation","Excretion"],
+    "answer": "Digestion",
+    "explanation": "Digestion is the process of breaking down food into smaller molecules that can be absorbed by the body."
+},
+{
+    "question": "Which body system transports blood throughout the body?",
+    "options": ["Digestive System","Respiratory System","Circulatory System","Nervous System"],
+    "answer": "Circulatory System",
+    "explanation": "The circulatory system, including the heart and blood vessels, transports blood, oxygen, and nutrients throughout the body."
+},
+{
+    "question": "What do we call animals that eat both plants and animals?",
+    "options": ["Herbivores","Carnivores","Omnivores","Decomposers"],
+    "answer": "Omnivores",
+    "explanation": "Omnivores have a diet that consists of both plants and animals."
+},
+{
+    "question": "What is the name for a baby frog?",
+    "options": ["Chick","Pup","Tadpole","Calf"],
+    "answer": "Tadpole",
+    "explanation": "A tadpole is the larval stage of a frog."
+},
+{
+    "question": "What is the function of the lungs?",
+    "options": ["Digestion","Breathing","Pumping blood","Filtering waste"],
+    "answer": "Breathing",
+    "explanation": "The lungs are responsible for gas exchange, taking in oxygen and releasing carbon dioxide."
+},
+{
+    "question": "What is the name for a group of lions?",
+    "options": ["Herd","Pack","Pride","School"],
+    "answer": "Pride",
+    "explanation": "A group of lions is called a pride."
+},
+{
+    "question": "Which of these is a type of reptile?",
+    "options": ["Frog","Salamander","Snake","Newt"],
+    "answer": "Snake",
+    "explanation": "Snakes are reptiles, characterized by their scales and cold-blooded nature."
+},
+{
+    "question": "What is the main job of white blood cells?",
+    "options": ["Carrying oxygen","Fighting infections","Clotting blood","Digesting food"],
+    "answer": "Fighting infections",
+    "explanation": "White blood cells are part of the immune system and help the body fight off infections."
+},
+{
+    "question": "What is the role of decomposers in an ecosystem?",
+    "options": ["Produce food","Consume living organisms","Break down dead organisms","Provide shelter"],
+    "answer": "Break down dead organisms",
+    "explanation": "Decomposers break down dead organic matter, releasing nutrients back into the ecosystem."
+},
+{
+    "question": "What is the scientific study of plants called?",
+    "options": ["Zoology","Botany","Ecology","Anatomy"],
+    "answer": "Botany",
+    "explanation": "Botany is the branch of biology that studies plants."
+},
+{
+    "question": "Which part of a plant absorbs water and nutrients from the soil?",
+    "options": ["Leaves","Stem","Roots","Flowers"],
+    "answer": "Roots",
+    "explanation": "Roots anchor the plant and absorb water and nutrients from the soil."
+},
+{
+    "question": "What is the name of the process by which plants lose water through their leaves?",
+    "options": ["Respiration","Transpiration","Photosynthesis","Condensation"],
+    "answer": "Transpiration",
+    "explanation": "Transpiration is the process by which water evaporates from the leaves of plants."
+},
+{
+    "question": "What is the term for a living thing's home?",
+    "options": ["Habitat","Niche","Ecosystem","Community"],
+    "answer": "Habitat",
+    "explanation": "A habitat is the natural environment where an organism lives."
+},
+{
+    "question": "Which of the following is a seed-bearing plant?",
+    "options": ["Moss","Fern","Pine tree","Algae"],
+    "answer": "Pine tree",
+    "explanation": "Pine trees are gymnosperms, which are seed-bearing plants."
+},
+{
+    "question": "What is the name of the 'voice box' in humans?",
+    "options": ["Esophagus","Larynx","Trachea","Pharynx"],
+    "answer": "Larynx",
+    "explanation": "The larynx, also known as the voice box, contains the vocal cords which vibrate to produce sound."
+},
+{
+    "question": "What is the gas that animals breathe out?",
+    "options": ["Oxygen","Nitrogen","Carbon Dioxide","Hydrogen"],
+    "answer": "Carbon Dioxide",
+    "explanation": "Animals breathe in oxygen and breathe out carbon dioxide as a waste product."
+},
+{
+    "question": "What type of animal is a butterfly?",
+    "options": ["Mammal","Reptile","Insect","Amphibian"],
+    "answer": "Insect",
+    "explanation": "Butterflies are insects, characterized by their three-part body and six legs."
+},
+{
+    "question": "Which of these is a type of invertebrate?",
+    "options": ["Dog","Cat","Worm","Bird"],
+    "answer": "Worm",
+    "explanation": "Invertebrates are animals that do not have a backbone."
+},
+{
+    "question": "What is the function of the heart?",
+    "options": ["Digesting food","Pumping blood","Filtering waste","Breathing"],
+    "answer": "Pumping blood",
+    "explanation": "The heart is a muscular organ that pumps blood throughout the body."
+},
+{
+    "question": "What is the term for the process of an animal shedding its skin?",
+    "options": ["Metamorphosis","Hibernation","Molting","Migration"],
+    "answer": "Molting",
+    "explanation": "Molting is the process of shedding old skin, feathers, or fur to make way for new growth."
+}
+]

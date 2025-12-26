@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the key difference between a European option and an American option?",
+    "options": ["European options can only be exercised on the expiration date, while American options can be exercised any time before or on the expiration date.","American options have a longer maturity than European options.","European options are only traded in Europe, while American options are traded in America.","There is no difference, they are just different names for the same thing."],
+    "answer": "European options can only be exercised on the expiration date, while American options can be exercised any time before or on the expiration date.",
+    "explanation": "This is the fundamental difference. The ability to exercise an American option early gives it a different valuation profile."
+},
+{
+    "question": "What is the Black-Scholes model primarily used for?",
+    "options": ["Calculating the Expected Return of an investment portfolio.","Pricing European-style options.","Determining the credit rating of a company.","Calculating the net present value of a future cash flow."],
+    "answer": "Pricing European-style options.",
+    "explanation": "The Black-Scholes model provides a theoretical estimate of the price of European-style options, though it has limitations and extensions."
+},
+{
+    "question": "Which of the following is a characteristic of a callable bond?",
+    "options": ["It can be converted into common stock at the bondholder's option.","It allows the issuer to redeem the bond before its maturity date.","It pays a variable interest rate tied to an index.","It is secured by a specific asset."],
+    "answer": "It allows the issuer to redeem the bond before its maturity date.",
+    "explanation": "A callable bond gives the issuer the right, but not the obligation, to repurchase the bond at a predetermined price on or after a specified date."
+},
+{
+    "question": "What does VaR (Value at Risk) measure?",
+    "options": ["The expected profit of an investment.","The maximum expected loss over a specific time period, at a given confidence level.","The average return of an investment.","The total assets under management."],
+    "answer": "The maximum expected loss over a specific time period, at a given confidence level.",
+    "explanation": "VaR is a statistical measure of the risk of loss for a specific portfolio or asset."
+},
+{
+    "question": "What is meant by 'duration' in the context of fixed income securities?",
+    "options": ["The time until the bond matures.","A measure of the sensitivity of the bond's price to changes in interest rates.","The coupon rate of the bond.","The credit rating of the bond."],
+    "answer": "A measure of the sensitivity of the bond's price to changes in interest rates.",
+    "explanation": "Duration quantifies the change in a bond's price in response to a change in interest rates; a higher duration indicates greater price sensitivity."
+},
+{
+    "question": "What is the Modigliani-Miller theorem (without taxes) primarily about?",
+    "options": ["The optimal capital structure of a firm is irrelevant.","The optimal capital structure of a firm is always 100% debt.","The optimal capital structure of a firm is always 100% equity.","The optimal capital structure of a firm depends on its growth rate."],
+    "answer": "The optimal capital structure of a firm is irrelevant.",
+    "explanation": "In a perfect market (no taxes, bankruptcy costs, or information asymmetry), the Modigliani-Miller theorem states that the value of a firm is independent of its capital structure."
+},
+{
+    "question": "What is the Capital Asset Pricing Model (CAPM) used for?",
+    "options": ["Pricing options contracts.","Calculating the expected return of an asset based on its beta and the market risk premium.","Evaluating the creditworthiness of a borrower.","Calculating the net present value of a project."],
+    "answer": "Calculating the expected return of an asset based on its beta and the market risk premium.",
+    "explanation": "CAPM provides a framework for determining the expected return of an asset, considering its systematic risk (beta) relative to the overall market."
+},
+{
+    "question": "What is a 'credit default swap' (CDS)?",
+    "options": ["A swap of one currency for another.","An insurance policy against the default of a specific debt instrument.","A contract to exchange interest rates.","A type of forward contract on a commodity."],
+    "answer": "An insurance policy against the default of a specific debt instrument.",
+    "explanation": "A CDS provides protection to the buyer in case the reference entity defaults on its debt obligations; the seller receives premium payments in exchange for bearing the risk."
+},
+{
+    "question": "What is 'moral hazard' in the context of finance?",
+    "options": ["The risk that a borrower will default on a loan.","The risk that adverse selection will occur.","The risk that one party will act recklessly because they are insured against the consequences.","The risk that a financial institution will fail."],
+    "answer": "The risk that one party will act recklessly because they are insured against the consequences.",
+    "explanation": "Moral hazard arises when one party changes their behavior after entering into a contract because they are shielded from some of the risks."
+},
+{
+    "question": "What is the efficient market hypothesis (EMH)?",
+    "options": ["The theory that markets are always perfectly efficient.","The theory that markets always reflect all available information.","The theory that it is impossible to consistently achieve above-average returns.","The theory that markets are predictable."],
+    "answer": "The theory that markets always reflect all available information.",
+    "explanation": "The EMH asserts that asset prices fully reflect all available information, making it impossible to consistently outperform the market on a risk-adjusted basis."
+},
+{
+    "question": "What is the Jensen's Alpha?",
+    "options": ["A measure of portfolio diversification.","A risk-adjusted performance measure that represents the average return on a portfolio or investment, above or below that predicted by the capital asset pricing model (CAPM), given the portfolio's or investment's beta and the average market return.","A measure of a bond's sensitivity to interest rate changes.","A measure of the volatility of an asset."],
+    "answer": "A risk-adjusted performance measure that represents the average return on a portfolio or investment, above or below that predicted by the capital asset pricing model (CAPM), given the portfolio's or investment's beta and the average market return.",
+    "explanation": "Jensen's alpha is used in finance to determine an investment's excess return relative to its theoretical expected return."
+},
+{
+    "question": "What is meant by the term 'accretion' in the context of mergers and acquisitions?",
+    "options": ["A decrease in earnings per share after the merger.","An increase in earnings per share after the merger.","The process of valuing the target company.","The process of securing financing for the acquisition."],
+    "answer": "An increase in earnings per share after the merger.",
+    "explanation": "Accretion refers to the positive impact on the acquiring company's earnings per share (EPS) as a result of the merger or acquisition."
+},
+{
+    "question": "What is a leveraged buyout (LBO)?",
+    "options": ["The purchase of a company using a significant amount of borrowed money (debt).","The sale of a company to its employees.","The purchase of a company using primarily equity financing.","A government bailout of a failing company."],
+    "answer": "The purchase of a company using a significant amount of borrowed money (debt).",
+    "explanation": "In an LBO, a financial sponsor acquires a company using a high proportion of debt financing, with the expectation of improving the company's performance and eventually selling it for a profit."
+},
+{
+    "question": "What is the 'time value of money'?",
+    "options": ["The concept that money available at the present time is worth more than the same amount in the future due to its potential earning capacity.","The concept that inflation erodes the purchasing power of money over time.","The concept that interest rates are always positive.","The concept that riskier investments should have higher returns."],
+    "answer": "The concept that money available at the present time is worth more than the same amount in the future due to its potential earning capacity.",
+    "explanation": "The time value of money is a fundamental principle stating that a dollar today is worth more than a dollar in the future due to its potential to earn interest or appreciate in value."
+},
+{
+    "question": "What is the difference between a futures contract and a forward contract?",
+    "options": ["Futures contracts are standardized and traded on exchanges, while forward contracts are customized and traded over-the-counter.","Forward contracts are standardized and traded on exchanges, while futures contracts are customized and traded over-the-counter.","Futures contracts are always more liquid than forward contracts.","There is no difference, they are the same thing."],
+    "answer": "Futures contracts are standardized and traded on exchanges, while forward contracts are customized and traded over-the-counter.",
+    "explanation": "Futures contracts have standardized terms and are exchange-traded, providing liquidity and transparency, while forward contracts are tailored to specific needs and are traded directly between two parties."
+},
+{
+    "question": "What does the Sharpe Ratio measure?",
+    "options": ["The profitability of a company.","Risk-adjusted return.","The liquidity of an asset.","The solvency of a company."],
+    "answer": "Risk-adjusted return.",
+    "explanation": "The Sharpe Ratio measures the excess return (or risk premium) per unit of total risk in a portfolio. Higher Sharpe Ratios are preferred."
+},
+{
+    "question": "What is operational risk?",
+    "options": ["The risk of losses resulting from inadequate or failed internal processes, people and systems, or from external events.","The risk of losses resulting from changes in interest rates.","The risk of losses resulting from changes in foreign exchange rates.","The risk of losses resulting from the default of a borrower."],
+    "answer": "The risk of losses resulting from inadequate or failed internal processes, people and systems, or from external events.",
+    "explanation": "Operational risk encompasses a broad range of potential failures that can disrupt business operations and lead to financial losses."
+},
+{
+    "question": "What is meant by 'short selling'?",
+    "options": ["Buying an asset with the expectation that its price will increase.","Selling an asset that you don't own, with the expectation that its price will decrease.","Holding an asset for a short period of time.","Buying an asset on margin."],
+    "answer": "Selling an asset that you don't own, with the expectation that its price will decrease.",
+    "explanation": "Short selling involves borrowing an asset and selling it, with the intention of buying it back later at a lower price to return to the lender, profiting from the price decline."
+},
+{
+    "question": "What is a 'golden parachute'?",
+    "options": ["A type of retirement plan for executives.","A compensation agreement that provides substantial benefits to executives if they are terminated or resign after a change in control of the company.","A loan given to executives to buy company stock.","A tax shelter for executives."],
+    "answer": "A compensation agreement that provides substantial benefits to executives if they are terminated or resign after a change in control of the company.",
+    "explanation": "Golden parachutes are designed to protect executives in the event of a hostile takeover or other change in control, ensuring they are fairly compensated if they lose their jobs."
+},
+{
+    "question": "What does beta measure?",
+    "options": ["The risk-free rate of return.","The systematic risk of an asset relative to the overall market.","The total volatility of an asset.","The unsystematic risk of an asset."],
+    "answer": "The systematic risk of an asset relative to the overall market.",
+    "explanation": "Beta measures how much an asset's price tends to move relative to the overall market; a beta of 1 indicates that the asset's price moves in line with the market."
+},
+{
+    "question": "What is the difference between spot rate and forward rate?",
+    "options": ["Spot rates are for immediate delivery while forward rates are for future delivery.","Forward rates are for immediate delivery while spot rates are for future delivery.","Spot rates are always higher than forward rates.","Forward rates are only used in currency markets."],
+    "answer": "Spot rates are for immediate delivery while forward rates are for future delivery.",
+    "explanation": "Spot rates refer to the current market price for immediate delivery of an asset, while forward rates are agreed upon today for a transaction that will take place at a specified future date."
+},
+{
+    "question": "What is meant by 'opportunity cost'?",
+    "options": ["The cost of a missed opportunity.","The value of the next best alternative forgone when making a decision.","The cost of capital.","The sunk cost of an investment."],
+    "answer": "The value of the next best alternative forgone when making a decision.",
+    "explanation": "Opportunity cost represents the potential benefits you miss out on when choosing one alternative over another; it's the value of the next best choice."
+},
+{
+    "question": "What is a 'hedge fund'?",
+    "options": ["A type of mutual fund that invests in government bonds.","A private investment fund that uses a variety of strategies, including leverage and short selling, to generate returns.","A bank that specializes in lending to small businesses.","An insurance company that specializes in hedging risk."],
+    "answer": "A private investment fund that uses a variety of strategies, including leverage and short selling, to generate returns.",
+    "explanation": "Hedge funds are typically open to accredited investors and employ more complex and aggressive strategies than traditional investment vehicles."
+},
+{
+    "question": "What is 'arbitrage'?",
+    "options": ["Buying and selling the same asset simultaneously in different markets to profit from a price discrepancy.","Making a risky investment with the hope of a high return.","Investing in a diversified portfolio of assets.","Selling an asset short."],
+    "answer": "Buying and selling the same asset simultaneously in different markets to profit from a price discrepancy.",
+    "explanation": "Arbitrage involves exploiting temporary price differences in different markets to generate risk-free profit by simultaneously buying in one market and selling in another."
+},
+{
+    "question": "What is the Gordon Growth Model used for?",
+    "options": ["Calculating the optimal capital structure of a firm.","Estimating the intrinsic value of a stock based on its future dividend payments, assuming constant growth.","Predicting interest rate movements.","Valuing fixed income securities."],
+    "answer": "Estimating the intrinsic value of a stock based on its future dividend payments, assuming constant growth.",
+    "explanation": "The Gordon Growth Model is a simplified valuation method that assumes a company's dividends will grow at a constant rate forever."
+},
+{
+    "question": "What is the 'law of one price'?",
+    "options": ["Identical assets should have the same price in all markets, after accounting for transaction costs and exchange rates.","The price of an asset is determined by supply and demand.","Assets with higher risk should have higher returns.","All assets should be priced fairly."],
+    "answer": "Identical assets should have the same price in all markets, after accounting for transaction costs and exchange rates.",
+    "explanation": "The law of one price states that if there are no arbitrage opportunities, identical assets should trade at the same price regardless of location."
+},
+{
+    "question": "What is the 'principal-agent problem'?",
+    "options": ["The problem of ensuring that a company's managers act in the best interests of its shareholders.","The problem of adverse selection in lending.","The problem of moral hazard in insurance.","The problem of coordinating activities in a large organization."],
+    "answer": "The problem of ensuring that a company's managers act in the best interests of its shareholders.",
+    "explanation": "The principal-agent problem arises when the interests of the principal (shareholders) and the agent (managers) are not perfectly aligned, potentially leading to conflicts of interest."
+},
+{
+    "question": "What is economic profit (also known as economic value added)?",
+    "options": ["A company's net income as reported on its income statement.","A measure of a company's accounting profit minus the cost of capital.","A measure of a company's revenue minus its expenses.","A measure of a company's market capitalization."],
+    "answer": "A measure of a company's accounting profit minus the cost of capital.",
+    "explanation": "Economic profit considers the opportunity cost of capital and represents the value created by a company above and beyond what investors require."
+},
+{
+    "question": "What is crowding out?",
+    "options": ["When increased government spending leads to a reduction in private investment.","When increased government spending leads to an increase in private investment.","When unemployment rates are very low.","When a large number of companies enter a market, reducing profitability."],
+    "answer": "When increased government spending leads to a reduction in private investment.",
+    "explanation": "Crowding out happens when government borrowing increases interest rates, which makes it more expensive for private firms to borrow and invest."
+},
+{
+    "question": "What is the Fisher Effect?",
+    "options": ["An economic theory created by Irving Fisher that describes the relationship between inflation and both real and nominal interest rates.","The tendency for interest rates to fall during a recession.","The tendency for stock prices to rise during periods of low inflation.","The effect of government spending on economic growth."],
+    "answer": "An economic theory created by Irving Fisher that describes the relationship between inflation and both real and nominal interest rates.",
+    "explanation": "The Fisher Effect states that the real interest rate equals the nominal interest rate minus the expected inflation rate."
+}
+]

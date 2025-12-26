@@ -1,0 +1,182 @@
+[
+{
+    "question": "What force pulls objects towards the Earth?",
+    "options": ["Magnetism","Friction","Gravity","Electricity"],
+    "answer": "Gravity",
+    "explanation": "Gravity is the force that attracts objects with mass towards each other, especially towards the Earth."
+},
+{
+    "question": "What is the name of the closest star to Earth?",
+    "options": ["Alpha Centauri","Sirius","The Moon","The Sun"],
+    "answer": "The Sun",
+    "explanation": "The Sun is the closest star to Earth and the center of our solar system."
+},
+{
+    "question": "What do plants need to perform photosynthesis?",
+    "options": ["Oxygen, Water, and Soil","Carbon Dioxide, Sunlight, and Water","Nitrogen, Soil, and Air","Oxygen, Soil, and Sunlight"],
+    "answer": "Carbon Dioxide, Sunlight, and Water",
+    "explanation": "Plants use carbon dioxide, sunlight, and water to perform photosynthesis, creating their own food."
+},
+{
+    "question": "Which of these is a mammal?",
+    "options": ["Snake","Eagle","Fish","Cat"],
+    "answer": "Cat",
+    "explanation": "Mammals are warm-blooded animals with fur or hair, and they nurse their young with milk. A cat fits this description."
+},
+{
+    "question": "What is the chemical symbol for water?",
+    "options": ["CO2","H2O","O2","NaCl"],
+    "answer": "H2O",
+    "explanation": "The chemical symbol for water is H2O, which means it consists of two hydrogen atoms and one oxygen atom."
+},
+{
+    "question": "What is the largest planet in our solar system?",
+    "options": ["Earth","Mars","Jupiter","Saturn"],
+    "answer": "Jupiter",
+    "explanation": "Jupiter is the largest planet in our solar system, known for its Great Red Spot."
+},
+{
+    "question": "What part of the body pumps blood?",
+    "options": ["Lungs","Brain","Stomach","Heart"],
+    "answer": "Heart",
+    "explanation": "The heart is the organ responsible for pumping blood throughout the body."
+},
+{
+    "question": "What gas do humans breathe in?",
+    "options": ["Carbon Dioxide","Nitrogen","Oxygen","Helium"],
+    "answer": "Oxygen",
+    "explanation": "Humans breathe in oxygen, which is essential for cellular respiration and energy production."
+},
+{
+    "question": "What is the process of water changing from liquid to gas called?",
+    "options": ["Condensation","Freezing","Evaporation","Melting"],
+    "answer": "Evaporation",
+    "explanation": "Evaporation is the process where a liquid turns into a gas."
+},
+{
+    "question": "What is the name for a baby frog?",
+    "options": ["Puppy","Calf","Tadpole","Kit"],
+    "answer": "Tadpole",
+    "explanation": "A baby frog is called a tadpole. Tadpoles live in water and breathe with gills."
+},
+{
+    "question": "Which of these is a type of energy?",
+    "options": ["Table","Rock","Light","Tree"],
+    "answer": "Light",
+    "explanation": "Light is a form of energy that allows us to see."
+},
+{
+    "question": "What is the name of the force that resists motion between two surfaces?",
+    "options": ["Gravity","Friction","Magnetism","Inertia"],
+    "answer": "Friction",
+    "explanation": "Friction is the force that opposes motion between two surfaces in contact."
+},
+{
+    "question": "What is the name for a group of stars that form a pattern?",
+    "options": ["Planet","Galaxy","Constellation","Asteroid"],
+    "answer": "Constellation",
+    "explanation": "A constellation is a group of stars that form a recognizable pattern when viewed from Earth."
+},
+{
+    "question": "What do you call a doctor that specializes in treating animals?",
+    "options": ["Dentist","Veterinarian","Pharmacist","Optometrist"],
+    "answer": "Veterinarian",
+    "explanation": "A veterinarian is a doctor who specializes in the medical care and treatment of animals."
+},
+{
+    "question": "What is the Earth's natural satellite?",
+    "options": ["The Sun","Mars","The Moon","Venus"],
+    "answer": "The Moon",
+    "explanation": "The Moon is Earth's natural satellite, orbiting our planet."
+},
+{
+    "question": "Which sense uses the nose?",
+    "options": ["Sight","Touch","Hearing","Smell"],
+    "answer": "Smell",
+    "explanation": "The nose is used for the sense of smell, detecting odors in the air."
+},
+{
+    "question": "What is the name of the building where scientists do experiments?",
+    "options": ["Library","Gymnasium","Laboratory","Restaurant"],
+    "answer": "Laboratory",
+    "explanation": "A laboratory is a place equipped for scientific experiments and research."
+},
+{
+    "question": "What is the solid form of water called?",
+    "options": ["Steam","Ice","Rain","Fog"],
+    "answer": "Ice",
+    "explanation": "Ice is the solid state of water, formed when water freezes."
+},
+{
+    "question": "What is the name of the outer layer of the Earth?",
+    "options": ["Mantle","Core","Crust","Atmosphere"],
+    "answer": "Crust",
+    "explanation": "The crust is the outermost solid layer of the Earth."
+},
+{
+    "question": "What is the process of an insect changing form called?",
+    "options": ["Evolution","Germination","Metamorphosis","Migration"],
+    "answer": "Metamorphosis",
+    "explanation": "Metamorphosis is the process of transformation an insect undergoes from its larval stage to its adult stage."
+},
+{
+    "question": "What is the name of the instrument used to see very small objects?",
+    "options": ["Telescope","Microscope","Binoculars","Magnifying Glass"],
+    "answer": "Microscope",
+    "explanation": "A microscope is used to view small objects that are not visible with the naked eye."
+},
+{
+    "question": "What color does litmus paper turn in an acid?",
+    "options": ["Blue","Green","Yellow","Red"],
+    "answer": "Red",
+    "explanation": "Litmus paper turns red in the presence of an acid."
+},
+{
+    "question": "What type of cloud is low and grey and often brings rain?",
+    "options": ["Cirrus","Cumulus","Stratus","Nimbus"],
+    "answer": "Stratus",
+    "explanation": "Stratus clouds are low-lying, grey, and sheet-like, often associated with drizzle or light rain."
+},
+{
+    "question": "What is the study of living things called?",
+    "options": ["Geology","Biology","Chemistry","Physics"],
+    "answer": "Biology",
+    "explanation": "Biology is the scientific study of life and living organisms."
+},
+{
+    "question": "What is the name of the scale used to measure the magnitude of an earthquake?",
+    "options": ["Celsius Scale","Richter Scale","Fahrenheit Scale","Kelvin Scale"],
+    "answer": "Richter Scale",
+    "explanation": "The Richter scale is used to measure the magnitude of an earthquake based on the amplitude of seismic waves."
+},
+{
+    "question": "Which of these is a reptile?",
+    "options": ["Frog","Salamander","Lizard","Newt"],
+    "answer": "Lizard",
+    "explanation": "A lizard is a reptile, characterized by its scaly skin, cold-blooded nature and laying eggs."
+},
+{
+    "question": "What is the force that opposes the motion of objects through air?",
+    "options": ["Gravity","Air Resistance","Friction","Magnetism"],
+    "answer": "Air Resistance",
+    "explanation": "Air resistance is the force that opposes the motion of objects as they travel through the air."
+},
+{
+    "question": "What is the unit of measurement for temperature?",
+    "options": ["Kilogram","Liter","Meter","Celsius"],
+    "answer": "Celsius",
+    "explanation": "Celsius is a common unit of measurement for temperature."
+},
+{
+    "question": "What is the name for the tiny particles that make up all matter?",
+    "options": ["Cells","Atoms","Molecules","Organisms"],
+    "answer": "Atoms",
+    "explanation": "Atoms are the basic building blocks of matter."
+},
+{
+    "question": "What is the process called when a plant grows from a seed?",
+    "options": ["Respiration","Germination","Transpiration","Pollination"],
+    "answer": "Germination",
+    "explanation": "Germination is the process by which a plant grows from a seed or spore."
+}
+]

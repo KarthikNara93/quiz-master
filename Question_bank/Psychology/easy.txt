@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the scientific study of the mind and behavior called?",
+    "options": ["Biology","Psychology","Sociology","Chemistry"],
+    "answer": "Psychology",
+    "explanation": "Psychology is the scientific study of the mind and behavior."
+},
+{
+    "question": "Which of the following is a basic human emotion?",
+    "options": ["Boredom","Confusion","Happiness","Frustration"],
+    "answer": "Happiness",
+    "explanation": "Happiness is considered one of the basic human emotions."
+},
+{
+    "question": "What is the process of learning called?",
+    "options": ["Cognition","Development","Education","Acquisition"],
+    "answer": "Learning",
+    "explanation": "Learning is the process of acquiring new knowledge, skills, or behaviors."
+},
+{
+    "question": "What does 'extroverted' mean?",
+    "options": ["Shy and withdrawn","Outgoing and sociable","Anxious and fearful","Quiet and reserved"],
+    "answer": "Outgoing and sociable",
+    "explanation": "Extroverted individuals are typically outgoing, sociable, and enjoy being around others."
+},
+{
+    "question": "Which sense is most often associated with memory?",
+    "options": ["Taste","Touch","Sight","Smell"],
+    "answer": "Smell",
+    "explanation": "Smell is often strongly linked to memory due to the olfactory bulb's proximity to the amygdala and hippocampus."
+},
+{
+    "question": "What is the term for a persistent feeling of sadness?",
+    "options": ["Euphoria","Depression","Anxiety","Stress"],
+    "answer": "Depression",
+    "explanation": "Depression is a mood disorder characterized by persistent sadness and loss of interest."
+},
+{
+    "question": "What is the 'nature versus nurture' debate about?",
+    "options": ["Genetics vs. Environment","Physics vs. Chemistry","Art vs. Science","Good vs. Evil"],
+    "answer": "Genetics vs. Environment",
+    "explanation": "The 'nature versus nurture' debate concerns the relative importance of genetic inheritance (nature) and environmental factors (nurture) in influencing human development."
+},
+{
+    "question": "What is a phobia?",
+    "options": ["A strong dislike","An irrational fear","A rational concern","A passing fad"],
+    "answer": "An irrational fear",
+    "explanation": "A phobia is a persistent and excessive fear of an object or situation."
+},
+{
+    "question": "What is the part of the brain associated with memory?",
+    "options": ["Cerebellum","Hippocampus","Amygdala","Brain Stem"],
+    "answer": "Hippocampus",
+    "explanation": "The hippocampus plays a crucial role in forming new memories."
+},
+{
+    "question": "What is 'Cognitive' related to?",
+    "options": ["Emotions","Thinking","Movement","Sensation"],
+    "answer": "Thinking",
+    "explanation": "Cognitive processes are related to thinking, understanding, learning, and remembering."
+},
+{
+    "question": "What is the main focus of social psychology?",
+    "options": ["Individual thoughts","Group behavior","Chemical reactions","Animal behavior"],
+    "answer": "Group behavior",
+    "explanation": "Social psychology studies how individuals' thoughts, feelings, and behaviors are influenced by the presence of others."
+},
+{
+    "question": "What is the definition of 'stress'?",
+    "options": ["A feeling of joy","A feeling of excitement","A feeling of pressure or tension","A feeling of relaxation"],
+    "answer": "A feeling of pressure or tension",
+    "explanation": "Stress is a feeling of emotional or physical tension."
+},
+{
+    "question": "Which sense are taste buds associated with?",
+    "options": ["Hearing","Sight","Taste","Smell"],
+    "answer": "Taste",
+    "explanation": "Taste buds are the sensory receptors for taste."
+},
+{
+    "question": "What does IQ stand for?",
+    "options": ["Interest Quotient","Imagination Quotient","Intelligence Quotient","Information Quotient"],
+    "answer": "Intelligence Quotient",
+    "explanation": "IQ stands for Intelligence Quotient, a score derived from standardized tests designed to assess human intelligence."
+},
+{
+    "question": "What is 'classical conditioning'?",
+    "options": ["Learning through observation","Learning through association","Learning through punishment","Learning through reasoning"],
+    "answer": "Learning through association",
+    "explanation": "Classical conditioning is a type of learning in which a neutral stimulus becomes associated with a meaningful stimulus and elicits a similar response."
+},
+{
+    "question": "What is empathy?",
+    "options": ["Feeling sorry for someone","Understanding someone's feelings","Ignoring someone's feelings","Judging someone's feelings"],
+    "answer": "Understanding someone's feelings",
+    "explanation": "Empathy is the ability to understand and share the feelings of another."
+},
+{
+    "question": "What is sleepwalking also known as?",
+    "options": ["Insomnia","Narcolepsy","Somnambulism","Sleep apnea"],
+    "answer": "Somnambulism",
+    "explanation": "Sleepwalking is also known as somnambulism."
+},
+{
+    "question": "What is motivation?",
+    "options": ["A feeling of tiredness","A reason for acting a certain way","A physical illness","A type of food"],
+    "answer": "A reason for acting a certain way",
+    "explanation": "Motivation is the driving force that initiates and directs behavior."
+},
+{
+    "question": "What does 'unconscious' refer to in psychology?",
+    "options": ["Being aware of everything","Being completely awake","Mental processes we are not aware of","Physical activity"],
+    "answer": "Mental processes we are not aware of",
+    "explanation": "The unconscious refers to the part of the mind that contains thoughts and feelings we are not aware of."
+},
+{
+    "question": "What is the study of changes that occur over a lifespan?",
+    "options": ["Social Psychology","Developmental Psychology","Clinical Psychology","Cognitive Psychology"],
+    "answer": "Developmental Psychology",
+    "explanation": "Developmental psychology is the scientific study of how and why human beings change over the course of their life."
+},
+{
+    "question": "What is the role of a therapist?",
+    "options": ["To prescribe medication","To diagnose physical illness","To provide guidance and support","To perform surgery"],
+    "answer": "To provide guidance and support",
+    "explanation": "Therapists provide guidance and support to individuals struggling with mental health issues."
+},
+{
+    "question": "What is the definition of 'anxiety'?",
+    "options": ["A feeling of calmness","A feeling of worry or nervousness","A feeling of happiness","A feeling of boredom"],
+    "answer": "A feeling of worry or nervousness",
+    "explanation": "Anxiety is a feeling of worry, nervousness, or unease, typically about an imminent event or something with an uncertain outcome."
+},
+{
+    "question": "What is 'self-esteem'?",
+    "options": ["How much money you have","How others perceive you","How you feel about yourself","Your level of education"],
+    "answer": "How you feel about yourself",
+    "explanation": "Self-esteem is a feeling of having respect for yourself and your abilities."
+},
+{
+    "question": "Which of the following is a sleep disorder?",
+    "options": ["Euphoria","Insomnia","Optimism","Gratitude"],
+    "answer": "Insomnia",
+    "explanation": "Insomnia is a sleep disorder characterized by difficulty falling or staying asleep."
+},
+{
+    "question": "What is personality?",
+    "options": ["A person's physical appearance","A person's thoughts, feelings, and behaviors","A person's job title","A person's social status"],
+    "answer": "A person's thoughts, feelings, and behaviors",
+    "explanation": "Personality refers to the enduring patterns of thoughts, feelings, and behaviors that make a person unique."
+},
+{
+    "question": "What is the scientific study of the nervous system?",
+    "options": ["Cardiology","Neurology","Pulmonology","Endocrinology"],
+    "answer": "Neurology",
+    "explanation": "Neurology is the branch of medicine dealing with the nervous system and its disorders."
+},
+{
+    "question": "What is a 'stereotype'?",
+    "options": ["A scientific fact","A generalized belief about a group of people","A type of musical instrument","A rare disease"],
+    "answer": "A generalized belief about a group of people",
+    "explanation": "A stereotype is a widely held but fixed and oversimplified image or idea of a particular type of person or thing."
+},
+{
+    "question": "What is the meaning of 'altruism'?",
+    "options": ["Selfishness","Selflessness","Laziness","Greed"],
+    "answer": "Selflessness",
+    "explanation": "Altruism is the principle or practice of unselfish concern for or devotion to the welfare of others."
+},
+{
+    "question": "What is another term for short-term memory?",
+    "options": ["Sensory Memory","Working Memory","Long-term Memory","Procedural Memory"],
+    "answer": "Working Memory",
+    "explanation": "Short-term memory is also known as working memory, where information is temporarily held and manipulated."
+},
+{
+    "question": "What is the purpose of defense mechanisms?",
+    "options": ["To resolve conflicts","To reduce anxiety","To increase happiness","To enhance creativity"],
+    "answer": "To reduce anxiety",
+    "explanation": "Defense mechanisms are psychological strategies used to cope with anxiety and maintain self-esteem."
+}
+]

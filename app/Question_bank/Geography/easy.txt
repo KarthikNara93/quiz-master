@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the capital of France?",
+    "options": ["London","Paris","Rome","Berlin"],
+    "answer": "Paris",
+    "explanation": "Paris is the capital and largest city of France."
+},
+{
+    "question": "Which continent is the Sahara Desert located in?",
+    "options": ["Asia","Africa","South America","Australia"],
+    "answer": "Africa",
+    "explanation": "The Sahara Desert is the largest hot desert in the world and is located in Africa."
+},
+{
+    "question": "What is the name of the world's largest ocean?",
+    "options": ["Atlantic Ocean","Indian Ocean","Arctic Ocean","Pacific Ocean"],
+    "answer": "Pacific Ocean",
+    "explanation": "The Pacific Ocean is the largest and deepest of Earth's oceanic divisions."
+},
+{
+    "question": "Which country is known as the 'Land of the Rising Sun'?",
+    "options": ["China","South Korea","Japan","Vietnam"],
+    "answer": "Japan",
+    "explanation": "Japan is known as the 'Land of the Rising Sun' due to its easterly location relative to China."
+},
+{
+    "question": "What is the capital of Australia?",
+    "options": ["Sydney","Melbourne","Canberra","Perth"],
+    "answer": "Canberra",
+    "explanation": "Canberra is the capital city of Australia."
+},
+{
+    "question": "Which river is the longest in the world?",
+    "options": ["Amazon River","Nile River","Mississippi River","Yangtze River"],
+    "answer": "Nile River",
+    "explanation": "The Nile River is traditionally considered the longest river in the world."
+},
+{
+    "question": "What is the highest mountain in the world?",
+    "options": ["K2","Mount Everest","Kangchenjunga","Lhotse"],
+    "answer": "Mount Everest",
+    "explanation": "Mount Everest is the world's highest mountain above sea level."
+},
+{
+    "question": "Which country is home to the Eiffel Tower?",
+    "options": ["Italy","Spain","France","Germany"],
+    "answer": "France",
+    "explanation": "The Eiffel Tower is located in Paris, France."
+},
+{
+    "question": "What is the capital of Canada?",
+    "options": ["Toronto","Vancouver","Montreal","Ottawa"],
+    "answer": "Ottawa",
+    "explanation": "Ottawa is the capital city of Canada."
+},
+{
+    "question": "Which continent is known as the 'White Continent'?",
+    "options": ["Arctic","Antarctica","Europe","Asia"],
+    "answer": "Antarctica",
+    "explanation": "Antarctica is often called the 'White Continent' because it is almost entirely covered in ice."
+},
+{
+    "question": "What is the capital of Italy?",
+    "options": ["Venice","Milan","Rome","Florence"],
+    "answer": "Rome",
+    "explanation": "Rome is the capital city of Italy."
+},
+{
+    "question": "Which desert is located in southern Africa?",
+    "options": ["Sahara Desert","Gobi Desert","Kalahari Desert","Arabian Desert"],
+    "answer": "Kalahari Desert",
+    "explanation": "The Kalahari Desert is a large semi-arid sandy savanna in southern Africa."
+},
+{
+    "question": "What is the capital of Spain?",
+    "options": ["Barcelona","Valencia","Madrid","Seville"],
+    "answer": "Madrid",
+    "explanation": "Madrid is the capital city of Spain."
+},
+{
+    "question": "Which country is known for its kangaroos?",
+    "options": ["New Zealand","Australia","South Africa","Argentina"],
+    "answer": "Australia",
+    "explanation": "Australia is well-known for its kangaroo population."
+},
+{
+    "question": "What is the capital of Brazil?",
+    "options": ["Rio de Janeiro","Sao Paulo","Brasilia","Buenos Aires"],
+    "answer": "Brasilia",
+    "explanation": "Brasilia is the capital city of Brazil."
+},
+{
+    "question": "Which sea is located between Europe and Africa?",
+    "options": ["Red Sea","Black Sea","Mediterranean Sea","Caspian Sea"],
+    "answer": "Mediterranean Sea",
+    "explanation": "The Mediterranean Sea is located between Europe and Africa."
+},
+{
+    "question": "What is the capital of Germany?",
+    "options": ["Munich","Hamburg","Berlin","Frankfurt"],
+    "answer": "Berlin",
+    "explanation": "Berlin is the capital city of Germany."
+},
+{
+    "question": "Which mountain range separates Europe and Asia?",
+    "options": ["Alps","Pyrenees","Ural Mountains","Himalayas"],
+    "answer": "Ural Mountains",
+    "explanation": "The Ural Mountains are considered the traditional boundary between Europe and Asia."
+},
+{
+    "question": "What is the capital of India?",
+    "options": ["Mumbai","Kolkata","Chennai","New Delhi"],
+    "answer": "New Delhi",
+    "explanation": "New Delhi is the capital city of India."
+},
+{
+    "question": "Which country is home to the Great Barrier Reef?",
+    "options": ["Philippines","Indonesia","Australia","Malaysia"],
+    "answer": "Australia",
+    "explanation": "The Great Barrier Reef is located off the coast of Queensland, Australia."
+},
+{
+    "question": "What is the capital of China?",
+    "options": ["Shanghai","Hong Kong","Beijing","Tianjin"],
+    "answer": "Beijing",
+    "explanation": "Beijing is the capital city of China."
+},
+{
+    "question": "Which country is known as the 'Emerald Isle'?",
+    "options": ["Scotland","Wales","Ireland","England"],
+    "answer": "Ireland",
+    "explanation": "Ireland is often called the 'Emerald Isle' due to its lush green landscape."
+},
+{
+    "question": "What is the capital of Russia?",
+    "options": ["Saint Petersburg","Kiev","Moscow","Minsk"],
+    "answer": "Moscow",
+    "explanation": "Moscow is the capital city of Russia."
+},
+{
+    "question": "Which U.S. state is known as the 'Sunshine State'?",
+    "options": ["California","Arizona","Florida","Texas"],
+    "answer": "Florida",
+    "explanation": "Florida is known as the 'Sunshine State' due to its warm climate and sunny weather."
+},
+{
+    "question": "What is the capital of Argentina?",
+    "options": ["Santiago","Montevideo","Buenos Aires","Lima"],
+    "answer": "Buenos Aires",
+    "explanation": "Buenos Aires is the capital city of Argentina."
+},
+{
+    "question": "Which major river runs through Egypt?",
+    "options": ["Tigris","Euphrates","Nile","Ganges"],
+    "answer": "Nile",
+    "explanation": "The Nile River is vital for agriculture and life in Egypt."
+},
+{
+    "question": "What is the capital of South Africa?",
+    "options": ["Johannesburg","Durban","Cape Town","Pretoria"],
+    "answer": "Pretoria",
+    "explanation": "Pretoria is the administrative capital of South Africa."
+},
+{
+    "question": "Which city is known as the 'Big Apple'?",
+    "options": ["Los Angeles","Chicago","New York City","Miami"],
+    "answer": "New York City",
+    "explanation": "New York City is widely known as the 'Big Apple'."
+},
+{
+    "question": "What is the capital of South Korea?",
+    "options": ["Busan","Incheon","Seoul","Daegu"],
+    "answer": "Seoul",
+    "explanation": "Seoul is the capital city of South Korea."
+},
+{
+    "question": "Which famous landmark is located in Egypt?",
+    "options": ["Colosseum","Great Wall of China","Machu Picchu","Pyramids of Giza"],
+    "answer": "Pyramids of Giza",
+    "explanation": "The Pyramids of Giza are ancient structures located in Egypt."
+}
+]

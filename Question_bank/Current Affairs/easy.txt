@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which country hosted the 2024 Summer Olympics?",
+    "options": ["Tokyo","Paris","London","Rio de Janeiro"],
+    "answer": "Paris",
+    "explanation": "The 2024 Summer Olympics were held in Paris, France."
+},
+{
+    "question": "Who is the current President of the United States?",
+    "options": ["Donald Trump","Joe Biden","Barack Obama","George W. Bush"],
+    "answer": "Joe Biden",
+    "explanation": "Joe Biden is the current President of the United States."
+},
+{
+    "question": "Which country is currently at war with Ukraine?",
+    "options": ["USA","Russia","China","Germany"],
+    "answer": "Russia",
+    "explanation": "Russia launched a full-scale invasion of Ukraine in 2022, and the conflict continues."
+},
+{
+    "question": "What is the name of the current Secretary-General of the United Nations?",
+    "options": ["Ban Ki-moon","Kofi Annan","António Guterres","Boutros Boutros-Ghali"],
+    "answer": "António Guterres",
+    "explanation": "António Guterres is the current Secretary-General of the United Nations."
+},
+{
+    "question": "Which country recently experienced a major earthquake in 2023?",
+    "options": ["Mexico","Japan","Turkey","Canada"],
+    "answer": "Turkey",
+    "explanation": "Turkey experienced a major earthquake in February 2023, along with Syria."
+},
+{
+    "question": "Which company recently bought Twitter?",
+    "options": ["Bill Gates","Jeff Bezos","Elon Musk","Mark Zuckerberg"],
+    "answer": "Elon Musk",
+    "explanation": "Elon Musk bought Twitter in late 2022."
+},
+{
+    "question": "What is the name of the current Prime Minister of the United Kingdom?",
+    "options": ["Boris Johnson","Rishi Sunak","Liz Truss","Tony Blair"],
+    "answer": "Rishi Sunak",
+    "explanation": "Rishi Sunak is the current Prime Minister of the United Kingdom."
+},
+{
+    "question": "In what city was the 2023 Super Bowl held?",
+    "options": ["Los Angeles","Phoenix","Miami","New Orleans"],
+    "answer": "Phoenix",
+    "explanation": "Super Bowl LVII was held in Glendale, Arizona, which is part of the Phoenix metropolitan area."
+},
+{
+    "question": "Which country hosted the FIFA World Cup in 2022?",
+    "options": ["Brazil","Germany","Qatar","Russia"],
+    "answer": "Qatar",
+    "explanation": "Qatar hosted the FIFA World Cup in 2022."
+},
+{
+    "question": "Which Scandinavian country recently joined NATO?",
+    "options": ["Norway","Sweden","Denmark","Finland"],
+    "answer": "Finland",
+    "explanation": "Finland officially joined NATO in April 2023."
+},
+{
+    "question": "What is the name of the currency used by most countries in the European Union?",
+    "options": ["Dollar","Pound","Euro","Franc"],
+    "answer": "Euro",
+    "explanation": "The Euro is the currency used by the majority of countries in the European Union."
+},
+{
+    "question": "Which social media platform is known for its short-form videos?",
+    "options": ["Facebook","Instagram","TikTok","X"],
+    "answer": "TikTok",
+    "explanation": "TikTok is known for its short-form video content."
+},
+{
+    "question": "Which tech company launched the Vision Pro in 2023?",
+    "options": ["Microsoft","Google","Apple","Samsung"],
+    "answer": "Apple",
+    "explanation": "Apple launched the Vision Pro in 2023."
+},
+{
+    "question": "Which of these countries is NOT a member of the G7?",
+    "options": ["Canada","Italy","Russia","Japan"],
+    "answer": "Russia",
+    "explanation": "Russia was previously a member of the G8, but was excluded."
+},
+{
+    "question": "What is the name of the current conflict taking place in Sudan?",
+    "options": ["Ethiopian Civil War","Rwandan Civil War","Sudanese Conflict","Somali Civil War"],
+    "answer": "Sudanese Conflict",
+    "explanation": "A violent conflict erupted in Sudan in April 2023 between the Sudanese Armed Forces and the Rapid Support Forces."
+},
+{
+    "question": "Which city hosted the 2023 Eurovision Song Contest?",
+    "options": ["Rome","Liverpool","Paris","Berlin"],
+    "answer": "Liverpool",
+    "explanation": "Liverpool, United Kingdom, hosted the 2023 Eurovision Song Contest."
+},
+{
+    "question": "What is the name of the Chinese app that has been the subject of data privacy concerns?",
+    "options": ["WeChat","Baidu","TikTok","AliPay"],
+    "answer": "TikTok",
+    "explanation": "TikTok has faced scrutiny over data privacy concerns."
+},
+{
+    "question": "What is the name of the current Pope of the Catholic Church?",
+    "options": ["Pope John Paul II","Pope Benedict XVI","Pope Francis","Pope Pius XII"],
+    "answer": "Pope Francis",
+    "explanation": "Pope Francis is the current Pope of the Catholic Church."
+},
+{
+    "question": "Which country recently changed its name to Türkiye?",
+    "options": ["Greece","Cyprus","Turkey","Egypt"],
+    "answer": "Turkey",
+    "explanation": "Turkey officially changed its name to Türkiye."
+},
+{
+    "question": "Which organization declared COVID-19 a pandemic?",
+    "options": ["Red Cross","UNICEF","World Health Organization","Doctors Without Borders"],
+    "answer": "World Health Organization",
+    "explanation": "The World Health Organization (WHO) declared COVID-19 a pandemic."
+},
+{
+    "question": "Who is the CEO of Tesla?",
+    "options": ["Bill Gates","Jeff Bezos","Elon Musk","Tim Cook"],
+    "answer": "Elon Musk",
+    "explanation": "Elon Musk is the CEO of Tesla."
+},
+{
+    "question": "What is the name of the Indian Space Agency?",
+    "options": ["NASA","ESA","ISRO","Roscosmos"],
+    "answer": "ISRO",
+    "explanation": "ISRO stands for the Indian Space Research Organisation."
+},
+{
+    "question": "Which country is the current chair of ASEAN?",
+    "options": ["Singapore","Indonesia","Malaysia","Thailand"],
+    "answer": "Indonesia",
+    "explanation": "Indonesia assumed the chair of ASEAN in 2023."
+},
+{
+    "question": "What is the name of the new currency introduced by Zimbabwe?",
+    "options": ["Rand","Dollar","ZiG","Pula"],
+    "answer": "ZiG",
+    "explanation": "Zimbabwe introduced a new currency called Zimbabwe Gold (ZiG)."
+},
+{
+    "question": "Which country is experiencing a severe water crisis in Cape Town?",
+    "options": ["Egypt","South Africa","Kenya","Nigeria"],
+    "answer": "South Africa",
+    "explanation": "Cape Town, South Africa has experienced serious water shortages."
+},
+{
+    "question": "Who is the current president of France?",
+    "options": ["Nicolas Sarkozy","François Hollande","Emmanuel Macron","Jacques Chirac"],
+    "answer": "Emmanuel Macron",
+    "explanation": "Emmanuel Macron is the current President of France."
+},
+{
+    "question": "What is the name of the world's largest trading bloc?",
+    "options": ["NAFTA","EU","ASEAN","RCEP"],
+    "answer": "RCEP",
+    "explanation": "RCEP is the Regional Comprehensive Economic Partnership."
+},
+{
+    "question": "Which city held the G20 summit in 2023?",
+    "options": ["New Delhi","Beijing","Rome","Washington D.C."],
+    "answer": "New Delhi",
+    "explanation": "New Delhi, India hosted the G20 summit in 2023."
+},
+{
+    "question": "What is the name of the largest dam collapse in Ukraine?",
+    "options": ["Kakhovka Dam","Kyiv Dam","DniproHES","Kaniv Dam"],
+    "answer": "Kakhovka Dam",
+    "explanation": "The Kakhovka Dam in Ukraine collapsed in June 2023."
+},
+{
+    "question": "What is the name of the US debt ceiling crisis bill?",
+    "options": ["Inflation Reduction Act","Fiscal Responsibility Act","American Rescue Plan","Build Back Better Plan"],
+    "answer": "Fiscal Responsibility Act",
+    "explanation": "The Fiscal Responsibility Act addresses the US debt ceiling."
+}
+]

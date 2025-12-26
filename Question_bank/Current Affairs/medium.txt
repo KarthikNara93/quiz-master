@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which country recently hosted the G7 summit in 2024?",
+    "options": ["Italy","Canada","Japan","United States"],
+    "answer": "Italy",
+    "explanation": "Italy hosted the 50th G7 summit in Apulia in June 2024."
+},
+{
+    "question": "What is the name of the recent peace plan proposed by Russia for the Russia-Ukraine war?",
+    "options": ["Minsk III","Istanbul Accord","Geneva Initiative","None of the above"],
+    "answer": "None of the above",
+    "explanation": "There's no widely accepted or officially named 'peace plan' as of late 2024 proposed by Russia that has gained traction with the international community."
+},
+{
+    "question": "Which country is slated to host the 2030 FIFA World Cup final?",
+    "options": ["Spain","Portugal","Morocco","Argentina"],
+    "answer": "Spain",
+    "explanation": "Spain is one of the host countries for the 2030 FIFA World Cup with the final match set to be held there."
+},
+{
+    "question": "Who is the current Secretary-General of the United Nations?",
+    "options": ["António Guterres","Ban Ki-moon","Kofi Annan","Boutros Boutros-Ghali"],
+    "answer": "António Guterres",
+    "explanation": "António Guterres is the current Secretary-General of the United Nations, having been appointed in 2017."
+},
+{
+    "question": "Which country recently declared a state of emergency due to widespread gang violence?",
+    "options": ["Haiti","El Salvador","Guatemala","Honduras"],
+    "answer": "Haiti",
+    "explanation": "Haiti has been experiencing severe gang violence leading to a state of emergency."
+},
+{
+    "question": "What is the primary focus of the BRICS alliance?",
+    "options": ["Military cooperation","Economic cooperation","Cultural exchange","Space exploration"],
+    "answer": "Economic cooperation",
+    "explanation": "The BRICS alliance primarily focuses on economic cooperation between its member states (Brazil, Russia, India, China, and South Africa)."
+},
+{
+    "question": "Which company is leading the Neuralink project?",
+    "options": ["Tesla","SpaceX","Google","None of the above"],
+    "answer": "None of the above",
+    "explanation": "Neuralink is owned by Elon Musk but operates independently from Tesla and SpaceX."
+},
+{
+    "question": "Which nation recently held elections which were considered crucial by international observers, with implications for democracy in the region?",
+    "options": ["Nigeria","Egypt","Venezuela","Indonesia"],
+    "answer": "Indonesia",
+    "explanation": "Indonesia held the largest single-day election in the world in February 2024, which was closely watched by international observers."
+},
+{
+    "question": "Which international agreement is focused on reducing greenhouse gas emissions?",
+    "options": ["Kyoto Protocol","Paris Agreement","Montreal Protocol","Vienna Convention"],
+    "answer": "Paris Agreement",
+    "explanation": "The Paris Agreement is an international agreement focused on reducing greenhouse gas emissions to limit global warming."
+},
+{
+    "question": "Which country recently experienced a major earthquake and tsunami?",
+    "options": ["Japan","Indonesia","Philippines","Chile"],
+    "answer": "Japan",
+    "explanation": "Japan experienced a significant earthquake and tsunami on January 1, 2024, particularly affecting the Noto Peninsula."
+},
+{
+    "question": "Who is the current President of the European Central Bank?",
+    "options": ["Christine Lagarde","Mario Draghi","Jean-Claude Trichet","Wim Duisenberg"],
+    "answer": "Christine Lagarde",
+    "explanation": "Christine Lagarde is the current President of the European Central Bank."
+},
+{
+    "question": "Which country recently launched a successful mission to the moon?",
+    "options": ["India","China","United States","Russia"],
+    "answer": "India",
+    "explanation": "India successfully landed the Chandrayaan-3 mission on the moon in August 2023."
+},
+{
+    "question": "What is the name of the artificial intelligence model developed by OpenAI?",
+    "options": ["Bard","GPT-4","LaMDA","BERT"],
+    "answer": "GPT-4",
+    "explanation": "GPT-4 is a large language model developed by OpenAI."
+},
+{
+    "question": "Which international organization is primarily responsible for maintaining international peace and security?",
+    "options": ["United Nations","World Bank","International Monetary Fund","World Trade Organization"],
+    "answer": "United Nations",
+    "explanation": "The United Nations is primarily responsible for maintaining international peace and security."
+},
+{
+    "question": "Which country recently announced its withdrawal from the Open Skies Treaty?",
+    "options": ["Russia","United States","China","United Kingdom"],
+    "answer": "Russia",
+    "explanation": "Russia officially withdrew from the Open Skies Treaty in 2021."
+},
+{
+    "question": "What is the name of the military alliance between North American and European countries?",
+    "options": ["NATO","SEATO","Warsaw Pact","CENTO"],
+    "answer": "NATO",
+    "explanation": "NATO (North Atlantic Treaty Organization) is a military alliance between North American and European countries."
+},
+{
+    "question": "Which country recently passed a controversial national security law sparking international concern?",
+    "options": ["China (Hong Kong)","Singapore","South Korea","Taiwan"],
+    "answer": "China (Hong Kong)",
+    "explanation": "China's imposition of the National Security Law in Hong Kong has sparked international concern."
+},
+{
+    "question": "What is the name of the currency used by the European Union?",
+    "options": ["Euro","Pound","Dollar","Franc"],
+    "answer": "Euro",
+    "explanation": "The Euro is the currency used by the majority of the European Union member states."
+},
+{
+    "question": "Which city hosted the 2024 Summer Olympics?",
+    "options": ["Paris","Tokyo","Los Angeles","Rio de Janeiro"],
+    "answer": "Paris",
+    "explanation": "Paris hosted the 2024 Summer Olympics."
+},
+{
+    "question": "Which country is a major producer of lithium, a key component in batteries?",
+    "options": ["Australia","Saudi Arabia","Russia","Canada"],
+    "answer": "Australia",
+    "explanation": "Australia is one of the largest producers of lithium in the world."
+},
+{
+    "question": "Which South American country recently elected its first leftist president?",
+    "options": ["Colombia","Brazil","Chile","Argentina"],
+    "answer": "Colombia",
+    "explanation": "Gustavo Petro became Colombia's first leftist president after winning the election in 2022."
+},
+{
+    "question": "Which African country recently underwent a military coup?",
+    "options": ["Niger","Ethiopia","Kenya","Nigeria"],
+    "answer": "Niger",
+    "explanation": "Niger experienced a military coup in July 2023."
+},
+{
+    "question": "What is the name of the international body that arbitrates trade disputes?",
+    "options": ["World Trade Organization","International Monetary Fund","World Bank","United Nations"],
+    "answer": "World Trade Organization",
+    "explanation": "The World Trade Organization (WTO) arbitrates trade disputes between countries."
+},
+{
+    "question": "Which country is currently holding the COP presidency?",
+    "options": ["Azerbaijan","United Arab Emirates","Egypt","United Kingdom"],
+    "answer": "Azerbaijan",
+    "explanation": "Azerbaijan holds the COP29 presidency, with the conference scheduled to take place in Baku."
+},
+{
+    "question": "Which European country recently held a referendum on constitutional amendments?",
+    "options": ["Russia","Switzerland","France","Germany"],
+    "answer": "Russia",
+    "explanation": "Russia held a referendum on constitutional amendments in 2020."
+},
+{
+    "question": "Which tech company recently faced antitrust scrutiny over its app store policies?",
+    "options": ["Apple","Google","Amazon","Microsoft"],
+    "answer": "Apple",
+    "explanation": "Apple has faced antitrust scrutiny over its app store policies in various countries."
+},
+{
+    "question": "Which global health organization is leading the fight against COVID-19?",
+    "options": ["World Health Organization","Centers for Disease Control and Prevention","Doctors Without Borders","Red Cross"],
+    "answer": "World Health Organization",
+    "explanation": "The World Health Organization (WHO) is leading the global fight against COVID-19."
+},
+{
+    "question": "What is the name of the agreement that aims to replace NAFTA?",
+    "options": ["USMCA","TPP","CAFTA","EU-Canada Comprehensive Economic and Trade Agreement"],
+    "answer": "USMCA",
+    "explanation": "The USMCA (United States-Mexico-Canada Agreement) replaced NAFTA."
+},
+{
+    "question": "Which country recently held a major climate summit?",
+    "options": ["United Arab Emirates","Scotland","Egypt","Germany"],
+    "answer": "United Arab Emirates",
+    "explanation": "The United Arab Emirates hosted COP28 in Dubai in late 2023."
+},
+{
+    "question": "Which organization awards the Nobel Peace Prize?",
+    "options": ["Norwegian Nobel Committee","Swedish Academy","Royal Swedish Academy of Sciences","Nobel Foundation"],
+    "answer": "Norwegian Nobel Committee",
+    "explanation": "The Nobel Peace Prize is awarded by the Norwegian Nobel Committee."
+}
+]

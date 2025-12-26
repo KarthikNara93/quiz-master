@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the main role of the President of the United States?",
+    "options": ["To create laws","To interpret laws","To enforce laws","To judge laws"],
+    "answer": "To enforce laws",
+    "explanation": "The President is the head of the Executive Branch and is responsible for enforcing the laws of the nation."
+},
+{
+    "question": "What is the name of the legislative branch in the United States government?",
+    "options": ["Congress","Parliament","Senate","Judiciary"],
+    "answer": "Congress",
+    "explanation": "The legislative branch in the United States is called Congress, which consists of the Senate and the House of Representatives."
+},
+{
+    "question": "How many years is one term for a United States Senator?",
+    "options": ["2 years","4 years","6 years","8 years"],
+    "answer": "6 years",
+    "explanation": "Senators in the United States serve a term of six years."
+},
+{
+    "question": "What is the minimum voting age in the United States?",
+    "options": ["16","17","18","21"],
+    "answer": "18",
+    "explanation": "The 26th Amendment to the United States Constitution set the minimum voting age at 18."
+},
+{
+    "question": "What is a political party?",
+    "options": ["A social gathering","A group of people with shared ideas who seek to govern","A type of dance","A sports team"],
+    "answer": "A group of people with shared ideas who seek to govern",
+    "explanation": "A political party is an organization that coordinates candidates to compete in a particular country's elections."
+},
+{
+    "question": "Which document is the foundation of the US government?",
+    "options": ["Declaration of Independence","Bill of Rights","United States Constitution","Articles of Confederation"],
+    "answer": "United States Constitution",
+    "explanation": "The United States Constitution establishes the framework for the government of the United States."
+},
+{
+    "question": "What is the purpose of elections?",
+    "options": ["To select government officials","To throw parties","To cause arguments","To confuse citizens"],
+    "answer": "To select government officials",
+    "explanation": "Elections are the primary way that citizens choose their representatives and leaders in a democracy."
+},
+{
+    "question": "What is the role of the Supreme Court?",
+    "options": ["To make laws","To enforce laws","To interpret laws","To write laws"],
+    "answer": "To interpret laws",
+    "explanation": "The Supreme Court is the highest court in the United States and is responsible for interpreting the Constitution and federal laws."
+},
+{
+    "question": "Which of these is a right guaranteed by the First Amendment?",
+    "options": ["Right to bear arms","Right to a speedy trial","Freedom of speech","Right to housing"],
+    "answer": "Freedom of speech",
+    "explanation": "The First Amendment guarantees several rights, including freedom of speech, religion, the press, assembly, and to petition the government."
+},
+{
+    "question": "What is a democracy?",
+    "options": ["Rule by a single person","Rule by a small group","Rule by the people","Rule by the military"],
+    "answer": "Rule by the people",
+    "explanation": "Democracy is a system of government in which the people hold power and elect their representatives."
+},
+{
+    "question": "What is the term for a proposed law?",
+    "options": ["Act","Bill","Statute","Resolution"],
+    "answer": "Bill",
+    "explanation": "A proposed law is called a bill before it is passed by the legislature and becomes law."
+},
+{
+    "question": "What is the process of removing a President from office called?",
+    "options": ["Election","Impeachment","Resignation","Veto"],
+    "answer": "Impeachment",
+    "explanation": "Impeachment is the process by which a legislative body formally levels charges against a high official of government."
+},
+{
+    "question": "Who is the head of state in a monarchy?",
+    "options": ["President","Prime Minister","King or Queen","Dictator"],
+    "answer": "King or Queen",
+    "explanation": "In a monarchy, the head of state is typically a King or Queen who inherits their position."
+},
+{
+    "question": "What does it mean to veto a bill?",
+    "options": ["To pass a bill","To reject a bill","To amend a bill","To ignore a bill"],
+    "answer": "To reject a bill",
+    "explanation": "A veto is the power of the President to reject a bill passed by Congress, preventing it from becoming law."
+},
+{
+    "question": "What is the capital of the United States?",
+    "options": ["New York City","Los Angeles","Washington, D.C.","Chicago"],
+    "answer": "Washington, D.C.",
+    "explanation": "Washington, D.C. is the capital of the United States."
+},
+{
+    "question": "Which branch of government interprets the laws?",
+    "options": ["Executive","Legislative","Judicial","Military"],
+    "answer": "Judicial",
+    "explanation": "The judicial branch, which includes the Supreme Court and other federal courts, interprets the laws."
+},
+{
+    "question": "What is the main job of the legislative branch?",
+    "options": ["Enforcing laws","Making laws","Interpreting laws","Judging laws"],
+    "answer": "Making laws",
+    "explanation": "The legislative branch, Congress, is responsible for making laws."
+},
+{
+    "question": "What is the name for the system of checks and balances in the US government?",
+    "options": ["Balance of power","Separation of powers","Division of labor","Government control"],
+    "answer": "Separation of powers",
+    "explanation": "The separation of powers, with its checks and balances, is a system designed to prevent any one branch of government from becoming too powerful."
+},
+{
+    "question": "What is a primary election?",
+    "options": ["An election for the general public","An election to choose candidates for a party","An election to choose the President","An election for local officials"],
+    "answer": "An election to choose candidates for a party",
+    "explanation": "A primary election is held to select a party's candidate for the general election."
+},
+{
+    "question": "What is the purpose of the census?",
+    "options": ["To elect the President","To count the population","To declare war","To collect taxes"],
+    "answer": "To count the population",
+    "explanation": "The census is conducted every ten years to count the population of the United States."
+},
+{
+    "question": "What is the role of lobbyists?",
+    "options": ["To make laws","To influence lawmakers","To enforce laws","To interpret laws"],
+    "answer": "To influence lawmakers",
+    "explanation": "Lobbyists are individuals or groups who attempt to influence lawmakers on behalf of a particular interest group."
+},
+{
+    "question": "How many states are in the United States of America?",
+    "options": ["40","50","60","70"],
+    "answer": "50",
+    "explanation": "There are 50 states in the United States of America."
+},
+{
+    "question": "What does 'suffrage' mean?",
+    "options": ["The right to vote","The right to bear arms","The right to free speech","The right to a fair trial"],
+    "answer": "The right to vote",
+    "explanation": "Suffrage is the right to vote in political elections."
+},
+{
+    "question": "What is a referendum?",
+    "options": ["A type of tax","A direct vote by citizens on a specific issue","A meeting of world leaders","A military strategy"],
+    "answer": "A direct vote by citizens on a specific issue",
+    "explanation": "A referendum is a direct vote by the electorate on a particular proposal or issue."
+},
+{
+    "question": "What is a constituent?",
+    "options": ["A type of building","A person represented by an elected official","A type of law","A government agency"],
+    "answer": "A person represented by an elected official",
+    "explanation": "A constituent is a resident of a particular area who is represented by an elected official."
+},
+{
+    "question": "What is a filibuster?",
+    "options": ["A type of sandwich","A delaying tactic used in the Senate","A type of fish","A military strategy"],
+    "answer": "A delaying tactic used in the Senate",
+    "explanation": "A filibuster is a parliamentary procedure where debate over a proposed piece of legislation is extended, allowing one or more members to delay or entirely prevent a vote on the proposal."
+},
+{
+    "question": "What is the electoral college?",
+    "options": ["A college for training politicians","A group that elects the President","A college that studies elections","A voting system for local elections"],
+    "answer": "A group that elects the President",
+    "explanation": "The Electoral College is a body of electors established by the United States Constitution, constituted every four years for the sole purpose of electing the president and vice president of the United States."
+},
+{
+    "question": "What is diplomacy?",
+    "options": ["The art of conducting negotiations between nations","A type of dance","A military strategy","A type of law"],
+    "answer": "The art of conducting negotiations between nations",
+    "explanation": "Diplomacy is the art and practice of conducting negotiations between representatives of states or organizations."
+},
+{
+    "question": "What is political ideology?",
+    "options": ["A type of food","A set of beliefs about how government should work","A type of sport","A scientific theory"],
+    "answer": "A set of beliefs about how government should work",
+    "explanation": "Political ideology is a set of ethical ideals, principles, doctrines, myths or symbols of a social movement, institution, class or large group that explains how society should work and offers some political and cultural blueprint for a certain social order."
+},
+{
+    "question": "What is civic duty?",
+    "options": ["A type of tax","A responsibility of citizens to their country","A type of government building","A military operation"],
+    "answer": "A responsibility of citizens to their country",
+    "explanation": "Civic duty refers to the responsibilities of a citizen to their country, such as voting, paying taxes, and serving on a jury."
+}
+]

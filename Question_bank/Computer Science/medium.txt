@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the purpose of a virtual machine?",
+    "options": ["To physically simulate a computer's hardware","To run multiple operating systems on a single physical machine","To speed up the processing power of the host machine","To replace the physical hardware of a computer"],
+    "answer": "To run multiple operating systems on a single physical machine",
+    "explanation": "A virtual machine (VM) creates an isolated environment that allows you to run different operating systems on a single physical computer."
+},
+{
+    "question": "Which data structure follows the Last-In, First-Out (LIFO) principle?",
+    "options": ["Queue","Stack","Linked List","Tree"],
+    "answer": "Stack",
+    "explanation": "A stack is a data structure that follows the LIFO principle, where the last element added is the first one removed."
+},
+{
+    "question": "What is the role of a compiler in computer science?",
+    "options": ["To interpret code line by line","To translate high-level code into machine code","To debug errors in the code","To execute the code directly"],
+    "answer": "To translate high-level code into machine code",
+    "explanation": "A compiler translates human-readable source code (high-level language) into machine code that the computer can execute."
+},
+{
+    "question": "What is the purpose of normalization in database design?",
+    "options": ["To increase data redundancy","To reduce data redundancy and improve data integrity","To slow down query performance","To complicate database structure"],
+    "answer": "To reduce data redundancy and improve data integrity",
+    "explanation": "Normalization is the process of organizing data in a database to minimize redundancy and dependency by dividing databases into tables and defining relationships between the tables."
+},
+{
+    "question": "What is the significance of the 'Big O' notation?",
+    "options": ["It measures the actual execution time of an algorithm","It describes the upper bound of an algorithm's time complexity","It describes the lower bound of an algorithm's space complexity","It calculates the exact memory usage of an algorithm"],
+    "answer": "It describes the upper bound of an algorithm's time complexity",
+    "explanation": "Big O notation is used to classify algorithms according to how their running time or space requirements grow as the input size grows."
+},
+{
+    "question": "What is a deadlock in operating systems?",
+    "options": ["A state where a process is waiting for an I/O operation","A situation where two or more processes are blocked indefinitely, waiting for each other","A type of memory leak","A software bug that causes the system to crash"],
+    "answer": "A situation where two or more processes are blocked indefinitely, waiting for each other",
+    "explanation": "A deadlock occurs when two or more processes are blocked, each waiting for the other to release a resource, resulting in a standstill."
+},
+{
+    "question": "What does the acronym SQL stand for?",
+    "options": ["Structured Question Language","Standard Query Language","Structured Query Language","Simple Question Language"],
+    "answer": "Structured Query Language",
+    "explanation": "SQL stands for Structured Query Language, a domain-specific language used in programming and designed for managing data held in a relational database management system."
+},
+{
+    "question": "What is the difference between TCP and UDP?",
+    "options": ["TCP is connectionless, UDP is connection-oriented","TCP provides reliable, ordered delivery, UDP does not","TCP is faster than UDP","TCP is used for streaming video, UDP is used for email"],
+    "answer": "TCP provides reliable, ordered delivery, UDP does not",
+    "explanation": "TCP (Transmission Control Protocol) is a connection-oriented protocol that provides reliable, ordered, and error-checked delivery of data. UDP (User Datagram Protocol) is connectionless and offers faster transmission but without guaranteed delivery or order."
+},
+{
+    "question": "What is the purpose of a firewall in network security?",
+    "options": ["To encrypt data transmitted over a network","To prevent unauthorized access to a network","To speed up network performance","To manage network traffic"],
+    "answer": "To prevent unauthorized access to a network",
+    "explanation": "A firewall is a network security system that monitors and controls incoming and outgoing network traffic based on predetermined security rules."
+},
+{
+    "question": "What is the difference between a process and a thread?",
+    "options": ["A process is a lightweight execution unit, while a thread is a heavyweight execution unit","A process has its own memory space, while threads share the same memory space","A process can only execute one task at a time, while a thread can execute multiple tasks concurrently","There is no difference between a process and a thread"],
+    "answer": "A process has its own memory space, while threads share the same memory space",
+    "explanation": "A process is an instance of a program in execution and has its own memory space. A thread is a lightweight unit of execution within a process and shares the same memory space with other threads in the same process."
+},
+{
+    "question": "What is the primary goal of cryptography?",
+    "options": ["To compress data","To secure communication by encrypting data","To improve data storage efficiency","To increase network bandwidth"],
+    "answer": "To secure communication by encrypting data",
+    "explanation": "Cryptography is the practice and study of techniques for secure communication in the presence of adversaries. Encryption is a key part of this."
+},
+{
+    "question": "What is a recursive function?",
+    "options": ["A function that calls another function","A function that calls itself","A function that returns multiple values","A function that does not return any value"],
+    "answer": "A function that calls itself",
+    "explanation": "A recursive function is a function that calls itself within its own definition."
+},
+{
+    "question": "What is the purpose of version control systems like Git?",
+    "options": ["To manage databases","To track changes to code and collaborate on projects","To design user interfaces","To compile code"],
+    "answer": "To track changes to code and collaborate on projects",
+    "explanation": "Version control systems like Git are used to track changes to code over time, allowing for collaboration and easy reversion to previous versions."
+},
+{
+    "question": "What is the role of a load balancer in a distributed system?",
+    "options": ["To monitor the health of servers","To distribute incoming network traffic across multiple servers","To encrypt network traffic","To store data backups"],
+    "answer": "To distribute incoming network traffic across multiple servers",
+    "explanation": "A load balancer distributes network traffic across multiple servers to ensure that no single server is overwhelmed, improving performance and availability."
+},
+{
+    "question": "What is the difference between HTTP and HTTPS?",
+    "options": ["HTTP is faster than HTTPS","HTTPS is more secure than HTTP","HTTP is used for email, HTTPS is used for web browsing","There is no difference between HTTP and HTTPS"],
+    "answer": "HTTPS is more secure than HTTP",
+    "explanation": "HTTPS (Hypertext Transfer Protocol Secure) is a secure version of HTTP that uses SSL/TLS encryption to protect data transmitted between a web server and a browser. HTTP is not encrypted."
+},
+{
+    "question": "What is the purpose of a cache memory?",
+    "options": ["To provide long-term storage for data","To speed up access to frequently used data","To store the operating system","To increase the computer's RAM"],
+    "answer": "To speed up access to frequently used data",
+    "explanation": "Cache memory is a small, fast memory that stores frequently accessed data, allowing the CPU to retrieve it more quickly than from main memory."
+},
+{
+    "question": "What is the concept of polymorphism in object-oriented programming?",
+    "options": ["The ability of an object to take on many forms","The ability to hide internal data from external access","The ability to create new classes from existing classes","The ability to execute multiple threads concurrently"],
+    "answer": "The ability of an object to take on many forms",
+    "explanation": "Polymorphism allows objects of different classes to be treated as objects of a common type, enabling code to be more flexible and reusable."
+},
+{
+    "question": "What is a RESTful API?",
+    "options": ["A type of database","An architectural style for designing networked applications","A programming language","A network protocol"],
+    "answer": "An architectural style for designing networked applications",
+    "explanation": "REST (Representational State Transfer) is an architectural style for building networked applications that rely on a stateless, client-server communication protocol, typically HTTP."
+},
+{
+    "question": "What is the role of a garbage collector in programming?",
+    "options": ["To optimize code execution speed","To automatically free up memory that is no longer in use","To find and fix errors in code","To manage database connections"],
+    "answer": "To automatically free up memory that is no longer in use",
+    "explanation": "A garbage collector is a form of automatic memory management that reclaims memory occupied by objects that are no longer in use by the program."
+},
+{
+    "question": "What is the purpose of a DNS server?",
+    "options": ["To encrypt network traffic","To translate domain names into IP addresses","To block malicious websites","To manage network bandwidth"],
+    "answer": "To translate domain names into IP addresses",
+    "explanation": "A DNS (Domain Name System) server translates human-readable domain names (e.g., google.com) into IP addresses (e.g., 172.217.160.142) that computers use to communicate with each other."
+},
+{
+    "question": "What is the principle of least privilege?",
+    "options": ["Granting all users administrative access","Giving users the minimum level of access needed to perform their job functions","Denying all users access to the system","Requiring users to change their passwords frequently"],
+    "answer": "Giving users the minimum level of access needed to perform their job functions",
+    "explanation": "The principle of least privilege dictates that users should be granted the minimum level of access necessary to perform their job functions, reducing the potential damage from security breaches."
+},
+{
+    "question": "What is cross-site scripting (XSS)?",
+    "options": ["A type of denial-of-service attack","A vulnerability that allows attackers to inject malicious scripts into websites","A method for encrypting data","A technique for optimizing website performance"],
+    "answer": "A vulnerability that allows attackers to inject malicious scripts into websites",
+    "explanation": "Cross-site scripting (XSS) is a security vulnerability that allows attackers to inject malicious scripts into websites viewed by other users."
+},
+{
+    "question": "What is the purpose of unit testing?",
+    "options": ["To test the entire application as a whole","To test individual components or units of code in isolation","To test the user interface","To test the performance of the application"],
+    "answer": "To test individual components or units of code in isolation",
+    "explanation": "Unit testing involves testing individual components or units of code in isolation to ensure they function correctly."
+},
+{
+    "question": "What is the difference between a stack and a heap?",
+    "options": ["A stack is used for dynamic memory allocation, while a heap is used for static memory allocation","A stack is a LIFO data structure, while a heap is a tree-based data structure","A stack is slower than a heap","There is no difference between a stack and a heap"],
+    "answer": "A stack is a LIFO data structure, while a heap is a tree-based data structure",
+    "explanation": "A stack is a LIFO (Last-In, First-Out) data structure used for function calls and local variables, while a heap is a tree-based data structure used for dynamic memory allocation."
+},
+{
+    "question": "What is the purpose of data mining?",
+    "options": ["To create databases","To extract useful information and patterns from large datasets","To encrypt data","To compress data"],
+    "answer": "To extract useful information and patterns from large datasets",
+    "explanation": "Data mining is the process of discovering patterns, trends, and insights from large datasets using techniques from statistics, machine learning, and database systems."
+},
+{
+    "question": "What is the function of an operating system kernel?",
+    "options": ["To manage user interfaces","To manage hardware resources and provide essential services","To run applications directly","To provide internet access"],
+    "answer": "To manage hardware resources and provide essential services",
+    "explanation": "The operating system kernel is the core of the operating system, responsible for managing hardware resources and providing essential services such as process management, memory management, and device drivers."
+},
+{
+    "question": "What is a digital signature used for?",
+    "options": ["To encrypt data","To verify the authenticity and integrity of a digital message or document","To compress data","To prevent unauthorized access to a network"],
+    "answer": "To verify the authenticity and integrity of a digital message or document",
+    "explanation": "A digital signature is a cryptographic technique used to verify the authenticity and integrity of a digital message or document, ensuring that it has not been tampered with and that it originates from the claimed sender."
+},
+{
+    "question": "What is the CAP theorem?",
+    "options": ["A theorem about the security of computer networks","A theorem describing the trade-offs between consistency, availability, and partition tolerance in distributed systems","A theorem about the limits of computation","A theorem about the speed of algorithms"],
+    "answer": "A theorem describing the trade-offs between consistency, availability, and partition tolerance in distributed systems",
+    "explanation": "The CAP theorem states that it is impossible for a distributed data store to simultaneously provide more than two out of the following three guarantees: Consistency, Availability, and Partition Tolerance."
+},
+{
+    "question": "What is the role of continuous integration (CI) in software development?",
+    "options": ["To automatically deploy code to production","To frequently integrate code changes from multiple developers into a shared repository","To design user interfaces","To manage databases"],
+    "answer": "To frequently integrate code changes from multiple developers into a shared repository",
+    "explanation": "Continuous integration (CI) is a software development practice where code changes from multiple developers are frequently integrated into a shared repository, typically followed by automated builds and tests."
+},
+{
+    "question": "What is the purpose of a message queue?",
+    "options": ["To store data in a database","To provide a mechanism for asynchronous communication between different parts of a system","To manage user authentication","To encrypt network traffic"],
+    "answer": "To provide a mechanism for asynchronous communication between different parts of a system",
+    "explanation": "A message queue is a form of asynchronous communication that allows different parts of a system to communicate with each other without requiring them to be directly connected, improving scalability and reliability."
+}
+]

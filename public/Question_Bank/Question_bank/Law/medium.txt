@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the burden of proof in a civil case?",
+    "options": ["Beyond a reasonable doubt","Clear and convincing evidence","Preponderance of the evidence","Probable cause"],
+    "answer": "Preponderance of the evidence",
+    "explanation": "In civil cases, the plaintiff must prove their case is more likely than not true, a lower standard than criminal cases."
+},
+{
+    "question": "What is 'stare decisis'?",
+    "options": ["Let the decision stand","A motion for summary judgment","A type of plea bargain","The right to remain silent"],
+    "answer": "Let the decision stand",
+    "explanation": "Stare decisis is a legal doctrine that obligates courts to follow precedents when making rulings on similar cases."
+},
+{
+    "question": "What is the difference between assault and battery?",
+    "options": ["Assault is physical contact, battery is the threat of contact","Assault is the threat of contact, battery is physical contact","They are the same thing","Assault is a felony, battery is a misdemeanor"],
+    "answer": "Assault is the threat of contact, battery is physical contact",
+    "explanation": "Assault involves creating a reasonable fear of immediate harmful or offensive contact, while battery involves actual physical contact."
+},
+{
+    "question": "What is the purpose of an appellate court?",
+    "options": ["To retry cases","To review decisions of lower courts","To conduct investigations","To prosecute criminals"],
+    "answer": "To review decisions of lower courts",
+    "explanation": "Appellate courts examine legal errors made in lower courts to ensure fair trials and consistent application of the law."
+},
+{
+    "question": "What is 'habeas corpus'?",
+    "options": ["A right to a speedy trial","A writ requiring a person under arrest to be brought before a court","The right to bear arms","Protection against double jeopardy"],
+    "answer": "A writ requiring a person under arrest to be brought before a court",
+    "explanation": "Habeas corpus prevents unlawful detention by requiring authorities to justify the imprisonment of an individual before a court."
+},
+{
+    "question": "What is the exclusionary rule?",
+    "options": ["Evidence obtained illegally cannot be used in court","Defendants must exclude certain witnesses","Certain evidence is excluded during jury selection","The rule excludes people from serving on a jury"],
+    "answer": "Evidence obtained illegally cannot be used in court",
+    "explanation": "The exclusionary rule prevents the prosecution from using illegally obtained evidence against a defendant in court."
+},
+{
+    "question": "What is the difference between a misdemeanor and a felony?",
+    "options": ["A misdemeanor is a more serious crime than a felony","A felony is a more serious crime than a misdemeanor","They are the same thing","A misdemeanor always involves jail time, a felony never does"],
+    "answer": "A felony is a more serious crime than a misdemeanor",
+    "explanation": "Felonies are typically punishable by imprisonment for more than one year, while misdemeanors are punishable by shorter jail sentences or fines."
+},
+{
+    "question": "What is a 'tort'?",
+    "options": ["A type of cake","A civil wrong that causes someone else to suffer loss or harm","A criminal offense","A type of contract"],
+    "answer": "A civil wrong that causes someone else to suffer loss or harm",
+    "explanation": "A tort is an act or omission that gives rise to injury or harm to another and amounts to a civil wrong for which courts impose liability."
+},
+{
+    "question": "What is the Fifth Amendment of the US Constitution?",
+    "options": ["Right to bear arms","Right to free speech","Protection against self-incrimination","Right to a jury trial"],
+    "answer": "Protection against self-incrimination",
+    "explanation": "The Fifth Amendment includes the right to remain silent to avoid self-incrimination, meaning a person cannot be forced to testify against themselves."
+},
+{
+    "question": "What is 'eminent domain'?",
+    "options": ["The government's power to take private property for public use","The right to vote","The process of impeaching a president","The power of the president to pardon criminals"],
+    "answer": "The government's power to take private property for public use",
+    "explanation": "Eminent domain allows the government to take private property for public use, even if the owner doesn't want to sell it, but they must receive just compensation."
+},
+{
+    "question": "What is 'discovery' in a legal case?",
+    "options": ["The process of finding a lawyer","The process of gathering evidence before trial","The final arguments in court","The jury's verdict"],
+    "answer": "The process of gathering evidence before trial",
+    "explanation": "Discovery is the pre-trial process where parties exchange information and evidence to prepare for trial."
+},
+{
+    "question": "What is 'voir dire'?",
+    "options": ["The opening statements in a trial","The process of selecting a jury","A type of court order","The closing arguments in a trial"],
+    "answer": "The process of selecting a jury",
+    "explanation": "Voir dire is the process of questioning potential jurors to determine if they are suitable to serve on a jury."
+},
+{
+    "question": "What is the role of a prosecutor?",
+    "options": ["To defend the accused","To represent the state or government in criminal cases","To mediate disputes between parties","To judge the law"],
+    "answer": "To represent the state or government in criminal cases",
+    "explanation": "A prosecutor represents the government and argues the case against the defendant in criminal proceedings."
+},
+{
+    "question": "What is 'probate'?",
+    "options": ["The process of proving a will is valid","A type of criminal trial","A type of real estate transaction","A method of resolving disputes outside of court"],
+    "answer": "The process of proving a will is valid",
+    "explanation": "Probate is the legal process of administering a deceased person's estate, including validating the will and distributing assets."
+},
+{
+    "question": "What is intellectual property?",
+    "options": ["Land and buildings","Physical objects","Creations of the mind, such as inventions and artistic works","Financial investments"],
+    "answer": "Creations of the mind, such as inventions and artistic works",
+    "explanation": "Intellectual property refers to creations of the mind, like inventions, literary and artistic works, designs, and symbols, names, and images used in commerce."
+},
+{
+    "question": "What is a 'contract'?",
+    "options": ["A type of legal document that outlines an agreement between parties","A type of criminal charge","A type of court order","A type of government regulation"],
+    "answer": "A type of legal document that outlines an agreement between parties",
+    "explanation": "A contract is a legally binding agreement between two or more parties that creates obligations that are enforceable by law."
+},
+{
+    "question": "What does it mean to 'plead the fifth'?",
+    "options": ["To assert your right to remain silent","To admit guilt","To request a jury trial","To demand a public defender"],
+    "answer": "To assert your right to remain silent",
+    "explanation": "'Pleading the Fifth' means invoking the Fifth Amendment right against self-incrimination."
+},
+{
+    "question": "What is 'negligence'?",
+    "options": ["Intentional harm","Failure to exercise reasonable care","A type of contract dispute","Criminal behavior"],
+    "answer": "Failure to exercise reasonable care",
+    "explanation": "Negligence is a failure to behave with the level of care that someone of ordinary prudence would have exercised under the same circumstances."
+},
+{
+    "question": "What is 'double jeopardy'?",
+    "options": ["Being tried twice for the same crime","Being convicted of two crimes at once","Serving two jail sentences consecutively","Being represented by two lawyers"],
+    "answer": "Being tried twice for the same crime",
+    "explanation": "Double jeopardy is a constitutional protection that prevents a person from being tried twice for the same crime after being acquitted or convicted."
+},
+{
+    "question": "What is 'hearsay'?",
+    "options": ["Direct evidence","Secondhand testimony","Expert witness testimony","Physical evidence"],
+    "answer": "Secondhand testimony",
+    "explanation": "Hearsay is an out-of-court statement offered in court to prove the truth of the matter asserted, and it's generally inadmissible as evidence."
+},
+{
+    "question": "What is the role of a judge?",
+    "options": ["To prosecute criminals","To defend the accused","To interpret the law and preside over court proceedings","To make laws"],
+    "answer": "To interpret the law and preside over court proceedings",
+    "explanation": "A judge's role is to ensure fair trials, interpret laws, and apply the law to the facts presented in court."
+},
+{
+    "question": "What is an 'injunction'?",
+    "options": ["A type of criminal sentence","A court order requiring someone to do or stop doing something","A type of legal contract","A form of alternative dispute resolution"],
+    "answer": "A court order requiring someone to do or stop doing something",
+    "explanation": "An injunction is a court order that compels a party to do or refrain from specific acts."
+},
+{
+    "question": "What is the difference between civil law and criminal law?",
+    "options": ["Civil law deals with disputes between individuals, criminal law deals with offenses against society","Civil law deals with offenses against society, criminal law deals with disputes between individuals","They are the same thing","Civil law involves jail time, criminal law does not"],
+    "answer": "Civil law deals with disputes between individuals, criminal law deals with offenses against society",
+    "explanation": "Civil law involves disputes between individuals or organizations, while criminal law involves offenses against the state."
+},
+{
+    "question": "What is a 'lien'?",
+    "options": ["A type of tax","A legal claim against property","A type of insurance policy","A type of loan"],
+    "answer": "A legal claim against property",
+    "explanation": "A lien is a right to keep possession of property belonging to another person until a debt owed by that person is discharged."
+},
+{
+    "question": "What is 'fraud'?",
+    "options": ["Honest mistake","Intentional deception for financial gain","Unintentional harm","A type of contract breach"],
+    "answer": "Intentional deception for financial gain",
+    "explanation": "Fraud is intentional deception made for personal gain or to damage another individual."
+},
+{
+    "question": "What is 'perjury'?",
+    "options": ["Speaking loudly in court","Lying under oath","Refusing to answer questions","Being disrespectful to the judge"],
+    "answer": "Lying under oath",
+    "explanation": "Perjury is the act of intentionally making false statements under oath in a legal proceeding."
+},
+{
+    "question": "What is the role of a public defender?",
+    "options": ["To prosecute criminals","To defend individuals who cannot afford an attorney","To judge the law","To represent the government"],
+    "answer": "To defend individuals who cannot afford an attorney",
+    "explanation": "A public defender provides legal representation to defendants who cannot afford to hire a private attorney."
+},
+{
+    "question": "What is 'strict liability'?",
+    "options": ["Liability regardless of fault","Liability only for intentional acts","Liability only for negligent acts","No liability at all"],
+    "answer": "Liability regardless of fault",
+    "explanation": "Strict liability is a legal doctrine where a person can be held liable for their actions regardless of whether they were negligent or intended to cause harm."
+},
+{
+    "question": "What is 'statute of limitations'?",
+    "options": ["The amount of time a lawyer has to prepare a case","A law that limits how long someone can be imprisoned","The time limit for filing a lawsuit","A type of legal document"],
+    "answer": "The time limit for filing a lawsuit",
+    "explanation": "A statute of limitations sets a time limit within which a lawsuit must be filed, after which the claim is barred."
+},
+{
+    "question": "What is 'hearsay exception'?",
+    "options": ["Hearsay is always admissible","Statements are sometimes allowed in court despite being hearsay","The rule against hearsay doesn't exist","Only lawyers can use hearsay"],
+    "answer": "Statements are sometimes allowed in court despite being hearsay",
+    "explanation": "Hearsay exceptions are specific circumstances under which out-of-court statements are admissible in court despite the general rule against hearsay."
+}
+]

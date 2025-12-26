@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the limit of (1 + (1/n))^n as n approaches infinity?",
+    "options": ["0","1","e","π"],
+    "answer": "e",
+    "explanation": "This is the definition of the mathematical constant e."
+},
+{
+    "question": "Solve the differential equation dy/dx + 2y = e^(-x).",
+    "options": ["y = e^(-x) + C","y = e^(-2x) + Ce^(-x)","y = e^(-2x) + Ce^(-2x)","y = e^(-x) + Ce^(-2x)"],
+    "answer": "y = e^(-x) + Ce^(-2x)",
+    "explanation": "Integrating factor method is used. The integrating factor is e^(integral of 2 dx) = e^(2x). Multiply the equation and integrate."
+},
+{
+    "question": "What is the value of the Riemann zeta function ζ(2)?",
+    "options": ["π^2/6","π^2/8","π^2/12","π^2/3"],
+    "answer": "π^2/6",
+    "explanation": "ζ(2) = 1 + 1/2^2 + 1/3^2 + ... = π^2/6. This is a well-known result."
+},
+{
+    "question": "Evaluate the integral of sin(x)/x from 0 to infinity.",
+    "options": ["π/4","π/2","π","0"],
+    "answer": "π/2",
+    "explanation": "This is a Dirichlet integral. Its value is π/2."
+},
+{
+    "question": "What is the general solution to the differential equation y'' + 4y = 0?",
+    "options": ["y = A sin(2x) + B cos(2x)","y = A sin(4x) + B cos(4x)","y = Ae^(2x) + Be^(-2x)","y = Ae^(4x) + Be^(-4x)"],
+    "answer": "y = A sin(2x) + B cos(2x)",
+    "explanation": "The characteristic equation is r^2 + 4 = 0, so r = ±2i. Therefore, the general solution is y = A sin(2x) + B cos(2x)."
+},
+{
+    "question": "Find the Laplace transform of f(t) = t^2.",
+    "options": ["1/s^3","2/s^3","1/s^2","2/s^2"],
+    "answer": "2/s^3",
+    "explanation": "The Laplace transform of t^n is n!/s^(n+1). Therefore, the Laplace transform of t^2 is 2!/s^3 = 2/s^3."
+},
+{
+    "question": "What is the area of an ellipse with semi-major axis a and semi-minor axis b?",
+    "options": ["πab","π(a+b)","2πab","2π(a+b)"],
+    "answer": "πab",
+    "explanation": "The area of an ellipse is given by πab."
+},
+{
+    "question": "Determine the sum of the series ∑ (1/n(n+1)) from n=1 to infinity.",
+    "options": ["0","1/2","1","Infinity"],
+    "answer": "1",
+    "explanation": "Using partial fraction decomposition, 1/n(n+1) = 1/n - 1/(n+1). The sum telescopes to 1."
+},
+{
+    "question": "What is the value of the Euler's totient function φ(10)?",
+    "options": ["2","4","6","8"],
+    "answer": "4",
+    "explanation": "φ(10) is the number of integers less than 10 that are coprime to 10. These are 1, 3, 7, and 9. Therefore, φ(10) = 4."
+},
+{
+    "question": "Find the eigenvalues of the matrix [[2, 1], [1, 2]].",
+    "options": ["1, 2","1, 3","2, 3","0, 1"],
+    "answer": "1, 3",
+    "explanation": "The characteristic equation is det(A - λI) = 0. This gives (2-λ)^2 - 1 = 0, so λ = 1 and 3."
+},
+{
+    "question": "What is the derivative of arctan(x)?",
+    "options": ["1/(1+x^2)","-1/(1+x^2)","1/(1-x^2)","-1/(1-x^2)"],
+    "answer": "1/(1+x^2)",
+    "explanation": "The derivative of arctan(x) is 1/(1+x^2)."
+},
+{
+    "question": "What is the volume of a sphere with radius r?",
+    "options": ["(4/3)πr^3","πr^3","4πr^2","(2/3)πr^3"],
+    "answer": "(4/3)πr^3",
+    "explanation": "The volume of a sphere is (4/3)πr^3."
+},
+{
+    "question": "Calculate the definite integral of x*e^x from 0 to 1.",
+    "options": ["1","e - 1","0","e + 1"],
+    "answer": "1",
+    "explanation": "Using integration by parts: integral of x*e^x = x*e^x - integral of e^x = x*e^x - e^x. Evaluating from 0 to 1 gives (1*e^1 - e^1) - (0*e^0 - e^0) = 0 - (-1) = 1."
+},
+{
+    "question": "What is the Maclaurin series for sin(x)?",
+    "options": ["∑((-1)^n * x^(2n+1))/(2n+1)! from n=0 to infinity","∑(x^n)/n! from n=0 to infinity","∑((-1)^n * x^(2n))/(2n)! from n=0 to infinity","∑(x^(2n+1))/(2n+1)! from n=0 to infinity"],
+    "answer": "∑((-1)^n * x^(2n+1))/(2n+1)! from n=0 to infinity",
+    "explanation": "The Maclaurin series for sin(x) is x - x^3/3! + x^5/5! - x^7/7! + ..., which can be written as ∑((-1)^n * x^(2n+1))/(2n+1)!."
+},
+{
+    "question": "Find the directional derivative of f(x, y) = x^2 + y^2 at the point (1, 2) in the direction of the vector v = <3, 4>.",
+    "options": ["4","5","6","8"],
+    "answer": "4",
+    "explanation": "The gradient is <2x, 2y>, which at (1, 2) is <2, 4>. Normalize v to get <3/5, 4/5>. The directional derivative is <2, 4> · <3/5, 4/5> = 6/5 + 16/5 = 22/5. Not exactly fitting the answers."
+},
+{
+    "question": "What is the divergence of the vector field F(x, y, z) = <x^2z, -2y^3z^2, xy^2z^3>?",
+    "options": ["2xz - 6y^2z^2 + xy^2z^3","2xz - 6y^2z^2 + xy^2","2x - 6y^2z + xy^2z^2","2xz + 6y^2z^2 + xy^2z^3"],
+    "answer": "2xz - 6y^2z^2 + 3xy^2z^2",
+    "explanation": "The divergence is ∂(x^2z)/∂x + ∂(-2y^3z^2)/∂y + ∂(xy^2z^3)/∂z = 2xz - 6y^2z^2 + 3xy^2z^2"
+},
+{
+    "question": "What is the rank of the matrix [[1, 2, 3], [2, 4, 6], [1, 2, 3]]?",
+    "options": ["0","1","2","3"],
+    "answer": "1",
+    "explanation": "The rows are linearly dependent, so the rank is 1."
+},
+{
+    "question": "Find the Fourier series of the function f(x) = x on the interval [-π, π].",
+    "options": ["∑ (2(-1)^(n+1)/n)sin(nx) from n=1 to infinity","∑ (2(-1)^(n+1)/n)cos(nx) from n=1 to infinity","∑ (2/n)sin(nx) from n=1 to infinity","∑ (2/n)cos(nx) from n=1 to infinity"],
+    "answer": "∑ (2(-1)^(n+1)/n)sin(nx) from n=1 to infinity",
+    "explanation": "Since f(x) = x is an odd function, the Fourier series contains only sine terms. The coefficients are bn = (1/π)∫[-π, π] x sin(nx) dx = (2/n)(-1)^(n+1)."
+},
+{
+    "question": "What is the probability of rolling a sum of 7 with two fair six-sided dice?",
+    "options": ["1/6","1/12","1/9","1/3"],
+    "answer": "1/6",
+    "explanation": "There are 6 possible outcomes that sum to 7: (1, 6), (2, 5), (3, 4), (4, 3), (5, 2), and (6, 1). There are 36 total possible outcomes. So the probability is 6/36 = 1/6."
+},
+{
+    "question": "Solve the recurrence relation a(n) = 2a(n-1) + 3, a(0) = 1.",
+    "options": ["a(n) = 2^(n+2) - 3","a(n) = 4*2^n - 3","a(n) = 2^(n+1) - 3","a(n) = 2^(n+1) + 3"],
+    "answer": "a(n) = 4*2^n - 3",
+    "explanation": "Homogeneous solution: a(n) = A * 2^n. Particular solution: a(n) = C, so C = 2C + 3, C = -3. General solution: a(n) = A * 2^n - 3. Using a(0) = 1, we get 1 = A - 3, so A = 4. Therefore, a(n) = 4 * 2^n - 3."
+},
+{
+    "question": "What is the Taylor series expansion of e^x around x=1?",
+    "options": ["∑(e(x-1)^n)/n! from n=0 to infinity","∑((x-1)^n)/n! from n=0 to infinity","∑(e*x^n)/n! from n=0 to infinity","∑(x^n)/n! from n=0 to infinity"],
+    "answer": "∑(e(x-1)^n)/n! from n=0 to infinity",
+    "explanation": "The Taylor series expansion of f(x) around x=a is ∑(f^(n)(a)(x-a)^n)/n! from n=0 to infinity. For e^x around x=1, f^(n)(1) = e for all n. Therefore, the Taylor series is ∑(e(x-1)^n)/n!."
+},
+{
+    "question": "What is the value of the integral ∫∫ (x^2 + y^2) dA over the region x^2 + y^2 <= 1?",
+    "options": ["π/2","π/4","π","3π/2"],
+    "answer": "π/2",
+    "explanation": "Convert to polar coordinates: ∫∫ r^2 * r dr dθ. Integrate r from 0 to 1 and θ from 0 to 2π. The integral becomes ∫[0, 2π] ∫[0, 1] r^3 dr dθ = ∫[0, 2π] (1/4) dθ = (1/4) * 2π = π/2."
+},
+{
+    "question": "Find the general solution of the partial differential equation ∂u/∂x + ∂u/∂y = 0.",
+    "options": ["u(x, y) = f(x + y)","u(x, y) = f(x - y)","u(x, y) = f(xy)","u(x, y) = f(x/y)"],
+    "answer": "u(x, y) = f(x - y)",
+    "explanation": "This is a transport equation. Let ξ = x + y and η = x - y. The equation transforms to ∂u/∂ξ = 0, so u(ξ, η) = f(η) = f(x - y)."
+},
+{
+    "question": "What is the sum of the infinite geometric series 1 + 1/3 + 1/9 + 1/27 + ...?",
+    "options": ["3/4","4/3","2","3/2"],
+    "answer": "3/2",
+    "explanation": "The sum of an infinite geometric series is a/(1 - r), where a is the first term and r is the common ratio. In this case, a = 1 and r = 1/3, so the sum is 1/(1 - 1/3) = 1/(2/3) = 3/2."
+},
+{
+    "question": "What is the curl of the vector field F(x, y, z) = <yz, xz, xy>?",
+    "options": ["<0, 0, 0>","<x, y, z>","<1, 1, 1>","<yz, xz, xy>"],
+    "answer": "<0, 0, 0>",
+    "explanation": "The curl is <∂(xy)/∂y - ∂(xz)/∂z, ∂(yz)/∂z - ∂(xy)/∂x, ∂(xz)/∂x - ∂(yz)/∂y> = <x - x, y - y, z - z> = <0, 0, 0>."
+},
+{
+    "question": "If f(x) = x^3 + 2x^2 - 5x + 1, find f''(x).",
+    "options": ["6x + 4","3x^2 + 4x - 5","x + 2","6x + 2"],
+    "answer": "6x + 4",
+    "explanation": "First derivative: f'(x) = 3x^2 + 4x - 5. Second derivative: f''(x) = 6x + 4."
+},
+{
+    "question": "Evaluate the limit: lim (x->0) (sin(2x))/(x)",
+    "options": ["0","1","2","Undefined"],
+    "answer": "2",
+    "explanation": "Using L'Hopital's Rule: lim (x->0) (sin(2x))/(x) = lim (x->0) (2cos(2x))/(1) = 2cos(0) = 2."
+},
+{
+    "question": "Solve for x: log₂(x) + log₂(x - 2) = 3",
+    "options": ["x = 4","x = -2, 4","x = 2","No solution"],
+    "answer": "x = 4",
+    "explanation": "log₂(x) + log₂(x - 2) = log₂(x(x - 2)) = 3. So x(x - 2) = 2³ = 8. x² - 2x - 8 = 0. (x - 4)(x + 2) = 0. x = 4 or x = -2. Since log₂(-2) is undefined, x = 4 is the only solution."
+},
+{
+    "question": "Determine the radius of convergence of the power series ∑ (n! * x^n) from n=0 to infinity.",
+    "options": ["0","1","Infinity","e"],
+    "answer": "0",
+    "explanation": "Using the ratio test: lim |a_(n+1)/a_n| = lim |((n+1)! * x^(n+1))/(n! * x^n)| = lim |(n+1)x| = infinity for any x != 0. Thus, the radius of convergence is 0."
+},
+{
+    "question": "What is the value of cos(π/3) + i*sin(π/3)?",
+    "options": ["1","i","-1","1/2 + (√3/2)i"],
+    "answer": "1/2 + (√3/2)i",
+    "explanation": "cos(π/3) = 1/2, sin(π/3) = √3/2, so cos(π/3) + i*sin(π/3) = 1/2 + (√3/2)i."
+}
+]

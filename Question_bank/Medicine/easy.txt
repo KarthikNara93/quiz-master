@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the common name for influenza?",
+    "options": ["Cold","Flu","Allergy","Fever"],
+    "answer": "Flu",
+    "explanation": "Influenza is commonly known as the flu."
+},
+{
+    "question": "What does CPR stand for?",
+    "options": ["Cardio Pulmonary Resuscitation","Cardiac Pulmonary Repair","Cardio Pulmonary Repair","Cardiac Pulmonary Resuscitation"],
+    "answer": "Cardio Pulmonary Resuscitation",
+    "explanation": "CPR stands for Cardio Pulmonary Resuscitation, a life-saving technique."
+},
+{
+    "question": "What is the main function of red blood cells?",
+    "options": ["Fight infection","Carry oxygen","Clot blood","Digest food"],
+    "answer": "Carry oxygen",
+    "explanation": "Red blood cells are responsible for carrying oxygen throughout the body."
+},
+{
+    "question": "What is the most common type of diabetes?",
+    "options": ["Type 1","Type 2","Gestational","Insipidus"],
+    "answer": "Type 2",
+    "explanation": "Type 2 diabetes is the most prevalent form of diabetes."
+},
+{
+    "question": "Which vitamin is important for bone health?",
+    "options": ["Vitamin A","Vitamin C","Vitamin D","Vitamin E"],
+    "answer": "Vitamin D",
+    "explanation": "Vitamin D is crucial for calcium absorption and bone health."
+},
+{
+    "question": "What instrument is used to listen to the heart?",
+    "options": ["Microscope","Stethoscope","Telescope","Endoscope"],
+    "answer": "Stethoscope",
+    "explanation": "A stethoscope is used by healthcare professionals to listen to internal sounds, such as the heart."
+},
+{
+    "question": "What is the name of the body's largest organ?",
+    "options": ["Heart","Brain","Liver","Skin"],
+    "answer": "Skin",
+    "explanation": "The skin is the largest organ of the human body."
+},
+{
+    "question": "What is the normal body temperature in Celsius?",
+    "options": ["35°C","37°C","39°C","41°C"],
+    "answer": "37°C",
+    "explanation": "The average normal body temperature is around 37 degrees Celsius."
+},
+{
+    "question": "What does ECG stand for?",
+    "options": ["Electro Cardio Graph","Electro Cardiac Graph","Electrocardiogram","Electrolyte Cardio Gram"],
+    "answer": "Electrocardiogram",
+    "explanation": "ECG stands for Electrocardiogram, a test that records the electrical activity of the heart."
+},
+{
+    "question": "What is a common symptom of a cold?",
+    "options": ["Broken bone","Runny nose","Hair loss","Improved vision"],
+    "answer": "Runny nose",
+    "explanation": "A runny nose is a common symptom of a cold."
+},
+{
+    "question": "What is the medical term for high blood pressure?",
+    "options": ["Hypotension","Hypertension","Hyperglycemia","Hypoglycemia"],
+    "answer": "Hypertension",
+    "explanation": "Hypertension is the medical term for high blood pressure."
+},
+{
+    "question": "Which of these is a common pain reliever?",
+    "options": ["Insulin","Antibiotic","Paracetamol","Vaccine"],
+    "answer": "Paracetamol",
+    "explanation": "Paracetamol is a common over-the-counter pain reliever."
+},
+{
+    "question": "What is the purpose of a vaccine?",
+    "options": ["Cure disease","Prevent disease","Treat injury","Relieve pain"],
+    "answer": "Prevent disease",
+    "explanation": "Vaccines are designed to prevent disease by stimulating the immune system."
+},
+{
+    "question": "What is the name of the process of blood clotting?",
+    "options": ["Respiration","Digestion","Coagulation","Circulation"],
+    "answer": "Coagulation",
+    "explanation": "Coagulation is the process by which blood clots."
+},
+{
+    "question": "Which organ filters the blood?",
+    "options": ["Heart","Lungs","Kidneys","Stomach"],
+    "answer": "Kidneys",
+    "explanation": "The kidneys are responsible for filtering the blood and removing waste products."
+},
+{
+    "question": "What is the study of the heart called?",
+    "options": ["Neurology","Cardiology","Dermatology","Pulmonology"],
+    "answer": "Cardiology",
+    "explanation": "Cardiology is the study of the heart and its diseases."
+},
+{
+    "question": "What is the function of the lungs?",
+    "options": ["Pump blood","Digest food","Exchange gases","Filter waste"],
+    "answer": "Exchange gases",
+    "explanation": "The lungs facilitate the exchange of oxygen and carbon dioxide."
+},
+{
+    "question": "What is the common name for rhinitis?",
+    "options": ["Asthma","Hay fever","Pneumonia","Bronchitis"],
+    "answer": "Hay fever",
+    "explanation": "Rhinitis, especially allergic rhinitis, is commonly known as hay fever."
+},
+{
+    "question": "What mineral is important for strong bones and teeth?",
+    "options": ["Iron","Calcium","Sodium","Potassium"],
+    "answer": "Calcium",
+    "explanation": "Calcium is a crucial mineral for maintaining strong bones and teeth."
+},
+{
+    "question": "What type of doctor specializes in skin conditions?",
+    "options": ["Cardiologist","Dermatologist","Neurologist","Gastroenterologist"],
+    "answer": "Dermatologist",
+    "explanation": "A dermatologist specializes in the diagnosis and treatment of skin conditions."
+},
+{
+    "question": "What is the name of the tube that carries food to the stomach?",
+    "options": ["Trachea","Esophagus","Intestine","Larynx"],
+    "answer": "Esophagus",
+    "explanation": "The esophagus is the tube that carries food from the mouth to the stomach."
+},
+{
+    "question": "Which blood type is known as the universal donor?",
+    "options": ["A","B","AB","O"],
+    "answer": "O",
+    "explanation": "Type O blood is known as the universal donor because it can be donated to people with any blood type."
+},
+{
+    "question": "What is the job of white blood cells?",
+    "options": ["Carry oxygen","Fight infection","Digest food","Clot blood"],
+    "answer": "Fight infection",
+    "explanation": "White blood cells are part of the immune system and help fight infection."
+},
+{
+    "question": "What is the meaning of the prefix 'osteo'?",
+    "options": ["Brain","Heart","Bone","Muscle"],
+    "answer": "Bone",
+    "explanation": "The prefix 'osteo' refers to bone."
+},
+{
+    "question": "What is a common symptom of a heart attack?",
+    "options": ["Headache","Chest pain","Stomach ache","Back pain"],
+    "answer": "Chest pain",
+    "explanation": "Chest pain is a common symptom of a heart attack."
+},
+{
+    "question": "What is the term for low blood sugar?",
+    "options": ["Hyperglycemia","Hypoglycemia","Hypertension","Hypotension"],
+    "answer": "Hypoglycemia",
+    "explanation": "Hypoglycemia refers to low blood sugar levels."
+},
+{
+    "question": "What does MRI stand for?",
+    "options": ["Magnetic Resonance Imaging","Medical Resonance Imaging","Magnetic Radiation Imaging","Medical Radiation Imaging"],
+    "answer": "Magnetic Resonance Imaging",
+    "explanation": "MRI stands for Magnetic Resonance Imaging, a medical imaging technique."
+},
+{
+    "question": "What is the term for difficulty breathing?",
+    "options": ["Dyspepsia","Dysphagia","Dyspnea","Dysarthria"],
+    "answer": "Dyspnea",
+    "explanation": "Dyspnea is the medical term for difficulty breathing or shortness of breath."
+},
+{
+    "question": "Which part of the body produces insulin?",
+    "options": ["Liver","Pancreas","Gallbladder","Spleen"],
+    "answer": "Pancreas",
+    "explanation": "The pancreas produces insulin, a hormone that regulates blood sugar levels."
+},
+{
+    "question": "What is the name of the study of drugs and their effects?",
+    "options": ["Anatomy","Physiology","Pharmacology","Pathology"],
+    "answer": "Pharmacology",
+    "explanation": "Pharmacology is the study of drugs and their effects on the body."
+}
+]

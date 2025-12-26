@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the basic unit of currency in the United States?",
+    "options": ["Euro","Dollar","Pound","Yen"],
+    "answer": "Dollar",
+    "explanation": "The United States Dollar is the official currency of the U.S."
+},
+{
+    "question": "What is the process of earning interest on interest called?",
+    "options": ["Simple Interest","Compound Interest","Fixed Interest","Variable Interest"],
+    "answer": "Compound Interest",
+    "explanation": "Compound interest is interest calculated on the initial principal and also on the accumulated interest of previous periods."
+},
+{
+    "question": "What is a budget?",
+    "options": ["A plan for spending and saving money","A type of investment","A loan from a bank","A bill from a store"],
+    "answer": "A plan for spending and saving money",
+    "explanation": "A budget is a financial plan that outlines expected income and expenses over a period."
+},
+{
+    "question": "What does ATM stand for?",
+    "options": ["Automated Teller Machine","Automated Transfer Machine","Automatic Teller Management","Automatic Transfer Management"],
+    "answer": "Automated Teller Machine",
+    "explanation": "ATM stands for Automated Teller Machine, which allows customers to perform banking transactions without human interaction."
+},
+{
+    "question": "What is a credit score?",
+    "options": ["A type of bank account","A number that represents your creditworthiness","A government ID","A type of investment"],
+    "answer": "A number that represents your creditworthiness",
+    "explanation": "A credit score is a numerical expression based on a statistical analysis of a person's credit files, representing the creditworthiness of that person."
+},
+{
+    "question": "What is a stock?",
+    "options": ["A type of bond","A share of ownership in a company","A type of loan","A government savings account"],
+    "answer": "A share of ownership in a company",
+    "explanation": "Stock represents ownership in a corporation and entitles the owner to a portion of the corporation's assets and earnings."
+},
+{
+    "question": "What is inflation?",
+    "options": ["A decrease in the general price level","An increase in the general price level","A stable price level","The price of stocks increasing"],
+    "answer": "An increase in the general price level",
+    "explanation": "Inflation is the rate at which the general level of prices for goods and services is rising, and subsequently, purchasing power is falling."
+},
+{
+    "question": "What is a debit card?",
+    "options": ["A card that borrows money","A card linked directly to your bank account","A card used for credit only","A card for international travel"],
+    "answer": "A card linked directly to your bank account",
+    "explanation": "A debit card allows you to spend money directly from your checking account."
+},
+{
+    "question": "What is a loan?",
+    "options": ["Money you give away","Money you borrow and must repay","Money you earn from investments","Money you save in a bank"],
+    "answer": "Money you borrow and must repay",
+    "explanation": "A loan is an amount of money that is borrowed and must be repaid, usually with interest."
+},
+{
+    "question": "What is interest?",
+    "options": ["The cost of borrowing money","A type of tax","The price of a stock","The amount of money in your bank account"],
+    "answer": "The cost of borrowing money",
+    "explanation": "Interest is the charge for the privilege of borrowing money, typically expressed as an annual percentage rate (APR)."
+},
+{
+    "question": "What is a bank statement?",
+    "options": ["A summary of your account activity","A loan application form","A list of stock prices","A government document"],
+    "answer": "A summary of your account activity",
+    "explanation": "A bank statement is a summary of all the transactions that have occurred in your bank account over a specific period."
+},
+{
+    "question": "What is the purpose of insurance?",
+    "options": ["To guarantee a profit","To protect against financial loss","To increase your credit score","To avoid paying taxes"],
+    "answer": "To protect against financial loss",
+    "explanation": "Insurance provides financial protection against unexpected events, such as accidents, illness, or property damage."
+},
+{
+    "question": "What is saving money?",
+    "options": ["Spending all your money","Putting money aside for future use","Borrowing money from a bank","Investing in the stock market"],
+    "answer": "Putting money aside for future use",
+    "explanation": "Saving money is the act of putting money aside for future use, rather than spending it immediately."
+},
+{
+    "question": "What is a dividend?",
+    "options": ["A type of loan","A payment made by a company to its shareholders","A government tax","A fee charged by a bank"],
+    "answer": "A payment made by a company to its shareholders",
+    "explanation": "A dividend is a distribution of a portion of a company's earnings, decided by the board of directors, to a class of its shareholders."
+},
+{
+    "question": "What does APR stand for?",
+    "options": ["Annual Percentage Rate","Annual Payment Return","Average Prime Rate","Asset Protection Rating"],
+    "answer": "Annual Percentage Rate",
+    "explanation": "APR stands for Annual Percentage Rate, which is the annual rate charged for borrowing or earned through an investment."
+},
+{
+    "question": "What is a bond?",
+    "options": ["A type of stock","A loan you make to a company or government","A type of currency","A real estate investment"],
+    "answer": "A loan you make to a company or government",
+    "explanation": "A bond is a fixed-income instrument that represents a loan made by an investor to a borrower (typically corporate or governmental)."
+},
+{
+    "question": "What is a mortgage?",
+    "options": ["A type of car loan","A loan to buy a house","A type of credit card","A short-term personal loan"],
+    "answer": "A loan to buy a house",
+    "explanation": "A mortgage is a loan secured by real property, usually a house."
+},
+{
+    "question": "What is diversification in investing?",
+    "options": ["Investing in a single stock","Spreading investments across different assets","Keeping all your money in cash","Borrowing heavily to invest"],
+    "answer": "Spreading investments across different assets",
+    "explanation": "Diversification is a risk management technique that mixes a wide variety of investments within a portfolio to minimize the impact of any single investment on the overall portfolio return."
+},
+{
+    "question": "What is a credit union?",
+    "options": ["A type of insurance company","A non-profit financial cooperative","A government agency","A stock brokerage firm"],
+    "answer": "A non-profit financial cooperative",
+    "explanation": "A credit union is a member-owned, not-for-profit financial cooperative that provides banking services to its members."
+},
+{
+    "question": "What is a PIN?",
+    "options": ["Personal Identification Number","Public Index Number","Private Investment Note","Payment Identification Name"],
+    "answer": "Personal Identification Number",
+    "explanation": "PIN stands for Personal Identification Number, a secret numeric password shared between a user and a system that can be used to authenticate the user to the system."
+},
+{
+    "question": "What is a recession?",
+    "options": ["A period of economic growth","A period of economic decline","A stable economic period","A period of high inflation"],
+    "answer": "A period of economic decline",
+    "explanation": "A recession is a significant decline in economic activity spread across the economy, lasting more than a few months."
+},
+{
+    "question": "What is a lease?",
+    "options": ["Buying something outright","Renting something for a period of time","Giving something away for free","Selling something you own"],
+    "answer": "Renting something for a period of time",
+    "explanation": "A lease is a contractual agreement calling for the lessee (user) to pay the lessor (owner) for use of an asset."
+},
+{
+    "question": "What is a tax?",
+    "options": ["A voluntary donation to the government","A mandatory payment to the government","A form of investment","A type of loan"],
+    "answer": "A mandatory payment to the government",
+    "explanation": "A tax is a mandatory financial charge or some other type of levy imposed upon a taxpayer by a governmental organization in order to fund various public expenditures."
+},
+{
+    "question": "What is a will?",
+    "options": ["A legal document outlining how assets should be distributed after death","A document outlining current income","A list of expenses","A type of investment account"],
+    "answer": "A legal document outlining how assets should be distributed after death",
+    "explanation": "A will is a legal document that expresses a person's wishes as to how their property is to be distributed after their death and as to which person is to manage the property until its final distribution."
+},
+{
+    "question": "What is collateral?",
+    "options": ["An investment strategy","An asset pledged as security for a loan","A type of insurance policy","A savings account"],
+    "answer": "An asset pledged as security for a loan",
+    "explanation": "Collateral is an asset that a borrower offers to a lender to secure a loan. If the borrower fails to repay the loan, the lender can seize the collateral."
+},
+{
+    "question": "What is the difference between needs and wants?",
+    "options": ["Needs are essential for survival, wants are desires","Needs are desires, wants are essential for survival","They are the same thing","Neither is necessary"],
+    "answer": "Needs are essential for survival, wants are desires",
+    "explanation": "Needs are things that are essential for survival (like food, shelter, and clothing), while wants are things that we desire but are not essential for survival (like entertainment, luxury items, etc.)."
+},
+{
+    "question": "What is identity theft?",
+    "options": ["Borrowing money from a friend","Stealing someone's personal information","Giving away free items","Selling used goods online"],
+    "answer": "Stealing someone's personal information",
+    "explanation": "Identity theft occurs when someone steals your personal information, such as your name, Social Security number, or credit card details, and uses it without your permission."
+},
+{
+    "question": "What is a landlord?",
+    "options": ["Someone who borrows money","Someone who rents property to others","Someone who builds houses","Someone who sells cars"],
+    "answer": "Someone who rents property to others",
+    "explanation": "A landlord is a person or company that owns property and rents it out to tenants."
+},
+{
+    "question": "What is net pay?",
+    "options": ["The total amount of money earned before deductions","The amount of money received after deductions","A type of investment","A government benefit"],
+    "answer": "The amount of money received after deductions",
+    "explanation": "Net pay is the amount of money you receive after all taxes, insurance payments, and other deductions are taken out of your gross pay."
+},
+{
+    "question": "What is a 401(k)?",
+    "options": ["A type of checking account","A retirement savings plan sponsored by an employer","A government grant program","A short-term loan"],
+    "answer": "A retirement savings plan sponsored by an employer",
+    "explanation": "A 401(k) is a retirement savings plan sponsored by an employer. It allows employees to save and invest a portion of their paycheck before taxes are taken out."
+}
+]

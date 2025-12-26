@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is a group of musicians playing together called?",
+    "options": ["A. Solo","B. Band","C. Duet","D. Trio"],
+    "answer": "B. Band",
+    "explanation": "A band is a group of musicians playing instruments together."
+},
+{
+    "question": "What musical instrument has black and white keys?",
+    "options": ["A. Guitar","B. Trumpet","C. Piano","D. Drums"],
+    "answer": "C. Piano",
+    "explanation": "The piano is a keyboard instrument with black and white keys."
+},
+{
+    "question": "Which of these is a type of music genre?",
+    "options": ["A. Table","B. Rock","C. Chair","D. Book"],
+    "answer": "B. Rock",
+    "explanation": "Rock is a popular genre of music."
+},
+{
+    "question": "What is the person who sings a song called?",
+    "options": ["A. Author","B. Singer","C. Dancer","D. Painter"],
+    "answer": "B. Singer",
+    "explanation": "A singer is someone who uses their voice to create music."
+},
+{
+    "question": "What do you call a song with no words?",
+    "options": ["A. Silent","B. Instrumental","C. Poem","D. Story"],
+    "answer": "B. Instrumental",
+    "explanation": "Instrumental music is performed by instruments only."
+},
+{
+    "question": "Which instrument is played by blowing air into it?",
+    "options": ["A. Guitar","B. Violin","C. Flute","D. Drums"],
+    "answer": "C. Flute",
+    "explanation": "A flute is a wind instrument played by blowing air across an opening."
+},
+{
+    "question": "What is a device used to play music from a CD?",
+    "options": ["A. Television","B. Radio","C. CD player","D. Computer"],
+    "answer": "C. CD player",
+    "explanation": "A CD player is designed to play music stored on compact discs."
+},
+{
+    "question": "Which of these is a percussion instrument?",
+    "options": ["A. Trumpet","B. Guitar","C. Drums","D. Flute"],
+    "answer": "C. Drums",
+    "explanation": "Drums are percussion instruments that are hit to create sound."
+},
+{
+    "question": "What is a collection of songs called?",
+    "options": ["A. Novel","B. Album","C. Painting","D. Statue"],
+    "answer": "B. Album",
+    "explanation": "An album is a collection of related audio tracks."
+},
+{
+    "question": "Which of these is a string instrument?",
+    "options": ["A. Piano","B. Violin","C. Flute","D. Trumpet"],
+    "answer": "B. Violin",
+    "explanation": "A violin is a string instrument played with a bow."
+},
+{
+    "question": "What is a high-pitched singing voice called?",
+    "options": ["A. Bass","B. Tenor","C. Soprano","D. Baritone"],
+    "answer": "C. Soprano",
+    "explanation": "Soprano is a type of classical singing voice and has the highest vocal range of all voice types."
+},
+{
+    "question": "What do you use to listen to music privately?",
+    "options": ["A. Television","B. Headphones","C. Radio","D. Projector"],
+    "answer": "B. Headphones",
+    "explanation": "Headphones allow you to listen to audio without disturbing others."
+},
+{
+    "question": "Which of these musical terms means 'slowly'?",
+    "options": ["A. Allegro","B. Presto","C. Adagio","D. Vivace"],
+    "answer": "C. Adagio",
+    "explanation": "Adagio is an Italian term for playing music slowly."
+},
+{
+    "question": "Which animal is often associated with blues music?",
+    "options": ["A. Cat","B. Dog","C. Bird","D. Horse"],
+    "answer": "B. Dog",
+    "explanation": "Hound Dog, a blues standard, can be associated with blues music and the feeling of loneliness."
+},
+{
+    "question": "What is a musical note that gets one beat called?",
+    "options": ["A. Whole note","B. Half note","C. Quarter note","D. Eighth note"],
+    "answer": "C. Quarter note",
+    "explanation": "A quarter note represents one beat in standard musical notation."
+},
+{
+    "question": "What is it called when a group sings without instruments?",
+    "options": ["A. Solo","B. Duet","C. A cappella","D. Symphony"],
+    "answer": "C. A cappella",
+    "explanation": "A cappella music is vocal music performed without instrumental accompaniment."
+},
+{
+    "question": "What do you call the written form of music?",
+    "options": ["A. Lyrics","B. Score","C. Script","D. Poem"],
+    "answer": "B. Score",
+    "explanation": "A musical score is a written notation of a musical composition."
+},
+{
+    "question": "Which of these is a type of dance music?",
+    "options": ["A. Country","B. Waltz","C. Blues","D. Classical"],
+    "answer": "B. Waltz",
+    "explanation": "The waltz is a danceable music genre, commonly in triple meter."
+},
+{
+    "question": "What is the main part of a song called?",
+    "options": ["A. Intro","B. Chorus","C. Outro","D. Bridge"],
+    "answer": "B. Chorus",
+    "explanation": "The chorus is the most repeated section of the song, often containing the main idea."
+},
+{
+    "question": "What is a famous type of guitar?",
+    "options": ["A. Oboe","B. Violin","C. Electric","D. Trumpet"],
+    "answer": "C. Electric",
+    "explanation": "The electric guitar is a very popular type of guitar which uses electronics to amplify the sound."
+},
+{
+    "question": "What device is used to amplify sound?",
+    "options": ["A. Microphone","B. Telescope","C. Microscope","D. Calculator"],
+    "answer": "A. Microphone",
+    "explanation": "A microphone converts sound waves into an electrical signal."
+},
+{
+    "question": "Which of these is a woodwind instrument?",
+    "options": ["A. Trumpet","B. Trombone","C. Clarinet","D. Tuba"],
+    "answer": "C. Clarinet",
+    "explanation": "A clarinet is a woodwind instrument using a reed to produce sound."
+},
+{
+    "question": "What is a song that tells a story called?",
+    "options": ["A. Ballad","B. Anthem","C. Hymn","D. Jingle"],
+    "answer": "A. Ballad",
+    "explanation": "A ballad is a narrative song, telling a story often with romantic themes."
+},
+{
+    "question": "What is music that is created for movies called?",
+    "options": ["A. Soundtrack","B. Playlist","C. Concert","D. Recording"],
+    "answer": "A. Soundtrack",
+    "explanation": "The soundtrack is the recorded music accompanying and synchronized to the images of a motion picture."
+},
+{
+    "question": "What is a short, catchy tune used in advertising called?",
+    "options": ["A. Opera","B. Jingle","C. Symphony","D. Sonata"],
+    "answer": "B. Jingle",
+    "explanation": "A jingle is a short song or tune used in advertising and for other commercial uses."
+},
+{
+    "question": "What is the person who leads an orchestra called?",
+    "options": ["A. Soloist","B. Conductor","C. Composer","D. Instrumentalist"],
+    "answer": "B. Conductor",
+    "explanation": "The conductor leads the orchestra and ensures proper execution of the music."
+},
+{
+    "question": "What is a religious song called?",
+    "options": ["A. Pop song","B. Hymn","C. Rock song","D. Love song"],
+    "answer": "B. Hymn",
+    "explanation": "A hymn is a religious song or poem of praise to God."
+},
+{
+    "question": "What is a musical performance in front of an audience called?",
+    "options": ["A. Rehearsal","B. Concert","C. Practice","D. Session"],
+    "answer": "B. Concert",
+    "explanation": "A concert is a live musical performance in front of an audience."
+},
+{
+    "question": "What kind of music uses rapping?",
+    "options": ["A. Classical","B. Country","C. Hip hop","D. Pop"],
+    "answer": "C. Hip hop",
+    "explanation": "Hip hop music commonly features rapping, also known as MCing."
+},
+{
+    "question": "What is a group of singers called?",
+    "options": ["A. Orchestra","B. Choir","C. Band","D. Ensemble"],
+    "answer": "B. Choir",
+    "explanation": "A choir is a group of people singing together."
+}
+]

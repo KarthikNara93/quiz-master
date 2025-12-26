@@ -1,0 +1,182 @@
+[
+{
+    "question": "The Ring of Fire, known for its seismic activity, is primarily associated with which ocean?",
+    "options": ["A. Atlantic Ocean","B. Arctic Ocean","C. Indian Ocean","D. Pacific Ocean"],
+    "answer": "D. Pacific Ocean",
+    "explanation": "The Ring of Fire is a major area in the basin of the Pacific Ocean where many earthquakes and volcanic eruptions occur."
+},
+{
+    "question": "Which tectonic plate is primarily responsible for the formation of the Andes Mountains?",
+    "options": ["A. Eurasian Plate","B. North American Plate","C. Nazca Plate","D. African Plate"],
+    "answer": "C. Nazca Plate",
+    "explanation": "The Andes Mountains are a result of the Nazca Plate subducting beneath the South American Plate."
+},
+{
+    "question": "What is the deepest point in the Southern Ocean?",
+    "options": ["A. Challenger Deep","B. Horizon Deep","C. Molloy Deep","D. Planet Nine Deep"],
+    "answer": "B. Horizon Deep",
+    "explanation": "The Horizon Deep in the South Sandwich Trench is the deepest point in the Southern Ocean."
+},
+{
+    "question": "The Altiplano, a high plateau in South America, is primarily located in which country?",
+    "options": ["A. Brazil","B. Argentina","C. Bolivia","D. Chile"],
+    "answer": "C. Bolivia",
+    "explanation": "While the Altiplano extends into Peru, Argentina, and Chile, the majority of its area lies within Bolivia."
+},
+{
+    "question": "Which of the following straits connects the Black Sea and the Sea of Azov?",
+    "options": ["A. Strait of Kerch","B. Bosporus Strait","C. Dardanelles Strait","D. Strait of Gibraltar"],
+    "answer": "A. Strait of Kerch",
+    "explanation": "The Strait of Kerch is a narrow strait that connects the Black Sea and the Sea of Azov, separating the Crimean Peninsula from the Russian mainland."
+},
+{
+    "question": "What type of climate is typically found in regions dominated by the Intertropical Convergence Zone (ITCZ)?",
+    "options": ["A. Arid Climate","B. Mediterranean Climate","C. Tropical Rainforest Climate","D. Tundra Climate"],
+    "answer": "C. Tropical Rainforest Climate",
+    "explanation": "The ITCZ is characterized by rising air and heavy rainfall, leading to tropical rainforest climates in regions near the equator."
+},
+{
+    "question": "Which country is home to the Rub' al Khali, also known as the Empty Quarter, one of the largest sand deserts in the world?",
+    "options": ["A. Egypt","B. Iran","C. Saudi Arabia","D. Iraq"],
+    "answer": "C. Saudi Arabia",
+    "explanation": "The Rub' al Khali is primarily located in Saudi Arabia, covering a large portion of the Arabian Peninsula."
+},
+{
+    "question": "The Wallace Line, a biogeographical boundary, separates the fauna of which two regions?",
+    "options": ["A. Australia and Antarctica","B. Asia and Australia","C. North America and Asia","D. Europe and Africa"],
+    "answer": "B. Asia and Australia",
+    "explanation": "The Wallace Line separates the ecozones of Asia and Australia, marking a distinct difference in animal species."
+},
+{
+    "question": "What is the primary cause of the formation of fjords?",
+    "options": ["A. Volcanic Activity","B. Glacial Erosion","C. Tectonic Uplift","D. Wind Deposition"],
+    "answer": "B. Glacial Erosion",
+    "explanation": "Fjords are formed by glacial erosion, where glaciers carve out deep, U-shaped valleys that are later flooded by the sea."
+},
+{
+    "question": "Which of the following is the largest atoll in the world?",
+    "options": ["A. Bikini Atoll","B. Kwajalein Atoll","C. Aldabra Atoll","D. Great Chagos Bank"],
+    "answer": "D. Great Chagos Bank",
+    "explanation": "The Great Chagos Bank, part of the Chagos Archipelago, is the largest atoll structure in the world."
+},
+{
+    "question": "The Pamir Knot, a complex orographic feature, is located at the intersection of which mountain ranges?",
+    "options": ["A. Andes, Rockies, Alps","B. Himalayas, Tian Shan, Karakoram, Hindu Kush","C. Ural, Caucasus, Pyrenees","D. Atlas, Drakensberg, Ghats"],
+    "answer": "B. Himalayas, Tian Shan, Karakoram, Hindu Kush",
+    "explanation": "The Pamir Knot is a complex zone where the Himalayas, Tian Shan, Karakoram, and Hindu Kush mountain ranges converge."
+},
+{
+    "question": "What is the name of the cold ocean current that flows along the west coast of South America?",
+    "options": ["A. Gulf Stream","B. Kuroshio Current","C. Humboldt Current","D. Labrador Current"],
+    "answer": "C. Humboldt Current",
+    "explanation": "The Humboldt Current, also known as the Peru Current, is a cold, low-salinity ocean current that flows north along the west coast of South America."
+},
+{
+    "question": "Which of the following countries is entirely located on the Balkan Peninsula?",
+    "options": ["A. Greece","B. Bulgaria","C. Albania","D. Slovenia"],
+    "answer": "C. Albania",
+    "explanation": "Albania is the only country that is entirely located within the Balkan Peninsula."
+},
+{
+    "question": "What is the primary factor responsible for the formation of the Sahara Desert?",
+    "options": ["A. Rain Shadow Effect","B. Latitude and Atmospheric Circulation","C. Continental Drift","D. Volcanic Activity"],
+    "answer": "B. Latitude and Atmospheric Circulation",
+    "explanation": "The Sahara Desert's formation is largely due to its location at around 30 degrees latitude, where descending air from the Hadley cell creates a high-pressure zone with low rainfall."
+},
+{
+    "question": "The Kuril-Kamchatka Trench is primarily associated with which type of plate boundary?",
+    "options": ["A. Divergent Boundary","B. Transform Boundary","C. Convergent Boundary (Subduction)","D. Hotspot Volcanism"],
+    "answer": "C. Convergent Boundary (Subduction)",
+    "explanation": "The Kuril-Kamchatka Trench is formed by the subduction of the Pacific Plate beneath the Okhotsk Plate, a type of convergent boundary."
+},
+{
+    "question": "Which of the following rivers is the longest river in Southeast Asia?",
+    "options": ["A. Mekong River","B. Irrawaddy River","C. Red River","D. Salween River"],
+    "answer": "A. Mekong River",
+    "explanation": "The Mekong River is the longest river in Southeast Asia, flowing through several countries including China, Myanmar, Laos, Thailand, Cambodia, and Vietnam."
+},
+{
+    "question": "What is the term for the study of the spatial distribution of diseases?",
+    "options": ["A. Demography","B. Epidemiology","C. Cartography","D. Geomorphology"],
+    "answer": "B. Epidemiology",
+    "explanation": "Epidemiology is the study and analysis of the distribution, patterns and determinants of health and disease conditions in defined populations."
+},
+{
+    "question": "Which of these lakes is the largest by surface area?",
+    "options": ["A. Lake Superior","B. Lake Victoria","C. Caspian Sea","D. Lake Michigan"],
+    "answer": "C. Caspian Sea",
+    "explanation": "The Caspian Sea is the largest lake by surface area and is technically a landlocked sea."
+},
+{
+    "question": "The Cape Horn is located off the coast of which South American country?",
+    "options": ["A. Brazil","B. Argentina","C. Chile","D. Peru"],
+    "answer": "C. Chile",
+    "explanation": "Cape Horn, the southernmost headland of the Tierra del Fuego archipelago, is located in Chile."
+},
+{
+    "question": "What is the name of the wind that blows from the Sahara Desert toward the Amazon Basin, carrying nutrient-rich dust?",
+    "options": ["A. Harmattan","B. Sirocco","C. Haboob","D. Calima"],
+    "answer": "D. Calima",
+    "explanation": "The Calima is a Saharan dust storm that carries dust particles across the Atlantic Ocean to the Amazon Basin, providing essential nutrients for the rainforest."
+},
+{
+    "question": "Which sea is bordered by nine countries?",
+    "options": ["A. Mediterranean Sea","B. Caribbean Sea","C. Black Sea","D. Baltic Sea"],
+    "answer": "D. Baltic Sea",
+    "explanation": "The Baltic Sea is bordered by nine countries: Denmark, Estonia, Finland, Germany, Latvia, Lithuania, Poland, Russia and Sweden."
+},
+{
+    "question": "What type of vegetation is most commonly found in the Pampas region of South America?",
+    "options": ["A. Tropical Rainforest","B. Temperate Grassland","C. Boreal Forest","D. Desert Scrub"],
+    "answer": "B. Temperate Grassland",
+    "explanation": "The Pampas are temperate grasslands, characterized by grasses and herbaceous plants, with few trees or shrubs."
+},
+{
+    "question": "What is the name given to the transition zone between two different plant communities, such as a forest and grassland?",
+    "options": ["A. Biome","B. Ecotone","C. Habitat","D. Niche"],
+    "answer": "B. Ecotone",
+    "explanation": "An ecotone is a transition area between two biomes. It is where two communities meet and integrate."
+},
+{
+    "question": "Which of the following is a significant contributor to the urban heat island effect?",
+    "options": ["A. Increased Vegetation Cover","B. Use of Reflective Building Materials","C. Dark Impervious Surfaces","D. Promotion of Green Spaces"],
+    "answer": "C. Dark Impervious Surfaces",
+    "explanation": "Dark, impervious surfaces like asphalt and dark roofs absorb and retain more solar radiation, contributing to the urban heat island effect."
+},
+{
+    "question": "Which mountain range is known as the 'Roof of the World'?",
+    "options": ["A. Andes","B. Himalayas","C. Rockies","D. Alps"],
+    "answer": "B. Himalayas",
+    "explanation": "The Himalayas are referred to as the 'Roof of the World' due to their extreme height and the Tibetan Plateau situated within them."
+},
+{
+    "question": "What is the name for a stream or river that flows into a larger river?",
+    "options": ["A. Estuary","B. Tributary","C. Delta","D. Confluence"],
+    "answer": "B. Tributary",
+    "explanation": "A tributary is a stream or river that flows into a larger river or lake."
+},
+{
+    "question": "Which gas is most responsible for absorbing ultraviolet radiation in the stratosphere?",
+    "options": ["A. Carbon Dioxide","B. Methane","C. Ozone","D. Water Vapor"],
+    "answer": "C. Ozone",
+    "explanation": "The ozone layer in the stratosphere absorbs a significant portion of the Sun's harmful ultraviolet radiation."
+},
+{
+    "question": "Which of the following is the most abundant element in the Earth's crust by weight?",
+    "options": ["A. Iron","B. Silicon","C. Oxygen","D. Aluminum"],
+    "answer": "C. Oxygen",
+    "explanation": "Oxygen is the most abundant element in the Earth's crust, comprising approximately 46.6% of its weight."
+},
+{
+    "question": "What is the term for the long-term average weather pattern in a specific area?",
+    "options": ["A. Weather","B. Climate","C. Meteorology","D. Atmosphere"],
+    "answer": "B. Climate",
+    "explanation": "Climate refers to the long-term average weather conditions in a particular region, typically over a period of 30 years or more."
+},
+{
+    "question": "The 'roaring forties' and 'furious fifties' are wind patterns associated with which latitude?",
+    "options": ["A. Equatorial","B. Tropical","C. Mid-latitude","D. High-latitude"],
+    "answer": "C. Mid-latitude",
+    "explanation": "The 'roaring forties' (40°S) and 'furious fifties' (50°S) are strong westerly winds found in the mid-latitudes of the Southern Hemisphere."
+}
+]

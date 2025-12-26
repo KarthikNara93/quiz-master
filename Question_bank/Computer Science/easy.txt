@@ -1,0 +1,182 @@
+[
+{
+    "question": "What does CPU stand for?",
+    "options": ["Central Processing Unit","Computer Programming Unit","Central Program Unit","Computer Processing Unit"],
+    "answer": "Central Processing Unit",
+    "explanation": "CPU stands for Central Processing Unit, which is the main processor of a computer."
+},
+{
+    "question": "What is RAM?",
+    "options": ["Readily Available Memory","Random Access Memory","Read Access Memory","Really Advanced Memory"],
+    "answer": "Random Access Memory",
+    "explanation": "RAM stands for Random Access Memory, a type of computer memory that can be accessed in any order."
+},
+{
+    "question": "What is an operating system?",
+    "options": ["Software that manages computer hardware and software resources","A type of computer game","A hardware component of a computer","A programming language"],
+    "answer": "Software that manages computer hardware and software resources",
+    "explanation": "An operating system manages the computer's resources, including hardware and software."
+},
+{
+    "question": "What is the purpose of a compiler?",
+    "options": ["To translate code into machine language","To run a computer program","To create graphics","To connect to the internet"],
+    "answer": "To translate code into machine language",
+    "explanation": "A compiler translates human-readable code into machine language that a computer can understand."
+},
+{
+    "question": "What does HTML stand for?",
+    "options": ["Hyper Text Markup Language","Home Tool Markup Language","Hyperlink and Text Management Language","Highly Technical Machine Language"],
+    "answer": "Hyper Text Markup Language",
+    "explanation": "HTML stands for Hyper Text Markup Language, the standard markup language for creating web pages."
+},
+{
+    "question": "What is the internet?",
+    "options": ["A global network of computers","A single computer","A type of software","A video game"],
+    "answer": "A global network of computers",
+    "explanation": "The internet is a global network connecting millions of computers."
+},
+{
+    "question": "What is a computer program?",
+    "options": ["A set of instructions for a computer to follow","A hardware component","A type of game","A part of the operating system"],
+    "answer": "A set of instructions for a computer to follow",
+    "explanation": "A computer program is a sequence of instructions that tells a computer what to do."
+},
+{
+    "question": "What is software?",
+    "options": ["A set of programs, procedures, and related documentation associated with a computer system","The physical parts of a computer","The operating system only","The internet"],
+    "answer": "A set of programs, procedures, and related documentation associated with a computer system",
+    "explanation": "Software refers to the programs and data that run on a computer, as opposed to the hardware."
+},
+{
+    "question": "What is a database?",
+    "options": ["An organized collection of data","A type of computer game","A word processing program","A spreadsheet"],
+    "answer": "An organized collection of data",
+    "explanation": "A database is an organized collection of data, usually stored and accessed electronically from a computer system."
+},
+{
+    "question": "What is an algorithm?",
+    "options": ["A step-by-step procedure for solving a problem","A type of computer virus","A hardware component","A type of software license"],
+    "answer": "A step-by-step procedure for solving a problem",
+    "explanation": "An algorithm is a well-defined, step-by-step procedure for solving a problem or accomplishing a task."
+},
+{
+    "question": "What is a variable in programming?",
+    "options": ["A storage location with a name that holds a value","A type of computer virus","A function","A loop"],
+    "answer": "A storage location with a name that holds a value",
+    "explanation": "A variable is a named storage location in a computer's memory that can hold a value, which can be changed during program execution."
+},
+{
+    "question": "What is a function in programming?",
+    "options": ["A block of code that performs a specific task","A type of variable","A compiler","An operating system"],
+    "answer": "A block of code that performs a specific task",
+    "explanation": "A function is a reusable block of code that performs a specific task or set of actions."
+},
+{
+    "question": "What is a loop in programming?",
+    "options": ["A sequence of instructions that is repeated until a condition is met","A type of variable","A function","A compiler"],
+    "answer": "A sequence of instructions that is repeated until a condition is met",
+    "explanation": "A loop is a programming construct that repeats a block of code until a certain condition is satisfied."
+},
+{
+    "question": "What does IDE stand for?",
+    "options": ["Integrated Development Environment","Internet Data Exchange","Interactive Design Element","Internal Data Engine"],
+    "answer": "Integrated Development Environment",
+    "explanation": "IDE stands for Integrated Development Environment, a software application that provides comprehensive facilities to computer programmers for software development."
+},
+{
+    "question": "What is a bit?",
+    "options": ["The smallest unit of data in a computer","A large unit of memory","A type of printer","A central processing unit"],
+    "answer": "The smallest unit of data in a computer",
+    "explanation": "A bit is the smallest unit of data in a computer, representing a binary digit (0 or 1)."
+},
+{
+    "question": "What is a byte?",
+    "options": ["A group of 8 bits","A group of 10 bits","A group of 4 bits","A group of 16 bits"],
+    "answer": "A group of 8 bits",
+    "explanation": "A byte is a unit of digital information that most commonly consists of eight bits."
+},
+{
+    "question": "What does URL stand for?",
+    "options": ["Uniform Resource Locator","Universal Resource Locator","Ultimate Resource Locator","Unified Resource Locator"],
+    "answer": "Uniform Resource Locator",
+    "explanation": "URL stands for Uniform Resource Locator, the address of a resource on the internet."
+},
+{
+    "question": "What is a server?",
+    "options": ["A computer that provides services to other computers","A computer used for gaming","A personal computer","A mobile phone"],
+    "answer": "A computer that provides services to other computers",
+    "explanation": "A server is a computer that provides services, such as data storage, web hosting, or email, to other computers over a network."
+},
+{
+    "question": "What is a client?",
+    "options": ["A computer that requests services from a server","A computer that hosts websites","A powerful mainframe computer","A type of printer"],
+    "answer": "A computer that requests services from a server",
+    "explanation": "A client is a computer or software application that requests services from a server."
+},
+{
+    "question": "What is a network?",
+    "options": ["A group of interconnected computers","A single computer","A set of programs","A type of game"],
+    "answer": "A group of interconnected computers",
+    "explanation": "A network is a group of two or more computer systems linked together to share resources and data."
+},
+{
+    "question": "What does CSS stand for?",
+    "options": ["Cascading Style Sheets","Computer Style Sheets","Creative Style Sheets","Colorful Style Sheets"],
+    "answer": "Cascading Style Sheets",
+    "explanation": "CSS stands for Cascading Style Sheets, a style sheet language used for describing the presentation of a document written in a markup language like HTML."
+},
+{
+    "question": "What is a firewall?",
+    "options": ["A network security system that monitors and controls incoming and outgoing network traffic","A program to create fire","A physical wall around computers","A type of antivirus software"],
+    "answer": "A network security system that monitors and controls incoming and outgoing network traffic",
+    "explanation": "A firewall is a network security system that monitors and controls the incoming and outgoing network traffic based on predetermined security rules."
+},
+{
+    "question": "What is a router?",
+    "options": ["A networking device that forwards data packets between computer networks","A type of computer memory","A central processing unit","A type of display screen"],
+    "answer": "A networking device that forwards data packets between computer networks",
+    "explanation": "A router is a networking device that forwards data packets between computer networks, directing traffic on the internet."
+},
+{
+    "question": "What is debugging?",
+    "options": ["The process of finding and fixing errors in software","Creating computer viruses","Designing user interfaces","Writing documentation"],
+    "answer": "The process of finding and fixing errors in software",
+    "explanation": "Debugging is the process of finding and fixing bugs (errors) in software."
+},
+{
+    "question": "What is an API?",
+    "options": ["Application Programming Interface","Advanced Program Integration","Application Process Interface","Automated Programming Instruction"],
+    "answer": "Application Programming Interface",
+    "explanation": "API stands for Application Programming Interface, a set of routines, protocols, and tools for building software applications."
+},
+{
+    "question": "What is version control?",
+    "options": ["A system that records changes to a file or set of files over time","A tool for creating viruses","A method for designing user interfaces","A way to manage computer hardware"],
+    "answer": "A system that records changes to a file or set of files over time",
+    "explanation": "Version control is a system that records changes to a file or set of files over time so that you can recall specific versions later."
+},
+{
+    "question": "What is machine learning?",
+    "options": ["A type of artificial intelligence that allows computer systems to learn from data","A type of computer hardware","A programming language","A database management system"],
+    "answer": "A type of artificial intelligence that allows computer systems to learn from data",
+    "explanation": "Machine learning is a type of artificial intelligence (AI) that provides computer systems with the ability to learn from data without being explicitly programmed."
+},
+{
+    "question": "What is cloud computing?",
+    "options": ["The delivery of computing services over the internet","Computing on a local computer","Using a physical hard drive","Playing computer games"],
+    "answer": "The delivery of computing services over the internet",
+    "explanation": "Cloud computing is the delivery of computing services—including servers, storage, databases, networking, software, analytics, and intelligence—over the Internet (“the cloud”)."
+},
+{
+    "question": "What is a computer virus?",
+    "options": ["A type of malicious software that can replicate itself","A type of computer hardware","A useful software program","An operating system"],
+    "answer": "A type of malicious software that can replicate itself",
+    "explanation": "A computer virus is a type of malicious software that, when executed, replicates itself by modifying other computer programs and inserting its own code."
+},
+{
+    "question": "What is a GUI?",
+    "options": ["Graphical User Interface","General User Interface","Gaming User Interface","Generalized Utility Interface"],
+    "answer": "Graphical User Interface",
+    "explanation": "GUI stands for Graphical User Interface, a type of user interface that allows users to interact with electronic devices through graphical icons and visual indicators such as secondary notation, as opposed to text-based interfaces."
+}
+]

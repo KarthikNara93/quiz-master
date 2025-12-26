@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which technique allows multiple threads to execute concurrently on a single processor by rapidly switching between them?",
+    "options": ["Multiprocessing","Multitasking","Hyper-threading","Parallel processing"],
+    "answer": "Hyper-threading",
+    "explanation": "Hyper-threading allows a single physical processor core to behave like two virtual cores, enabling concurrent execution of multiple threads."
+},
+{
+    "question": "What is the primary purpose of the CAP theorem in distributed systems?",
+    "options": ["To guarantee data consistency, availability, and partition tolerance simultaneously","To ensure eventual consistency in all distributed databases","To prioritize availability over consistency in network partitions","To provide guidelines for choosing between consistency, availability, and partition tolerance"],
+    "answer": "To provide guidelines for choosing between consistency, availability, and partition tolerance",
+    "explanation": "The CAP theorem states that a distributed system can only guarantee two out of the three properties: Consistency, Availability, and Partition tolerance."
+},
+{
+    "question": "Which garbage collection algorithm is most suitable for applications with short-lived objects and minimal pause times?",
+    "options": ["Mark and Sweep","Generational Garbage Collection","Stop-the-World","Concurrent Mark Sweep"],
+    "answer": "Generational Garbage Collection",
+    "explanation": "Generational garbage collection separates objects into generations based on their age and collects the younger generations more frequently, reducing pause times for short-lived objects."
+},
+{
+    "question": "What is the significance of the Byzantine Generals Problem in distributed computing?",
+    "options": ["It describes the challenge of achieving consensus in a distributed system when some components may be faulty or malicious","It illustrates the difficulty of synchronizing clocks across a network","It highlights the importance of fault tolerance in database systems","It demonstrates the need for secure communication channels in distributed networks"],
+    "answer": "It describes the challenge of achieving consensus in a distributed system when some components may be faulty or malicious",
+    "explanation": "The Byzantine Generals Problem highlights the challenge of achieving agreement in a distributed system when some nodes may be sending false or conflicting information."
+},
+{
+    "question": "Which of the following is a technique for mitigating the impact of cache thrashing?",
+    "options": ["Increasing cache line size","Reducing the associativity of the cache","Padding data structures to avoid false sharing","Disabling caching altogether"],
+    "answer": "Padding data structures to avoid false sharing",
+    "explanation": "Padding data structures ensures that frequently accessed data elements are located in different cache lines, preventing false sharing and reducing cache thrashing."
+},
+{
+    "question": "What is the role of a Merkle tree in blockchain technology?",
+    "options": ["To encrypt transaction data","To efficiently verify the integrity of large datasets","To optimize block propagation across the network","To manage consensus among nodes in the blockchain"],
+    "answer": "To efficiently verify the integrity of large datasets",
+    "explanation": "A Merkle tree is used to summarize all the transactions in a block, allowing efficient verification of the integrity of the data without needing to download the entire block."
+},
+{
+    "question": "Which of the following scheduling algorithms can lead to starvation?",
+    "options": ["First-Come, First-Served (FCFS)","Shortest Job First (SJF)","Round Robin","Priority Scheduling"],
+    "answer": "Priority Scheduling",
+    "explanation": "In priority scheduling, low-priority processes can be indefinitely postponed if higher-priority processes continuously arrive."
+},
+{
+    "question": "What is the purpose of Bloom filters?",
+    "options": ["To store data efficiently in a sorted manner","To probabilistically test whether an element is a member of a set","To filter spam emails based on content analysis","To compress images without loss of information"],
+    "answer": "To probabilistically test whether an element is a member of a set",
+    "explanation": "Bloom filters are space-efficient probabilistic data structures used to test whether an element is a member of a set. They can return false positives but never false negatives."
+},
+{
+    "question": "What is the difference between ACID and BASE properties in database systems?",
+    "options": ["ACID is for relational databases, while BASE is for NoSQL databases","ACID guarantees strong consistency, while BASE favors eventual consistency","ACID is used for transaction processing, while BASE is for data warehousing","ACID is a newer model, while BASE is an older model"],
+    "answer": "ACID guarantees strong consistency, while BASE favors eventual consistency",
+    "explanation": "ACID (Atomicity, Consistency, Isolation, Durability) ensures strong consistency, while BASE (Basically Available, Soft state, Eventually consistent) prioritizes availability and eventual consistency."
+},
+{
+    "question": "Which design pattern is commonly used to decouple an abstraction from its implementation so that the two can vary independently?",
+    "options": ["Singleton","Factory","Bridge","Observer"],
+    "answer": "Bridge",
+    "explanation": "The Bridge pattern decouples an abstraction from its implementation, allowing them to vary independently."
+},
+{
+    "question": "What is the role of a jump table in compiler design?",
+    "options": ["To store symbol table information","To optimize loop unrolling","To implement switch statements efficiently","To manage memory allocation"],
+    "answer": "To implement switch statements efficiently",
+    "explanation": "Jump tables provide a way to efficiently jump to different code blocks based on the value of a variable, typically used to implement switch statements."
+},
+{
+    "question": "What is the significance of the halting problem in computer science?",
+    "options": ["It proves that all algorithms eventually terminate","It demonstrates the limitations of Turing machines","It shows that it is impossible to write a program that can determine whether any given program will halt or run forever","It is related to the NP-completeness of certain problems"],
+    "answer": "It shows that it is impossible to write a program that can determine whether any given program will halt or run forever",
+    "explanation": "The halting problem proves that there is no general algorithm that can determine whether an arbitrary program will halt or run indefinitely."
+},
+{
+    "question": "Which technique is used to resolve hash collisions in hash tables?",
+    "options": ["Binary Search","Linear Probing","Merge Sort","Depth-First Search"],
+    "answer": "Linear Probing",
+    "explanation": "Linear probing is a technique to resolve hash collisions by searching sequentially for the next available slot in the hash table."
+},
+{
+    "question": "What is the purpose of the 'super' keyword in object-oriented programming?",
+    "options": ["To declare a variable as a constant","To access the parent class's methods or constructor","To create a new instance of a class","To define a static method"],
+    "answer": "To access the parent class's methods or constructor",
+    "explanation": "The 'super' keyword is used to access methods and constructors of the parent (or super) class in inheritance."
+},
+{
+    "question": "What is the primary advantage of using a B-tree index over a regular binary search tree index in a database?",
+    "options": ["B-trees support faster insertion and deletion operations","B-trees require less memory space","B-trees are more efficient for in-memory data structures","B-trees are optimized for disk-based storage and reduce the number of disk accesses"],
+    "answer": "B-trees are optimized for disk-based storage and reduce the number of disk accesses",
+    "explanation": "B-trees are designed to minimize the number of disk I/O operations needed to locate data, making them suitable for disk-based databases."
+},
+{
+    "question": "Which of the following is a common use case for message queues?",
+    "options": ["Real-time data processing","Asynchronous task processing","Data warehousing","High-performance computing"],
+    "answer": "Asynchronous task processing",
+    "explanation": "Message queues are commonly used to decouple components of a system, allowing them to communicate asynchronously and handle tasks in the background."
+},
+{
+    "question": "What is the function of a virtual DOM in frameworks like React?",
+    "options": ["To directly manipulate the browser's DOM","To provide server-side rendering capabilities","To optimize performance by minimizing direct DOM manipulations","To create reusable UI components"],
+    "answer": "To optimize performance by minimizing direct DOM manipulations",
+    "explanation": "The virtual DOM is a lightweight representation of the actual DOM, allowing React to efficiently update the UI by minimizing direct manipulations."
+},
+{
+    "question": "What is the difference between white-box testing and black-box testing?",
+    "options": ["White-box testing focuses on functionality, while black-box testing focuses on structure","White-box testing requires knowledge of the internal code, while black-box testing does not","White-box testing is performed by developers, while black-box testing is performed by testers","White-box testing is used for performance testing, while black-box testing is used for security testing"],
+    "answer": "White-box testing requires knowledge of the internal code, while black-box testing does not",
+    "explanation": "White-box testing involves testing the internal structure and code of a software component, whereas black-box testing focuses solely on the input and output behavior without knowledge of the internal implementation."
+},
+{
+    "question": "Which cryptographic primitive is used to ensure data integrity?",
+    "options": ["Encryption","Hashing","Digital Signature","Key Exchange"],
+    "answer": "Hashing",
+    "explanation": "Hashing algorithms, such as SHA-256, produce a fixed-size output that can be used to verify the integrity of data. Any modification to the data will result in a different hash value."
+},
+{
+    "question": "What is the purpose of a circuit breaker pattern?",
+    "options": ["To protect against network latency","To prevent cascading failures in distributed systems","To optimize database query performance","To load balance traffic across multiple servers"],
+    "answer": "To prevent cascading failures in distributed systems",
+    "explanation": "The circuit breaker pattern prevents an application from repeatedly trying to execute an operation that is likely to fail, allowing the system to recover gracefully."
+},
+{
+    "question": "What is the role of the 'malloc' function in C?",
+    "options": ["To deallocate memory","To allocate memory dynamically at runtime","To define a new data type","To perform input/output operations"],
+    "answer": "To allocate memory dynamically at runtime",
+    "explanation": "The 'malloc' function is used to allocate a block of memory from the heap during program execution."
+},
+{
+    "question": "Which sorting algorithm has the best average-case time complexity?",
+    "options": ["Bubble Sort","Insertion Sort","Merge Sort","Selection Sort"],
+    "answer": "Merge Sort",
+    "explanation": "Merge Sort has an average and worst-case time complexity of O(n log n), which is generally better than other comparison-based sorting algorithms."
+},
+{
+    "question": "What is the difference between TCP and UDP?",
+    "options": ["TCP is connectionless, while UDP is connection-oriented","TCP provides reliable data transfer, while UDP does not","TCP is faster than UDP","TCP is used for streaming video, while UDP is used for web browsing"],
+    "answer": "TCP provides reliable data transfer, while UDP does not",
+    "explanation": "TCP (Transmission Control Protocol) provides reliable, ordered, and error-checked delivery of data, while UDP (User Datagram Protocol) is a connectionless protocol that does not guarantee delivery or order."
+},
+{
+    "question": "What is the purpose of a mutex?",
+    "options": ["To allow multiple threads to access a shared resource simultaneously","To synchronize access to a shared resource by multiple threads","To prevent deadlocks in concurrent programs","To manage memory allocation in a multithreaded environment"],
+    "answer": "To synchronize access to a shared resource by multiple threads",
+    "explanation": "A mutex (mutual exclusion) is a synchronization primitive that allows only one thread to access a shared resource at a time, preventing race conditions."
+},
+{
+    "question": "Which type of neural network is commonly used for sequence-to-sequence tasks, such as machine translation?",
+    "options": ["Convolutional Neural Network (CNN)","Recurrent Neural Network (RNN)","Deep Feedforward Network (DFN)","Generative Adversarial Network (GAN)"],
+    "answer": "Recurrent Neural Network (RNN)",
+    "explanation": "Recurrent Neural Networks, especially variants like LSTMs and GRUs, are well-suited for sequence-to-sequence tasks due to their ability to process sequential data."
+},
+{
+    "question": "What is the purpose of Docker?",
+    "options": ["To manage virtual machines","To create and manage containers","To provide a cloud computing platform","To perform data analysis"],
+    "answer": "To create and manage containers",
+    "explanation": "Docker is a platform for developing, shipping, and running applications in containers, which provide a lightweight and portable way to package software and its dependencies."
+},
+{
+    "question": "What is the role of a compiler?",
+    "options": ["To translate high-level code into machine code","To execute high-level code directly","To debug code","To manage memory"],
+    "answer": "To translate high-level code into machine code",
+    "explanation": "A compiler translates source code written in a high-level programming language into machine code that can be executed by a computer."
+},
+{
+    "question": "What is the main advantage of using microservices architecture?",
+    "options": ["Faster development cycles and independent deployments","Simplified codebase and easier maintenance","Reduced complexity compared to monolithic applications","Lower resource consumption"],
+    "answer": "Faster development cycles and independent deployments",
+    "explanation": "Microservices allow teams to develop, deploy, and scale services independently, leading to faster development cycles and increased agility."
+},
+{
+    "question": "What is the purpose of a message authentication code (MAC)?",
+    "options": ["To encrypt a message","To verify the integrity and authenticity of a message","To compress a message","To digitally sign a message"],
+    "answer": "To verify the integrity and authenticity of a message",
+    "explanation": "A MAC is used to ensure that a message has not been tampered with and that it originates from a trusted source."
+},
+{
+    "question": "Which of the following data structures is best suited for implementing a priority queue?",
+    "options": ["Array","Linked List","Binary Search Tree","Heap"],
+    "answer": "Heap",
+    "explanation": "A heap is a tree-based data structure that satisfies the heap property, making it efficient for retrieving the minimum (or maximum) element, which is essential for priority queues."
+}
+]

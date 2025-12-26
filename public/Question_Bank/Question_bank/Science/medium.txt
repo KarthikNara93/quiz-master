@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the process by which plants convert light energy into chemical energy?",
+    "options": ["Respiration", "Photosynthesis", "Transpiration", "Fermentation"],
+    "answer": "Photosynthesis",
+    "explanation": "Photosynthesis is the process where plants use sunlight, water, and carbon dioxide to create oxygen and energy in the form of sugar (glucose)."
+},
+{
+    "question": "Which gas is most abundant in Earth's atmosphere?",
+    "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+    "answer": "Nitrogen",
+    "explanation": "Nitrogen makes up approximately 78% of Earth's atmosphere."
+},
+{
+    "question": "What is the smallest unit of an element that retains its chemical properties?",
+    "options": ["Molecule", "Compound", "Atom", "Ion"],
+    "answer": "Atom",
+    "explanation": "An atom is the basic building block of matter and the smallest unit of an element that can exist."
+},
+{
+    "question": "What is the name for the energy stored in the bonds of chemical compounds?",
+    "options": ["Kinetic energy", "Potential energy", "Thermal energy", "Nuclear energy"],
+    "answer": "Potential energy",
+    "explanation": "Potential energy is stored energy that can be released later, often as kinetic energy. In chemical bonds, it's stored due to the arrangement of atoms."
+},
+{
+    "question": "What is the name of the force that opposes motion between two surfaces in contact?",
+    "options": ["Gravity", "Inertia", "Friction", "Momentum"],
+    "answer": "Friction",
+    "explanation": "Friction is a force that resists motion between two surfaces that are touching."
+},
+{
+    "question": "Which of the following is NOT a state of matter?",
+    "options": ["Solid", "Liquid", "Gas", "Plasma"],
+    "answer": "Plasma",
+    "explanation": "Plasma is often considered a state of matter along with solid, liquid, and gas."
+},
+{
+    "question": "What is the process by which a liquid changes into a gas?",
+    "options": ["Condensation", "Sublimation", "Evaporation", "Deposition"],
+    "answer": "Evaporation",
+    "explanation": "Evaporation is the process where a liquid turns into a gas due to an increase in temperature or pressure."
+},
+{
+    "question": "What type of energy is associated with the movement of electrons?",
+    "options": ["Thermal energy", "Chemical energy", "Electrical energy", "Nuclear energy"],
+    "answer": "Electrical energy",
+    "explanation": "Electrical energy is the energy associated with the flow of electric charge, typically electrons."
+},
+{
+    "question": "Which organelle is responsible for generating energy in eukaryotic cells?",
+    "options": ["Ribosome", "Endoplasmic reticulum", "Mitochondrion", "Golgi apparatus"],
+    "answer": "Mitochondrion",
+    "explanation": "Mitochondria are often called the 'powerhouses' of the cell because they generate most of the cell's supply of ATP (chemical energy)."
+},
+{
+    "question": "What is the function of the human body's skeletal system?",
+    "options": ["Pumping blood", "Filtering waste", "Providing support and protection", "Digesting food"],
+    "answer": "Providing support and protection",
+    "explanation": "The skeletal system provides support, protects internal organs, allows for movement, and produces blood cells."
+},
+{
+    "question": "What is the name for the change in inherited characteristics of a population over successive generations?",
+    "options": ["Mutation", "Adaptation", "Evolution", "Speciation"],
+    "answer": "Evolution",
+    "explanation": "Evolution is the gradual change in the characteristics of a species over time."
+},
+{
+    "question": "What is the name of the blood vessels that carry blood away from the heart?",
+    "options": ["Veins", "Arteries", "Capillaries", "Venules"],
+    "answer": "Arteries",
+    "explanation": "Arteries carry oxygenated blood away from the heart to the rest of the body (except for the pulmonary artery)."
+},
+{
+    "question": "What is the process by which animals maintain a stable internal environment?",
+    "options": ["Osmosis", "Diffusion", "Homeostasis", "Metabolism"],
+    "answer": "Homeostasis",
+    "explanation": "Homeostasis is the ability of an organism to maintain a stable internal environment despite changes in external conditions."
+},
+{
+    "question": "What is the name for a community of interacting organisms and their physical environment?",
+    "options": ["Population", "Ecosystem", "Biome", "Habitat"],
+    "answer": "Ecosystem",
+    "explanation": "An ecosystem is a community of living organisms (plants, animals, and microbes) in conjunction with the nonliving components of their environment (air, water, and mineral soil), interacting as a system."
+},
+{
+    "question": "What is the chemical symbol for water?",
+    "options": ["CO2", "NaCl", "H2O", "O2"],
+    "answer": "H2O",
+    "explanation": "H2O represents two hydrogen atoms and one oxygen atom bonded together, which is the chemical formula for water."
+},
+{
+    "question": "What is the SI unit of force?",
+    "options": ["Joule", "Watt", "Newton", "Pascal"],
+    "answer": "Newton",
+    "explanation": "The Newton (N) is the standard unit of force in the International System of Units (SI)."
+},
+{
+    "question": "What is the name for the negatively charged particles that orbit the nucleus of an atom?",
+    "options": ["Protons", "Neutrons", "Electrons", "Ions"],
+    "answer": "Electrons",
+    "explanation": "Electrons are negatively charged particles that orbit the nucleus of an atom."
+},
+{
+    "question": "What is the process by which heat is transferred through direct contact?",
+    "options": ["Convection", "Radiation", "Conduction", "Insulation"],
+    "answer": "Conduction",
+    "explanation": "Conduction is the transfer of heat through a material by direct contact."
+},
+{
+    "question": "What is the name of the Earth's outermost layer?",
+    "options": ["Mantle", "Crust", "Core", "Asthenosphere"],
+    "answer": "Crust",
+    "explanation": "The Earth's crust is the outermost solid shell of the planet."
+},
+{
+    "question": "Which planet is known as the 'Red Planet'?",
+    "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+    "answer": "Mars",
+    "explanation": "Mars appears reddish due to iron oxide (rust) on its surface."
+},
+{
+    "question": "What type of cloud is associated with thunderstorms?",
+    "options": ["Cirrus", "Stratus", "Cumulus", "Cumulonimbus"],
+    "answer": "Cumulonimbus",
+    "explanation": "Cumulonimbus clouds are large, towering clouds that can produce thunderstorms, heavy rain, hail, and even tornadoes."
+},
+{
+    "question": "What is the study of heredity and variation of inherited characteristics?",
+    "options": ["Ecology", "Genetics", "Physiology", "Zoology"],
+    "answer": "Genetics",
+    "explanation": "Genetics is the scientific study of genes, heredity, and variation in living organisms."
+},
+{
+    "question": "What is the name of the process where plants release water vapor into the atmosphere?",
+    "options": ["Condensation", "Evaporation", "Precipitation", "Transpiration"],
+    "answer": "Transpiration",
+    "explanation": "Transpiration is the process by which moisture is carried through plants from roots to small pores on the underside of leaves, where it changes to vapor and is released to the atmosphere."
+},
+{
+    "question": "Which of the following is a renewable energy source?",
+    "options": ["Coal", "Natural Gas", "Petroleum", "Solar"],
+    "answer": "Solar",
+    "explanation": "Solar energy is renewable because it is derived from the sun, which is a virtually inexhaustible source of energy."
+},
+{
+    "question": "What is the function of enzymes in biological systems?",
+    "options": ["Store genetic information", "Speed up chemical reactions", "Transport oxygen", "Provide structural support"],
+    "answer": "Speed up chemical reactions",
+    "explanation": "Enzymes act as catalysts, accelerating the rate of chemical reactions in living organisms."
+},
+{
+    "question": "What is the process of nuclear fission?",
+    "options": ["Combining light nuclei", "Splitting a heavy nucleus", "Generating heat from friction", "Creating a magnetic field"],
+    "answer": "Splitting a heavy nucleus",
+    "explanation": "Nuclear fission is the process in which the nucleus of an atom splits into two or more smaller nuclei, releasing a large amount of energy."
+},
+{
+    "question": "What is the name of the inner ear structure responsible for balance?",
+    "options": ["Cochlea", "Eustachian tube", "Semicircular canals", "Tympanic membrane"],
+    "answer": "Semicircular canals",
+    "explanation": "The semicircular canals in the inner ear are responsible for detecting rotational movements and maintaining balance."
+},
+{
+    "question": "Which type of electromagnetic radiation has the shortest wavelength?",
+    "options": ["Radio waves", "Infrared", "Ultraviolet", "Gamma rays"],
+    "answer": "Gamma rays",
+    "explanation": "Gamma rays have the shortest wavelengths and highest frequencies in the electromagnetic spectrum."
+},
+{
+    "question": "What is the study of fungi called?",
+    "options": ["Botany", "Zoology", "Mycology", "Virology"],
+    "answer": "Mycology",
+    "explanation": "Mycology is the branch of biology concerned with the study of fungi, including their genetic and biochemical properties, their taxonomy and their use to humans."
+},
+{
+    "question": "What does pH measure?",
+    "options": ["Temperature", "Pressure", "Acidity or alkalinity", "Density"],
+    "answer": "Acidity or alkalinity",
+    "explanation": "pH is a measure of how acidic or alkaline (basic) a solution is."
+}
+]

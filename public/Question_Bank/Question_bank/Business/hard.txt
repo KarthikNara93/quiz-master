@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which corporate finance theory posits that a company's dividend policy is irrelevant under perfect market conditions?",
+    "options": ["Capital Asset Pricing Model","Modigliani-Miller Theorem","Efficient Market Hypothesis","Black-Scholes Model"],
+    "answer": "Modigliani-Miller Theorem",
+    "explanation": "The Modigliani-Miller Theorem (MM) argues that in a perfect market, the value of a firm is independent of its capital structure and dividend policy."
+},
+{
+    "question": "What is the primary implication of the 'agency problem' in corporate governance?",
+    "options": ["Conflicts of interest between shareholders and managers","Insufficient regulation of financial markets","Inadequate access to capital for small businesses","Lack of transparency in accounting practices"],
+    "answer": "Conflicts of interest between shareholders and managers",
+    "explanation": "The agency problem arises due to the separation of ownership and control in a corporation, leading to potential conflicts between the interests of shareholders (principals) and managers (agents)."
+},
+{
+    "question": "Which economic concept describes the phenomenon where increased government spending can decrease private spending?",
+    "options": ["The Multiplier Effect","Crowding Out","Comparative Advantage","Fiscal Drag"],
+    "answer": "Crowding Out",
+    "explanation": "Crowding out occurs when government borrowing leads to higher interest rates, which in turn reduces private investment and spending."
+},
+{
+    "question": "In game theory, what is a Nash Equilibrium?",
+    "options": ["A strategy that maximizes joint payoffs","A situation where no player can improve their payoff by unilaterally changing their strategy","A market condition of perfect competition","A scenario where all players cooperate"],
+    "answer": "A situation where no player can improve their payoff by unilaterally changing their strategy",
+    "explanation": "A Nash Equilibrium is a stable state in a game where no player has an incentive to deviate from their chosen strategy, given the strategies of the other players."
+},
+{
+    "question": "What is the purpose of a 'poison pill' strategy in corporate takeovers?",
+    "options": ["To make the target company more attractive to acquirers","To defend against a hostile takeover by making the target company less attractive","To facilitate a merger between two companies","To increase shareholder value in the short term"],
+    "answer": "To defend against a hostile takeover by making the target company less attractive",
+    "explanation": "A poison pill is a defensive tactic used by a company to make itself less attractive to a potential acquirer, typically by issuing new shares that dilute the acquirer's ownership."
+},
+{
+    "question": "Which financial ratio measures a company's ability to pay its short-term obligations without relying on inventory sales?",
+    "options": ["Current Ratio","Quick Ratio","Debt-to-Equity Ratio","Gross Profit Margin"],
+    "answer": "Quick Ratio",
+    "explanation": "The quick ratio, also known as the acid-test ratio, excludes inventory from current assets to provide a more conservative measure of short-term liquidity."
+},
+{
+    "question": "What is the primary difference between 'horizontal' and 'vertical' integration?",
+    "options": ["Horizontal integration involves acquiring competitors, while vertical integration involves acquiring suppliers or distributors","Horizontal integration focuses on international markets, while vertical integration focuses on domestic markets","Horizontal integration is a cost-cutting strategy, while vertical integration is a revenue-generating strategy","Horizontal integration is always beneficial, while vertical integration is always detrimental"],
+    "answer": "Horizontal integration involves acquiring competitors, while vertical integration involves acquiring suppliers or distributors",
+    "explanation": "Horizontal integration involves merging with or acquiring companies that operate in the same industry and stage of production. Vertical integration involves acquiring companies along the supply chain."
+},
+{
+    "question": "Which of the following is a key assumption of the Efficient Market Hypothesis (EMH)?",
+    "options": ["Markets are always irrational","Information is costly and difficult to obtain","Asset prices fully reflect all available information","Investors consistently make predictable errors"],
+    "answer": "Asset prices fully reflect all available information",
+    "explanation": "The EMH asserts that market prices reflect all available information, making it impossible to consistently achieve above-average returns using publicly available data."
+},
+{
+    "question": "What does the term 'moral hazard' refer to in economics and business?",
+    "options": ["The risk of physical harm to employees in the workplace","The tendency for individuals to take more risks when they are insured or protected from the consequences","Unethical behavior by corporate executives","The risk of a company's reputation being damaged"],
+    "answer": "The tendency for individuals to take more risks when they are insured or protected from the consequences",
+    "explanation": "Moral hazard arises when individuals or entities take on more risk because they do not bear the full consequences of their actions."
+},
+{
+    "question": "In supply chain management, what is the 'bullwhip effect'?",
+    "options": ["The increase in demand due to a successful marketing campaign","The phenomenon where small fluctuations in demand at the retail level can cause progressively larger fluctuations in demand upstream in the supply chain","The reduction in costs due to economies of scale","The impact of government regulations on supply chain efficiency"],
+    "answer": "The phenomenon where small fluctuations in demand at the retail level can cause progressively larger fluctuations in demand upstream in the supply chain",
+    "explanation": "The bullwhip effect leads to increased inventory costs, forecasting errors, and inefficiencies in the supply chain."
+},
+{
+    "question": "What is the primary objective of 'real options' analysis in capital budgeting?",
+    "options": ["To accurately predict future cash flows","To value the flexibility a company has to modify or abandon a project in response to changing circumstances","To minimize the risk associated with a project","To comply with accounting standards"],
+    "answer": "To value the flexibility a company has to modify or abandon a project in response to changing circumstances",
+    "explanation": "Real options analysis recognizes that investment projects often offer flexibility that traditional discounted cash flow methods fail to capture, such as the option to delay, expand, or abandon the project."
+},
+{
+    "question": "Which of the following is a characteristic of a 'learning organization'?",
+    "options": ["A rigid hierarchical structure","An emphasis on individual performance over teamwork","A culture that discourages experimentation and risk-taking","Continuous learning and adaptation to change"],
+    "answer": "Continuous learning and adaptation to change",
+    "explanation": "Learning organizations foster a culture of continuous improvement, knowledge sharing, and adaptation to changing environments."
+},
+{
+    "question": "What is the main difference between 'monopolistic competition' and 'perfect competition'?",
+    "options": ["Monopolistic competition has many firms with differentiated products, while perfect competition has many firms with homogenous products","Monopolistic competition has high barriers to entry, while perfect competition has low barriers to entry","Monopolistic competition involves strategic interaction between firms, while perfect competition does not","Monopolistic competition is always more efficient than perfect competition"],
+    "answer": "Monopolistic competition has many firms with differentiated products, while perfect competition has many firms with homogenous products",
+    "explanation": "In monopolistic competition, firms sell differentiated products, giving them some market power. In perfect competition, products are homogenous, and firms are price takers."
+},
+{
+    "question": "What is the key difference between 'transformational leadership' and 'transactional leadership'?",
+    "options": ["Transformational leadership focuses on short-term goals, while transactional leadership focuses on long-term vision","Transformational leadership motivates followers through inspiration and shared vision, while transactional leadership motivates followers through rewards and punishments","Transformational leadership is more effective in stable environments, while transactional leadership is more effective in dynamic environments","Transformational leadership is only applicable to top-level management, while transactional leadership is applicable to all levels"],
+    "answer": "Transformational leadership motivates followers through inspiration and shared vision, while transactional leadership motivates followers through rewards and punishments",
+    "explanation": "Transformational leaders inspire and empower followers to achieve extraordinary outcomes, while transactional leaders focus on maintaining order and using rewards and punishments to motivate performance."
+},
+{
+    "question": "What is the 'Pareto principle', often referred to as the 80/20 rule?",
+    "options": ["80% of the output is produced by 20% of the workforce","80% of the effects come from 20% of the causes","80% of the customers generate 20% of the revenue","All of the above"],
+    "answer": "All of the above",
+    "explanation": "The Pareto principle suggests that roughly 80% of effects come from 20% of causes, which can be applied to various business contexts like sales, productivity, and problem-solving."
+},
+{
+    "question": "What does 'economies of scope' refer to?",
+    "options": ["The cost advantages that arise when a company produces a wide range of products or services","The cost advantages that arise from increasing the scale of production for a single product","The increase in revenue that results from diversifying into new markets","The reduction in costs due to outsourcing production"],
+    "answer": "The cost advantages that arise when a company produces a wide range of products or services",
+    "explanation": "Economies of scope occur when it is cheaper to produce two or more products together than to produce them separately."
+},
+{
+    "question": "In behavioral economics, what is 'loss aversion'?",
+    "options": ["The tendency to prefer avoiding losses more than acquiring equivalent gains","The tendency to overestimate one's own abilities","The tendency to make decisions based on emotions rather than logic","The tendency to follow the crowd"],
+    "answer": "The tendency to prefer avoiding losses more than acquiring equivalent gains",
+    "explanation": "Loss aversion suggests that the pain of a loss is psychologically more powerful than the pleasure of an equivalent gain."
+},
+{
+    "question": "What is the primary function of a 'SWOT' analysis?",
+    "options": ["To assess a company's financial performance","To identify a company's strengths, weaknesses, opportunities, and threats","To develop a marketing plan","To evaluate employee performance"],
+    "answer": "To identify a company's strengths, weaknesses, opportunities, and threats",
+    "explanation": "A SWOT analysis is a strategic planning tool used to evaluate the internal and external factors that can affect a company's success."
+},
+{
+    "question": "What is the 'resource-based view' (RBV) of a firm?",
+    "options": ["A perspective that emphasizes the importance of external factors in determining a firm's competitive advantage","A perspective that emphasizes the importance of internal resources and capabilities in determining a firm's competitive advantage","A perspective that focuses solely on a firm's financial resources","A perspective that emphasizes the importance of government regulations"],
+    "answer": "A perspective that emphasizes the importance of internal resources and capabilities in determining a firm's competitive advantage",
+    "explanation": "The resource-based view (RBV) argues that a firm's competitive advantage is derived from its unique and valuable resources and capabilities."
+},
+{
+    "question": "What is the primary goal of 'lean manufacturing'?",
+    "options": ["To minimize labor costs","To maximize production output","To eliminate waste and improve efficiency","To increase product variety"],
+    "answer": "To eliminate waste and improve efficiency",
+    "explanation": "Lean manufacturing aims to reduce waste in all aspects of the production process, leading to improved efficiency and lower costs."
+},
+{
+    "question": "What is the meaning of 'agency costs' in corporate finance?",
+    "options": ["Costs incurred due to government regulation","Costs incurred due to conflicts of interest between a company's management and its shareholders","Costs incurred due to marketing and advertising expenses","Costs incurred due to raw material shortages"],
+    "answer": "Costs incurred due to conflicts of interest between a company's management and its shareholders",
+    "explanation": "Agency costs represent the costs associated with resolving conflicts of interest between a company's agents (managers) and its principals (shareholders)."
+},
+{
+    "question": "What does the term 'blue ocean strategy' refer to?",
+    "options": ["Competing in existing markets","Creating new, uncontested market spaces","Focusing on cost leadership","Improving existing products and services"],
+    "answer": "Creating new, uncontested market spaces",
+    "explanation": "Blue ocean strategy involves creating new market spaces where competition is irrelevant, rather than competing in existing, saturated markets."
+},
+{
+    "question": "What is 'bounded rationality' in decision-making?",
+    "options": ["The assumption that people always make perfectly rational decisions","The idea that people's rationality is limited by the information they have, the cognitive limitations of their minds, and the time available to make a decision","The belief that all decisions should be based on data analysis","The principle that people only make decisions that benefit themselves"],
+    "answer": "The idea that people's rationality is limited by the information they have, the cognitive limitations of their minds, and the time available to make a decision",
+    "explanation": "Bounded rationality recognizes that people's decision-making abilities are constrained by various factors, leading them to make 'good enough' decisions rather than perfectly optimal ones."
+},
+{
+    "question": "What is the primary purpose of a 'balanced scorecard'?",
+    "options": ["To measure employee satisfaction","To track a company's stock price","To translate a company's strategic objectives into a set of performance measures","To comply with financial reporting regulations"],
+    "answer": "To translate a company's strategic objectives into a set of performance measures",
+    "explanation": "A balanced scorecard provides a framework for measuring performance across multiple dimensions, including financial, customer, internal processes, and learning and growth."
+},
+{
+    "question": "In marketing, what is 'segmentation, targeting, and positioning' (STP)?",
+    "options": ["A process for developing new products","A framework for creating a pricing strategy","A strategic approach to identify and reach specific customer groups","A method for managing customer relationships"],
+    "answer": "A strategic approach to identify and reach specific customer groups",
+    "explanation": "STP involves dividing the market into segments, selecting target segments, and creating a positioning strategy to appeal to those segments."
+},
+{
+    "question": "What is 'corporate social responsibility' (CSR)?",
+    "options": ["A company's legal obligation to pay taxes","A company's commitment to ethical and sustainable business practices","A company's efforts to maximize profits for shareholders","A company's lobbying activities"],
+    "answer": "A company's commitment to ethical and sustainable business practices",
+    "explanation": "CSR involves a company's voluntary efforts to address social and environmental issues, going beyond legal requirements."
+},
+{
+    "question": "What is the primary function of 'enterprise resource planning' (ERP) systems?",
+    "options": ["To manage customer relationships","To automate manufacturing processes","To integrate all aspects of a business, including planning, manufacturing, sales, marketing, and finance","To analyze market trends"],
+    "answer": "To integrate all aspects of a business, including planning, manufacturing, sales, marketing, and finance",
+    "explanation": "ERP systems provide a centralized platform for managing and integrating various business processes, improving efficiency and data visibility."
+},
+{
+    "question": "What is the 'value chain' in business analysis?",
+    "options": ["The process of converting raw materials into finished products","The sequence of activities that a firm undertakes to create value for its customers","The process of distributing products to retailers","The network of suppliers and distributors involved in a product's lifecycle"],
+    "answer": "The sequence of activities that a firm undertakes to create value for its customers",
+    "explanation": "The value chain identifies the primary and support activities that contribute to a firm's value creation process, from product design to distribution and customer service."
+},
+{
+    "question": "What is the key element of a 'disruptive innovation'?",
+    "options": ["Improving existing products and services","Creating new products for existing markets","Introducing a new technology or business model that transforms an existing market or creates a new one","Focusing on cost reduction"],
+    "answer": "Introducing a new technology or business model that transforms an existing market or creates a new one",
+    "explanation": "Disruptive innovations often start by serving niche markets and eventually disrupt established players by offering simpler, cheaper, or more convenient solutions."
+},
+{
+    "question": "What is the main goal of 'Six Sigma' methodology?",
+    "options": ["To improve employee morale","To reduce defects and variations in business processes","To increase sales revenue","To improve a company's public image"],
+    "answer": "To reduce defects and variations in business processes",
+    "explanation": "Six Sigma aims to improve quality and efficiency by identifying and eliminating the causes of defects and variations in business processes, ultimately reducing costs and improving customer satisfaction."
+}
+]

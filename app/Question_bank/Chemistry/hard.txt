@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which of the following is the most stable conformation of cyclohexane with a tert-butyl substituent?",
+    "options": ["Chair conformation with tert-butyl in the axial position","Boat conformation with tert-butyl in the axial position","Chair conformation with tert-butyl in the equatorial position","Twist-boat conformation with tert-butyl in the equatorial position"],
+    "answer": "Chair conformation with tert-butyl in the equatorial position",
+    "explanation": "The most stable conformation minimizes steric hindrance. Placing the bulky tert-butyl group in the equatorial position avoids unfavorable 1,3-diaxial interactions."
+},
+{
+    "question": "What is the product formed when propyne reacts with sodium amide (NaNH2) followed by methyl iodide (CH3I)?",
+    "options": ["But-1-yne","But-2-yne","Pent-1-yne","Pent-2-yne"],
+    "answer": "But-2-yne",
+    "explanation": "Sodium amide deprotonates propyne to form a propynyl anion. This anion acts as a nucleophile and attacks methyl iodide in an SN2 reaction, adding a methyl group to the alkyne carbon, forming but-2-yne."
+},
+{
+    "question": "Which of the following statements accurately describes the Born-Oppenheimer approximation?",
+    "options": ["It assumes that nuclei are stationary relative to electrons due to their much larger mass.","It assumes that electrons are stationary relative to nuclei due to their much smaller mass.","It states that the total energy of a molecule is the sum of electronic and vibrational energies.","It is valid only for diatomic molecules."],
+    "answer": "It assumes that nuclei are stationary relative to electrons due to their much larger mass.",
+    "explanation": "The Born-Oppenheimer approximation separates the nuclear and electronic motions, assuming the nuclei are stationary compared to the much faster moving electrons, simplifying calculations."
+},
+{
+    "question": "What is the selection rule for rotational Raman spectroscopy?",
+    "options": ["ΔJ = 0, ±1","ΔJ = ±1","ΔJ = 0, ±2","ΔJ = ±2"],
+    "answer": "ΔJ = ±2",
+    "explanation": "Rotational Raman spectroscopy involves a change in the rotational quantum number by ±2 due to the interaction of light with the molecule's polarizability."
+},
+{
+    "question": "Which of the following complexes is expected to exhibit Jahn-Teller distortion?",
+    "options": ["[Cr(NH3)6]3+","[Mn(H2O)6]2+","[Fe(CN)6]4-","[Zn(NH3)4]2+"],
+    "answer": "[Mn(H2O)6]2+",
+    "explanation": "[Mn(H2O)6]2+ has a d5 high spin configuration. Jahn-Teller distortion occurs in complexes with unevenly filled eg orbitals. In high spin d5, all d orbitals are singly occupied, and hence does not exhibit Jahn-Teller distortion. [Cr(NH3)6]3+ is d3 and does not exhibit Jahn-Teller distortion. [Fe(CN)6]4- is low spin d6 and also does not exhibit Jahn-Teller distortion. [Cu(H2O)6]2+ which is a d9 complex exhibit Jahn-Teller distortion. The correct option is [Mn(H2O)6]2+"
+},
+{
+    "question": "What is the role of a supporting electrolyte in voltammetry?",
+    "options": ["To increase the concentration of the analyte.","To provide the electroactive species.","To decrease the resistance of the solution.","To increase the rate of the electron transfer reaction."],
+    "answer": "To decrease the resistance of the solution.",
+    "explanation": "A supporting electrolyte provides ions to carry the current in the solution, minimizing the migration of the analyte towards the electrode and decreasing the solution resistance."
+},
+{
+    "question": "Which of the following is the strongest acid?",
+    "options": ["CH3CH2OH","CF3CH2OH","CH3COOH","CH3CH2NH2"],
+    "answer": "CF3CH2OH",
+    "explanation": "The trifluoromethyl group (CF3) is highly electron-withdrawing due to the high electronegativity of fluorine. This stabilizes the conjugate base of CF3CH2OH, making it the strongest acid among the options."
+},
+{
+    "question": "What is the major product of the following reaction: benzene + excess Cl2, FeCl3, heat, UV light?",
+    "options": ["Chlorobenzene","1,2-Dichlorobenzene","Hexachlorocyclohexane","No reaction"],
+    "answer": "Hexachlorocyclohexane",
+    "explanation": "Under UV light, benzene undergoes addition with chlorine to produce hexachlorocyclohexane. FeCl3 catalyzes substitution, but this is suppressed by excess Cl2 and UV light."
+},
+{
+    "question": "What is the expected product of the reaction between ethyl magnesium bromide and carbon dioxide, followed by aqueous workup?",
+    "options": ["Propane","Propanoic acid","Butane","Butanoic acid"],
+    "answer": "Propanoic acid",
+    "explanation": "Ethyl magnesium bromide (Grignard reagent) reacts with carbon dioxide to form a carboxylate salt, which upon aqueous workup yields propanoic acid (CH3CH2COOH)."
+},
+{
+    "question": "Which of the following reactions is an example of a pericyclic reaction?",
+    "options": ["SN1 reaction","SN2 reaction","Diels-Alder reaction","E1 reaction"],
+    "answer": "Diels-Alder reaction",
+    "explanation": "The Diels-Alder reaction is a [4+2] cycloaddition, a type of pericyclic reaction that involves a concerted, cyclic rearrangement of electrons."
+},
+{
+    "question": "What is the term symbol for the ground state of the oxygen molecule (O2)?",
+    "options": ["3Σg+","1Δg","1Σg+","3Σu-"],
+    "answer": "3Σg+",
+    "explanation": "The ground state of O2 is a triplet state with Σ symmetry and even parity, hence the term symbol 3Σg+."
+},
+{
+    "question": "Which of the following statements is true regarding the effect of temperature on reaction rates?",
+    "options": ["Increasing temperature always decreases the reaction rate.","Decreasing temperature always increases the reaction rate.","Increasing temperature generally increases the reaction rate.","Temperature has no effect on reaction rates."],
+    "answer": "Increasing temperature generally increases the reaction rate.",
+    "explanation": "According to the Arrhenius equation, increasing temperature generally increases the rate constant and therefore the reaction rate, as more molecules possess the activation energy required for the reaction."
+},
+{
+    "question": "What is the major product of the reaction of 2-methylpropene with HBr in the presence of peroxides?",
+    "options": ["2-Bromo-2-methylpropane","1-Bromo-2-methylpropane","2-Methylpropan-2-ol","2-Methylpropan-1-ol"],
+    "answer": "1-Bromo-2-methylpropane",
+    "explanation": "In the presence of peroxides, the reaction proceeds via a free-radical mechanism, leading to anti-Markovnikov addition of HBr to the alkene.  Therefore, the bromine adds to the less substituted carbon."
+},
+{
+    "question": "Which of the following elements has the highest electron affinity?",
+    "options": ["Fluorine","Chlorine","Bromine","Iodine"],
+    "answer": "Chlorine",
+    "explanation": "Chlorine has the highest electron affinity because fluorine's small size leads to significant electron-electron repulsion, making it less favorable to accept an electron compared to chlorine."
+},
+{
+    "question": "What is the point group symmetry of trans-dichloroethylene?",
+    "options": ["C2v","C2h","D2h","Cs"],
+    "answer": "C2h",
+    "explanation": "Trans-dichloroethylene has a C2 axis, a horizontal mirror plane (σh), and a center of inversion, which defines the C2h point group."
+},
+{
+    "question": "Which of the following statements is true regarding the effect of ionic strength on reaction rates in solution?",
+    "options": ["Increasing ionic strength always increases the reaction rate.","Increasing ionic strength always decreases the reaction rate.","Ionic strength has no effect on reaction rates.","The effect of ionic strength depends on the charges of the reacting ions."],
+    "answer": "The effect of ionic strength depends on the charges of the reacting ions.",
+    "explanation": "According to Debye-Huckel theory and its application to reaction kinetics, the effect of ionic strength on reaction rates depends on the charges of the reacting ions.  Like charges increase rate with increasing ionic strength, unlike charges decrease rate with increasing ionic strength."
+},
+{
+    "question": "What is the product of the Wolff-Kishner reduction of cyclohexanone?",
+    "options": ["Cyclohexane","Cyclohexanol","Cyclohexene","Cyclohexane carboxylic acid"],
+    "answer": "Cyclohexane",
+    "explanation": "The Wolff-Kishner reduction converts a carbonyl group (C=O) into a methylene group (CH2). Thus, cyclohexanone is reduced to cyclohexane."
+},
+{
+    "question": "Which of the following is the correct IUPAC name for (R)-2-chlorobutane?",
+    "options": ["(R)-1-chlorobutane","(S)-2-chlorobutane","(R)-2-chlorobutane","(S)-1-chlorobutane"],
+    "answer": "(R)-2-chlorobutane",
+    "explanation": "The chlorine atom is attached to the second carbon atom of the butane chain, and the stereocenter at carbon-2 has the R configuration. Therefore, the IUPAC name is (R)-2-chlorobutane."
+},
+{
+    "question": "What is the product of the hydroboration-oxidation of 1-methylcyclohexene?",
+    "options": ["1-Methylcyclohexanol","2-Methylcyclohexanol","3-Methylcyclohexanol","4-Methylcyclohexanol"],
+    "answer": "2-Methylcyclohexanol",
+    "explanation": "Hydroboration-oxidation of alkenes results in anti-Markovnikov addition of water.  In the case of 1-methylcyclohexene, the hydroxyl group adds to the more substituted carbon, resulting in 2-methylcyclohexanol, with syn addition."
+},
+{
+    "question": "What is the major product when 2-butene reacts with m-CPBA?",
+    "options": ["Butane-1,2-diol","Butane-2,3-diol","2-Butanone","trans-2,3-Epoxybutane"],
+    "answer": "trans-2,3-Epoxybutane",
+    "explanation": "m-CPBA (meta-chloroperoxybenzoic acid) is used to epoxidize alkenes.  The reaction is stereospecific, so trans-2-butene will produce trans-2,3-epoxybutane."
+},
+{
+    "question": "What is the symmetry of the stretching vibration of CO2 that is IR active?",
+    "options": ["Symmetric stretch","Asymmetric stretch","Bending mode","Both symmetric and asymmetric stretch"],
+    "answer": "Asymmetric stretch",
+    "explanation": "The asymmetric stretch of CO2 results in a change in the dipole moment, making it IR active.  The symmetric stretch does not change the dipole moment and is therefore IR inactive."
+},
+{
+    "question": "What is the product of the ozonolysis of 2-methyl-2-butene followed by treatment with zinc and acetic acid?",
+    "options": ["Acetone and acetaldehyde","Butanal and methanal","Propane and ethanoic acid","2-Butanone and formaldehyde"],
+    "answer": "Acetone and acetaldehyde",
+    "explanation": "Ozonolysis cleaves the double bond. 2-methyl-2-butene yields acetone (CH3COCH3) and acetaldehyde (CH3CHO) upon ozonolysis followed by reductive workup (Zn/AcOH)."
+},
+{
+    "question": "Which of the following statements best describes the kinetic isotope effect?",
+    "options": ["Reactions involving heavier isotopes proceed faster than those involving lighter isotopes.","Reactions involving lighter isotopes proceed faster than those involving heavier isotopes.","Isotopes have no effect on reaction rates.","Kinetic isotope effects are only observed in unimolecular reactions."],
+    "answer": "Reactions involving lighter isotopes proceed faster than those involving heavier isotopes.",
+    "explanation": "The kinetic isotope effect arises from the difference in vibrational frequencies of bonds involving different isotopes. Lighter isotopes vibrate at higher frequencies and require less energy to break, leading to faster reaction rates."
+},
+{
+    "question": "Which of the following is a characteristic of a lyophilic colloid?",
+    "options": ["It is irreversible","It is readily precipitated by addition of small amounts of electrolyte","It is self-stabilizing","It requires a protective colloid for stability"],
+    "answer": "It is self-stabilizing",
+    "explanation": "Lyophilic colloids are solvent-loving and are stabilized by strong interactions between the dispersed phase and the dispersion medium. They are self-stabilizing and do not readily precipitate."
+},
+{
+    "question": "What is the function of a promoter in heterogeneous catalysis?",
+    "options": ["To poison the catalyst","To decrease the surface area of the catalyst","To increase the activity of the catalyst","To selectively block active sites."],
+    "answer": "To increase the activity of the catalyst",
+    "explanation": "A promoter is a substance added to a catalyst to enhance its activity or selectivity. It can modify the electronic or structural properties of the catalyst surface."
+},
+{
+    "question": "What is the product of the reaction of benzene with acetyl chloride (CH3COCl) in the presence of anhydrous AlCl3?",
+    "options": ["Chlorobenzene","Toluene","Acetophenone","Benzoic acid"],
+    "answer": "Acetophenone",
+    "explanation": "This is a Friedel-Crafts acylation reaction. Benzene reacts with acetyl chloride in the presence of AlCl3 to form acetophenone (C6H5COCH3)."
+},
+{
+    "question": "What is the spin-only magnetic moment (in Bohr magnetons) for a high-spin d6 octahedral complex?",
+    "options": ["0","2.83","4.90","5.92"],
+    "answer": "4.90",
+    "explanation": "For a high-spin d6 octahedral complex, there are 4 unpaired electrons. The spin-only magnetic moment is calculated as μ = √(n(n+2)) BM, where n is the number of unpaired electrons.  Therefore, μ = √(4(4+2)) = √24 ≈ 4.90 BM."
+},
+{
+    "question": "What is the Woodward-Hoffmann rule for a conrotatory electrocyclic ring closure of a conjugated triene?",
+    "options": ["4n electrons: thermally allowed, 4n+2 electrons: photochemically allowed","4n+2 electrons: thermally allowed, 4n electrons: photochemically allowed","4n electrons: both thermally and photochemically allowed","4n+2 electrons: both thermally and photochemically allowed"],
+    "answer": "4n+2 electrons: thermally allowed, 4n electrons: photochemically allowed",
+    "explanation": "For a conrotatory electrocyclic ring closure, the Woodward-Hoffmann rules state that systems with 4n+2 π electrons are thermally allowed, while systems with 4n π electrons are photochemically allowed."
+},
+{
+    "question": "What is the Nernst equation used to determine?",
+    "options": ["Activation energy of a reaction","Equilibrium constant","Cell potential under non-standard conditions","Rate constant of a reaction"],
+    "answer": "Cell potential under non-standard conditions",
+    "explanation": "The Nernst equation relates the reduction potential of an electrochemical reaction (half-cell or full cell reaction) to the standard electrode potential, temperature, and activities (often approximated by concentrations) of the oxidized and reduced species."
+},
+{
+    "question": "Which of the following is the most likely product of the Claisen rearrangement of allyl phenyl ether?",
+    "options": ["o-Allylphenol","p-Allylphenol","m-Allylphenol","Cyclohexenyl methyl ether"],
+    "answer": "o-Allylphenol",
+    "explanation": "The Claisen rearrangement is a [3,3]-sigmatropic rearrangement that converts an allyl phenyl ether to an o-allylphenol as the major product. A subsequent rearrangement can yield the p-allylphenol."
+}
+]

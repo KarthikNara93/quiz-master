@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which sociological perspective is most likely to emphasize the role of power and coercion in maintaining social order?",
+    "options": ["Functionalism","Symbolic Interactionism","Conflict Theory","Exchange Theory"],
+    "answer": "Conflict Theory",
+    "explanation": "Conflict theory focuses on social inequalities and power struggles as the driving forces of social change and order."
+},
+{
+    "question": "What is the 'looking-glass self,' as conceptualized by Charles Cooley?",
+    "options": ["An individual's objective self-assessment","The self as perceived by significant others","The self as a reflection of material possessions","The self as developed through social interaction and the perception of others' judgments"],
+    "answer": "The self as developed through social interaction and the perception of others' judgments",
+    "explanation": "The looking-glass self suggests that our self-image is based on how we think others perceive us."
+},
+{
+    "question": "According to Pierre Bourdieu, what is 'cultural capital'?",
+    "options": ["Financial assets held in cultural institutions","Knowledge, skills, and habits that confer higher social status","The total value of a society's artistic output","Government funding allocated to the arts"],
+    "answer": "Knowledge, skills, and habits that confer higher social status",
+    "explanation": "Cultural capital refers to the non-financial social assets that promote social mobility beyond economic means."
+},
+{
+    "question": "Which of the following best describes the concept of 'intersectionality'?",
+    "options": ["The study of the intersection of different academic disciplines","The overlapping and interdependent nature of social categorizations such as race, class, and gender","The point where supply and demand curves intersect in economics","The intersection of different cultures within a society"],
+    "answer": "The overlapping and interdependent nature of social categorizations such as race, class, and gender",
+    "explanation": "Intersectionality recognizes that various forms of inequality often operate together and exacerbate each other."
+},
+{
+    "question": "What is a 'total institution,' as described by Erving Goffman?",
+    "options": ["Any organization with a large number of employees","An institution that controls all aspects of a person's life","A government agency responsible for social welfare","A university or college"],
+    "answer": "An institution that controls all aspects of a person's life",
+    "explanation": "Total institutions like prisons or mental hospitals isolate individuals from the wider society and control every facet of their existence."
+},
+{
+    "question": "Which theoretical perspective is most concerned with micro-level interactions and the creation of shared meanings?",
+    "options": ["Functionalism","Conflict Theory","Symbolic Interactionism","Rational Choice Theory"],
+    "answer": "Symbolic Interactionism",
+    "explanation": "Symbolic interactionism focuses on how individuals create and interpret meaning through their interactions with others."
+},
+{
+    "question": "What is the 'Matthew effect' in sociology of science?",
+    "options": ["The cumulative advantage accruing to already well-known scientists","The tendency for scientific discoveries to be met with skepticism","The decline in funding for scientific research","The tendency for scientists to plagiarize others' work"],
+    "answer": "The cumulative advantage accruing to already well-known scientists",
+    "explanation": "The Matthew effect highlights how prestige and recognition in science tend to concentrate among those who are already successful."
+},
+{
+    "question": "What does 'institutional racism' refer to?",
+    "options": ["Racist attitudes held by individual members of an institution","Racism expressed through interpersonal interactions","Systemic policies and practices within institutions that perpetuate racial inequality","The overt expression of racist beliefs by institutional leaders"],
+    "answer": "Systemic policies and practices within institutions that perpetuate racial inequality",
+    "explanation": "Institutional racism is embedded in the structures and operations of institutions, leading to unequal outcomes."
+},
+{
+    "question": "What is 'moral panic,' as defined by Stanley Cohen?",
+    "options": ["Widespread fear caused by a perceived threat to social order","A feeling of disillusionment with societal values","A period of economic recession","A state of political unrest"],
+    "answer": "Widespread fear caused by a perceived threat to social order",
+    "explanation": "Moral panic involves exaggerated concern about a perceived threat, often fueled by media attention."
+},
+{
+    "question": "Which of the following is an example of 'achieved status'?",
+    "options": ["Gender","Race","Social Class at birth","Occupation"],
+    "answer": "Occupation",
+    "explanation": "Achieved status is a social position that a person earns or chooses."
+},
+{
+    "question": "What is 'relative deprivation'?",
+    "options": ["The state of lacking basic necessities","The feeling of being deprived compared to others in a similar situation","A government policy aimed at alleviating poverty","The absolute measure of poverty"],
+    "answer": "The feeling of being deprived compared to others in a similar situation",
+    "explanation": "Relative deprivation refers to the perception that one is worse off than others they compare themselves to."
+},
+{
+    "question": "What does 'social reproduction' refer to?",
+    "options": ["The biological process of having children","The ways in which social inequalities are perpetuated across generations","The process of individuals adapting to new social environments","The creation of new social movements"],
+    "answer": "The ways in which social inequalities are perpetuated across generations",
+    "explanation": "Social reproduction examines how existing social structures and inequalities are maintained over time."
+},
+{
+    "question": "Which type of research is primarily concerned with understanding the lived experiences of individuals?",
+    "options": ["Quantitative research","Qualitative research","Experimental research","Survey research"],
+    "answer": "Qualitative research",
+    "explanation": "Qualitative research focuses on in-depth understanding of meanings and experiences, often through interviews and observations."
+},
+{
+    "question": "What is 'stereotype threat'?",
+    "options": ["The fear of confirming negative stereotypes about one's group","The tendency to stereotype others","The belief that all stereotypes are harmful","A government policy aimed at combating stereotypes"],
+    "answer": "The fear of confirming negative stereotypes about one's group",
+    "explanation": "Stereotype threat can negatively impact performance when individuals are aware of negative stereotypes associated with their group."
+},
+{
+    "question": "What is 'confirmation bias'?",
+    "options": ["The tendency to favor information that confirms existing beliefs","The ability to accurately assess one's own abilities","A statistical method for confirming research findings","A legal process for confirming a will"],
+    "answer": "The tendency to favor information that confirms existing beliefs",
+    "explanation": "Confirmation bias can lead to biased interpretations of evidence, reinforcing pre-existing biases."
+},
+{
+    "question": "What is 'social capital'?",
+    "options": ["Financial resources available to a community","The networks of relationships and connections that individuals possess","Government funding allocated to social programs","The collective knowledge and skills of a society"],
+    "answer": "The networks of relationships and connections that individuals possess",
+    "explanation": "Social capital refers to the resources individuals gain through their social networks."
+},
+{
+    "question": "What is 'hegemony' as used by Antonio Gramsci?",
+    "options": ["Domination through force and coercion","Leadership based on popular support","The dominance of one social group over others through cultural and ideological means","A system of government where power is distributed equally"],
+    "answer": "The dominance of one social group over others through cultural and ideological means",
+    "explanation": "Hegemony describes how dominant groups maintain power by shaping cultural norms and values."
+},
+{
+    "question": "What is 'performativity' in gender studies?",
+    "options": ["The performance of gender roles in theatrical productions","The idea that gender is constructed through repeated acts and expressions","The biological determination of gender","The social expectations associated with different genders"],
+    "answer": "The idea that gender is constructed through repeated acts and expressions",
+    "explanation": "Performativity suggests that gender is not an internal essence but is created through ongoing actions."
+},
+{
+    "question": "Which of the following best describes 'postmodernism' in sociology?",
+    "options": ["A return to traditional values and beliefs","A focus on grand narratives and universal truths","A rejection of objective truth and an emphasis on subjectivity and interpretation","A belief in the inevitability of progress and technological advancement"],
+    "answer": "A rejection of objective truth and an emphasis on subjectivity and interpretation",
+    "explanation": "Postmodernism critiques grand narratives and emphasizes the role of power and discourse in shaping knowledge."
+},
+{
+    "question": "What is 'cultural relativism'?",
+    "options": ["The belief that one's own culture is superior to others","Judging other cultures based on one's own cultural standards","Understanding a culture on its own terms","The blending of different cultures"],
+    "answer": "Understanding a culture on its own terms",
+    "explanation": "Cultural relativism encourages understanding different cultures without imposing one's own values and beliefs."
+},
+{
+    "question": "What is 'anomie,' as described by Émile Durkheim?",
+    "options": ["A state of normlessness and social disorganization","A strong sense of social solidarity","A society with a high degree of social equality","A period of rapid social change"],
+    "answer": "A state of normlessness and social disorganization",
+    "explanation": "Anomie occurs when social norms are weak or unclear, leading to feelings of alienation and disorientation."
+},
+{
+    "question": "What is 'reverse causality'?",
+    "options": ["A relationship where the presumed effect actually causes the presumed cause","A statistical method for detecting causal relationships","A situation where two variables are not related","A type of experiment where the order of treatment is reversed"],
+    "answer": "A relationship where the presumed effect actually causes the presumed cause",
+    "explanation": "Reverse causality means that what appears to be the effect is actually influencing the presumed cause."
+},
+{
+    "question": "What is 'commodification'?",
+    "options": ["The process of making goods available for sale","The transformation of things into commodities with monetary value","The act of criticizing consumer culture","The creation of new products and services"],
+    "answer": "The transformation of things into commodities with monetary value",
+    "explanation": "Commodification involves turning things (ideas, objects, services) into commodities that can be bought and sold."
+},
+{
+    "question": "Which of the following best represents the concept of 'late modernity'?",
+    "options": ["A return to traditional social structures","The decline of industrial capitalism","The intensification of globalization and individualization","A period of social stability and consensus"],
+    "answer": "The intensification of globalization and individualization",
+    "explanation": "Late modernity is characterized by increasing globalization, individualization, and reflexive self-identity."
+},
+{
+    "question": "What is 'panopticism,' as described by Michel Foucault?",
+    "options": ["A utopian society where everyone is equal","A system of surveillance where individuals are constantly aware of being watched","A type of prison architecture designed for rehabilitation","A social movement advocating for transparency and accountability"],
+    "answer": "A system of surveillance where individuals are constantly aware of being watched",
+    "explanation": "Panopticism describes a form of social control where the possibility of being watched leads to self-regulation."
+},
+{
+    "question": "What is 'essentialism'?",
+    "options": ["The belief that all individuals are unique and different","The view that certain categories (e.g., gender, race) have inherent and unchanging properties","The process of reducing complex phenomena to simpler terms","The study of essential oils and their therapeutic properties"],
+    "answer": "The view that certain categories (e.g., gender, race) have inherent and unchanging properties",
+    "explanation": "Essentialism assumes that categories like gender and race have fixed and natural characteristics."
+},
+{
+    "question": "What is 'agency' in sociological terms?",
+    "options": ["The ability of individuals to act independently and make their own choices","A government agency responsible for social welfare","The power of social structures to determine individual behavior","The legal representation of individuals in court"],
+    "answer": "The ability of individuals to act independently and make their own choices",
+    "explanation": "Agency refers to the capacity of individuals to act autonomously and shape their own lives within social constraints."
+},
+{
+    "question": "What is 'post-structuralism'?",
+    "options": ["A sociological theory focused on social structures","A continuation of structuralist thought","A critique of structuralism that emphasizes the instability of meaning and power","A movement advocating for stronger social structures"],
+    "answer": "A critique of structuralism that emphasizes the instability of meaning and power",
+    "explanation": "Post-structuralism challenges the fixed structures of structuralism and emphasizes the role of discourse in shaping meaning and power relations."
+},
+{
+    "question": "What does the concept of 'risk society,' as proposed by Ulrich Beck, emphasize?",
+    "options": ["The decline of traditional social institutions","The increasing awareness and management of risks associated with modernity","The elimination of all risks through technological advancements","The return to a simpler, less risky way of life"],
+    "answer": "The increasing awareness and management of risks associated with modernity",
+    "explanation": "Risk society highlights how modern society is characterized by the production and awareness of various risks, often stemming from technological and social changes."
+},
+{
+    "question": "What is 'cultural lag'?",
+    "options": ["The delay in cultural acceptance of new technologies","The tendency for cultures to resist change","The rapid spread of cultural trends across the globe","The process of preserving traditional cultural practices"],
+    "answer": "The delay in cultural acceptance of new technologies",
+    "explanation": "Cultural lag refers to the situation where some aspects of culture change more slowly than others, often leading to social disruptions."
+}
+]

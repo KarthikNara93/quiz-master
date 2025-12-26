@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the name of our galaxy?",
+    "options": ["Andromeda","Triangulum","Milky Way","Sombrero"],
+    "answer": "Milky Way",
+    "explanation": "The Milky Way is the galaxy that contains our Solar System."
+},
+{
+    "question": "What is the closest star to Earth?",
+    "options": ["Proxima Centauri","Sirius","Vega","Alpha Centauri A"],
+    "answer": "Proxima Centauri",
+    "explanation": "Proxima Centauri is the closest star to our Sun, located about 4.246 light-years away."
+},
+{
+    "question": "What is the name of the force that keeps planets in orbit around the Sun?",
+    "options": ["Magnetism","Gravity","Friction","Electromagnetism"],
+    "answer": "Gravity",
+    "explanation": "Gravity is the force of attraction between objects that have mass."
+},
+{
+    "question": "What is the largest planet in our solar system?",
+    "options": ["Saturn","Jupiter","Uranus","Neptune"],
+    "answer": "Jupiter",
+    "explanation": "Jupiter is the largest planet in our solar system, both in terms of diameter and mass."
+},
+{
+    "question": "What is the name of the Earth's natural satellite?",
+    "options": ["Titan","Europa","Moon","Phobos"],
+    "answer": "Moon",
+    "explanation": "The Moon is Earth's only natural satellite."
+},
+{
+    "question": "What is the name of the red planet?",
+    "options": ["Venus","Mars","Mercury","Jupiter"],
+    "answer": "Mars",
+    "explanation": "Mars is often called the 'Red Planet' because of its reddish appearance."
+},
+{
+    "question": "What is a group of stars that form a recognizable pattern called?",
+    "options": ["Asteroid","Comet","Constellation","Nebula"],
+    "answer": "Constellation",
+    "explanation": "A constellation is a group of stars that appear to form a pattern or picture."
+},
+{
+    "question": "Which planet is famous for its rings?",
+    "options": ["Uranus","Neptune","Saturn","Mars"],
+    "answer": "Saturn",
+    "explanation": "Saturn is well known for its prominent ring system, composed of ice particles, rock, and dust."
+},
+{
+    "question": "What is a shooting star more accurately called?",
+    "options": ["Comet","Meteor","Asteroid","Planetoid"],
+    "answer": "Meteor",
+    "explanation": "A meteor is a bright streak of light that appears in the sky when a meteoroid enters Earth's atmosphere."
+},
+{
+    "question": "What is the name of the Sun's outer atmosphere?",
+    "options": ["Core","Photosphere","Chromosphere","Corona"],
+    "answer": "Corona",
+    "explanation": "The corona is the outermost layer of the Sun's atmosphere, extending millions of kilometers into space."
+},
+{
+    "question": "What is the name for a dwarf planet located in the Kuiper belt?",
+    "options": ["Jupiter","Mars","Pluto","Venus"],
+    "answer": "Pluto",
+    "explanation": "Pluto is the most well-known dwarf planet located in the Kuiper belt."
+},
+{
+    "question": "What is the force that pulls everything towards the center of the Earth?",
+    "options": ["Magnetism","Gravity","Buoyancy","Friction"],
+    "answer": "Gravity",
+    "explanation": "Gravity is the force of attraction between objects with mass, pulling things towards the center of the Earth."
+},
+{
+    "question": "What is the name of the galaxy that is closest to the Milky Way?",
+    "options": ["Triangulum Galaxy","Andromeda Galaxy","Sombrero Galaxy","Whirlpool Galaxy"],
+    "answer": "Andromeda Galaxy",
+    "explanation": "The Andromeda Galaxy is the closest major galaxy to the Milky Way."
+},
+{
+    "question": "What is a cloud of gas and dust in space called?",
+    "options": ["Asteroid","Nebula","Comet","Meteor"],
+    "answer": "Nebula",
+    "explanation": "A nebula is an interstellar cloud of gas and dust."
+},
+{
+    "question": "What is the name of the first human to travel into space?",
+    "options": ["Neil Armstrong","Yuri Gagarin","Alan Shepard","John Glenn"],
+    "answer": "Yuri Gagarin",
+    "explanation": "Yuri Gagarin was the first human to journey into outer space."
+},
+{
+    "question": "What is the name of the first artificial satellite to orbit the Earth?",
+    "options": ["Apollo 11","Sputnik 1","Explorer 1","Voyager 1"],
+    "answer": "Sputnik 1",
+    "explanation": "Sputnik 1 was the first artificial satellite to be put into orbit around the Earth."
+},
+{
+    "question": "What is a large, bright ball of burning gas in space called?",
+    "options": ["Planet","Comet","Star","Asteroid"],
+    "answer": "Star",
+    "explanation": "A star is a luminous sphere of plasma held together by its own gravity."
+},
+{
+    "question": "What is the name of the path a planet takes around a star?",
+    "options": ["Rotation","Orbit","Revolution","Trajectory"],
+    "answer": "Orbit",
+    "explanation": "An orbit is the curved path of a celestial object or spacecraft around a star, planet, or moon."
+},
+{
+    "question": "Which planet is known as the 'Morning Star' or 'Evening Star'?",
+    "options": ["Mars","Venus","Mercury","Jupiter"],
+    "answer": "Venus",
+    "explanation": "Venus is often called the 'Morning Star' or 'Evening Star' because it is easily visible just before sunrise or after sunset."
+},
+{
+    "question": "What is a chunk of rock or metal that orbits the Sun, but is smaller than a planet called?",
+    "options": ["Comet","Meteor","Asteroid","Moon"],
+    "answer": "Asteroid",
+    "explanation": "An asteroid is a minor planet, especially one of the inner Solar System."
+},
+{
+    "question": "What is the name of the force that holds the solar system together?",
+    "options": ["Electromagnetism","Strong Nuclear Force","Weak Nuclear Force","Gravity"],
+    "answer": "Gravity",
+    "explanation": "Gravity is the fundamental force that holds the solar system together, keeping planets in orbit around the sun."
+},
+{
+    "question": "What is the process that powers the Sun and other stars?",
+    "options": ["Combustion","Nuclear Fission","Chemical Reaction","Nuclear Fusion"],
+    "answer": "Nuclear Fusion",
+    "explanation": "Nuclear fusion is the process that powers the Sun and other stars, converting hydrogen into helium and releasing tremendous amounts of energy."
+},
+{
+    "question": "What is a telescope used for?",
+    "options": ["To measure temperature","To observe distant objects","To create light","To measure distance"],
+    "answer": "To observe distant objects",
+    "explanation": "A telescope is an instrument used to observe distant objects by collecting and focusing electromagnetic radiation."
+},
+{
+    "question": "What is the name of the first person to walk on the Moon?",
+    "options": ["Buzz Aldrin","Yuri Gagarin","Neil Armstrong","Alan Shepard"],
+    "answer": "Neil Armstrong",
+    "explanation": "Neil Armstrong was the first person to walk on the Moon during the Apollo 11 mission."
+},
+{
+    "question": "What is the shape of the Earth's orbit around the Sun?",
+    "options": ["Perfect Circle","Square","Ellipse","Triangle"],
+    "answer": "Ellipse",
+    "explanation": "The Earth's orbit around the Sun is an ellipse, which is a slightly flattened circle."
+},
+{
+    "question": "How many planets are in our solar system?",
+    "options": ["Seven","Nine","Eight","Ten"],
+    "answer": "Eight",
+    "explanation": "There are eight planets in our solar system: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune."
+},
+{
+    "question": "What is the hottest planet in our solar system?",
+    "options": ["Mercury","Mars","Venus","Jupiter"],
+    "answer": "Venus",
+    "explanation": "Venus is the hottest planet in our solar system due to its thick atmosphere that traps heat."
+},
+{
+    "question": "What is the asteroid belt?",
+    "options": ["A group of stars","A region between Mars and Jupiter containing many asteroids","A ring around Saturn","A comet's tail"],
+    "answer": "A region between Mars and Jupiter containing many asteroids",
+    "explanation": "The asteroid belt is a region between Mars and Jupiter that contains a vast number of asteroids."
+},
+{
+    "question": "What is a light-year a measure of?",
+    "options": ["Time","Speed","Distance","Mass"],
+    "answer": "Distance",
+    "explanation": "A light-year is a unit of distance, defined as the distance that light travels in one year."
+},
+{
+    "question": "What causes day and night on Earth?",
+    "options": ["Earth's revolution","Earth's tilt","Earth's rotation","The Sun's orbit"],
+    "answer": "Earth's rotation",
+    "explanation": "Day and night are caused by the Earth's rotation on its axis."
+}
+]

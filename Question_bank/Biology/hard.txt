@@ -1,0 +1,182 @@
+[
+{
+    "question": "Which of the following mechanisms is LEAST likely to contribute to genetic variation in asexually reproducing organisms?",
+    "options": ["Horizontal gene transfer","Mutation","Transposition","Recombination"],
+    "answer": "Recombination",
+    "explanation": "Recombination, involving the exchange of genetic material between homologous chromosomes, is a hallmark of sexual reproduction. Asexual organisms primarily rely on mutation, horizontal gene transfer, and transposition for genetic variation."
+},
+{
+    "question": "What is the primary function of the Cas system in prokaryotic cells?",
+    "options": ["Protein synthesis","DNA replication","Adaptive immunity against foreign DNA","Cell wall synthesis"],
+    "answer": "Adaptive immunity against foreign DNA",
+    "explanation": "The Cas system, part of the CRISPR-Cas system, provides adaptive immunity by recognizing and cleaving foreign DNA from viruses or plasmids."
+},
+{
+    "question": "Which of the following is a characteristic feature of metaphase II of meiosis?",
+    "options": ["Homologous chromosomes are aligned at the metaphase plate","Sister chromatids are separated","Crossing over occurs","DNA replication takes place"],
+    "answer": "Sister chromatids are separated",
+    "explanation": "In metaphase II, the sister chromatids, which are genetically identical, are aligned at the metaphase plate and subsequently separated during anaphase II. Homologous chromosomes align during metaphase I."
+},
+{
+    "question": "What is the role of the enzyme telomerase in eukaryotic cells?",
+    "options": ["Replicating the entire genome","Proofreading DNA during replication","Adding repetitive sequences to the ends of chromosomes","Repairing damaged DNA"],
+    "answer": "Adding repetitive sequences to the ends of chromosomes",
+    "explanation": "Telomerase is a reverse transcriptase enzyme that adds repetitive DNA sequences (telomeres) to the ends of chromosomes, preventing the shortening of chromosomes during DNA replication."
+},
+{
+    "question": "Which of the following is the MOST accurate description of the endosymbiotic theory?",
+    "options": ["The theory that mitochondria and chloroplasts arose from symbiotic prokaryotes","The theory that viruses integrated into eukaryotic genomes","The theory that all life originated from a single common ancestor","The theory that evolution occurs through natural selection"],
+    "answer": "The theory that mitochondria and chloroplasts arose from symbiotic prokaryotes",
+    "explanation": "The endosymbiotic theory explains the origin of mitochondria and chloroplasts in eukaryotic cells as arising from the engulfment of prokaryotic cells that established a symbiotic relationship with the host cell."
+},
+{
+    "question": "What is the primary function of ubiquitin in eukaryotic cells?",
+    "options": ["Protein folding","Protein degradation","DNA repair","RNA splicing"],
+    "answer": "Protein degradation",
+    "explanation": "Ubiquitin is a small regulatory protein that is attached to other proteins, marking them for degradation by the proteasome."
+},
+{
+    "question": "Which of the following cellular processes is LEAST directly dependent on the cytoskeleton?",
+    "options": ["Cell motility","Intracellular transport","Protein synthesis","Cell division"],
+    "answer": "Protein synthesis",
+    "explanation": "While protein synthesis relies on ribosomes, which can be associated with the cytoskeleton, the core process of translation is not directly dependent on cytoskeletal elements. Cell motility, intracellular transport, and cell division all heavily rely on the cytoskeleton."
+},
+{
+    "question": "Which of the following is NOT a characteristic of apoptosis?",
+    "options": ["Cell shrinkage","DNA fragmentation","Inflammation","Formation of apoptotic bodies"],
+    "answer": "Inflammation",
+    "explanation": "Apoptosis, or programmed cell death, is a process that occurs without causing inflammation. Necrosis, on the other hand, is often associated with inflammation."
+},
+{
+    "question": "What is the significance of the Hardy-Weinberg equilibrium principle?",
+    "options": ["It describes the mechanism of natural selection","It predicts allele and genotype frequencies in a non-evolving population","It explains the origin of new species","It describes the process of genetic drift"],
+    "answer": "It predicts allele and genotype frequencies in a non-evolving population",
+    "explanation": "The Hardy-Weinberg equilibrium principle provides a baseline for determining whether evolutionary forces are acting on a population by predicting allele and genotype frequencies in the absence of such forces."
+},
+{
+    "question": "Which of the following is a key difference between gram-positive and gram-negative bacteria?",
+    "options": ["Gram-positive bacteria have a thicker peptidoglycan layer","Gram-negative bacteria lack a cell wall","Gram-positive bacteria have an outer membrane","Gram-negative bacteria are more susceptible to penicillin"],
+    "answer": "Gram-positive bacteria have a thicker peptidoglycan layer",
+    "explanation": "Gram-positive bacteria have a thick peptidoglycan layer in their cell wall, while gram-negative bacteria have a thinner layer and an outer membrane."
+},
+{
+    "question": "What is the primary function of the enzyme RuBisCO in photosynthesis?",
+    "options": ["Light absorption","Water oxidation","Carbon fixation","ATP synthesis"],
+    "answer": "Carbon fixation",
+    "explanation": "RuBisCO (ribulose-1,5-bisphosphate carboxylase/oxygenase) catalyzes the first major step of carbon fixation, a process by which atmospheric carbon dioxide is converted by plants and other photosynthetic organisms to energy-rich molecules such as glucose."
+},
+{
+    "question": "Which of the following is the MOST likely consequence of a mutation in a homeotic gene?",
+    "options": ["Altered enzyme activity","Changes in body segment identity","Increased mutation rate","Resistance to antibiotics"],
+    "answer": "Changes in body segment identity",
+    "explanation": "Homeotic genes play a crucial role in determining the identity of body segments during development. Mutations in these genes can lead to transformations of one body part into another."
+},
+{
+    "question": "What is the role of the enzyme DNA ligase?",
+    "options": ["To unwind the DNA double helix","To synthesize RNA primers","To seal gaps in the DNA backbone","To proofread DNA"],
+    "answer": "To seal gaps in the DNA backbone",
+    "explanation": "DNA ligase is an enzyme that catalyzes the formation of a phosphodiester bond, sealing the gaps in the DNA backbone that occur during DNA replication or repair."
+},
+{
+    "question": "Which of the following best describes the function of microRNAs (miRNAs)?",
+    "options": ["Translation of proteins","Catalyzing metabolic reactions","Regulating gene expression","Transporting molecules across cell membranes"],
+    "answer": "Regulating gene expression",
+    "explanation": "MicroRNAs (miRNAs) are small non-coding RNA molecules that function in RNA silencing and post-transcriptional regulation of gene expression."
+},
+{
+    "question": "What is the role of the Golgi apparatus in eukaryotic cells?",
+    "options": ["ATP production","Protein synthesis","Protein modification and sorting","DNA replication"],
+    "answer": "Protein modification and sorting",
+    "explanation": "The Golgi apparatus is responsible for processing and packaging proteins and lipids, especially proteins destined to be exported from the cell. It modifies, sorts, and packages these materials into vesicles for transport to specific destinations."
+},
+{
+    "question": "Which of the following is an example of allopatric speciation?",
+    "options": ["A new species arising within the same geographic area as its parent species","Two populations diverging due to a change in chromosome number","Two populations diverging due to geographic isolation","Two populations diverging due to different mating preferences"],
+    "answer": "Two populations diverging due to geographic isolation",
+    "explanation": "Allopatric speciation occurs when populations are geographically isolated, preventing gene flow and leading to the evolution of distinct species."
+},
+{
+    "question": "Which of the following is NOT a mechanism of post-transcriptional gene regulation?",
+    "options": ["Alternative splicing","RNA editing","DNA methylation","mRNA degradation"],
+    "answer": "DNA methylation",
+    "explanation": "DNA methylation is an epigenetic modification that affects transcription, not post-transcriptional processes. Alternative splicing, RNA editing, and mRNA degradation all occur after transcription and influence gene expression."
+},
+{
+    "question": "What is the function of a signal recognition particle (SRP)?",
+    "options": ["Initiating DNA replication","Targeting proteins to the endoplasmic reticulum","Degrading misfolded proteins","Regulating transcription"],
+    "answer": "Targeting proteins to the endoplasmic reticulum",
+    "explanation": "The signal recognition particle (SRP) binds to the signal sequence of a nascent polypeptide and escorts the ribosome to the endoplasmic reticulum (ER) for protein translocation."
+},
+{
+    "question": "Which of the following is the MOST likely outcome of disrupting the function of the spindle assembly checkpoint?",
+    "options": ["Premature entry into S phase","Uncontrolled cell growth","Aneuploidy","Apoptosis"],
+    "answer": "Aneuploidy",
+    "explanation": "The spindle assembly checkpoint ensures that all chromosomes are properly attached to the mitotic spindle before the cell proceeds to anaphase. Disrupting this checkpoint can lead to errors in chromosome segregation, resulting in aneuploidy (an abnormal number of chromosomes)."
+},
+{
+    "question": "What is the primary function of the enzyme reverse transcriptase?",
+    "options": ["Replicating DNA","Synthesizing DNA from an RNA template","Translating mRNA into protein","Breaking down RNA"],
+    "answer": "Synthesizing DNA from an RNA template",
+    "explanation": "Reverse transcriptase is an enzyme that synthesizes DNA from an RNA template, a process that is essential for the replication of retroviruses."
+},
+{
+    "question": "Which of the following is a characteristic feature of the lytic cycle of a bacteriophage?",
+    "options": ["Integration of viral DNA into the host genome","Dormancy of the virus","Replication and assembly of new phages, followed by cell lysis","Formation of a prophage"],
+    "answer": "Replication and assembly of new phages, followed by cell lysis",
+    "explanation": "The lytic cycle of a bacteriophage involves the replication and assembly of new viral particles within the host cell, ultimately leading to the lysis (rupture) of the cell and the release of new phages."
+},
+{
+    "question": "What is the primary function of the major histocompatibility complex (MHC) molecules?",
+    "options": ["Antibody production","Antigen presentation","Complement activation","T cell maturation"],
+    "answer": "Antigen presentation",
+    "explanation": "MHC molecules are cell-surface proteins that bind to antigens and present them to T cells, initiating an immune response."
+},
+{
+    "question": "Which of the following is an example of convergent evolution?",
+    "options": ["The evolution of homologous structures in related species","The evolution of similar traits in unrelated species due to similar environmental pressures","The evolution of vestigial structures","The evolution of analogous structures"],
+    "answer": "The evolution of similar traits in unrelated species due to similar environmental pressures",
+    "explanation": "Convergent evolution is the process where organisms not closely related independently evolve similar traits as a result of having to adapt to similar environments or ecological niches."
+},
+{
+    "question": "What is the role of the enzyme topoisomerase?",
+    "options": ["To synthesize RNA primers","To unwind the DNA double helix","To relieve torsional stress during DNA replication","To degrade damaged DNA"],
+    "answer": "To relieve torsional stress during DNA replication",
+    "explanation": "Topoisomerases are enzymes that relieve torsional stress caused by the unwinding of DNA during replication or transcription. They do this by cutting and rejoining DNA strands."
+},
+{
+    "question": "Which of the following best describes the function of chaperone proteins?",
+    "options": ["Targeting proteins to specific cellular compartments","Folding proteins correctly","Degrading misfolded proteins","Modifying proteins with carbohydrates"],
+    "answer": "Folding proteins correctly",
+    "explanation": "Chaperone proteins assist in the folding of other proteins into their correct three-dimensional structure and prevent aggregation."
+},
+{
+    "question": "What is the primary function of the enzyme aminoacyl-tRNA synthetase?",
+    "options": ["Catalyzing peptide bond formation","Attaching amino acids to their corresponding tRNAs","Initiating translation","Terminating translation"],
+    "answer": "Attaching amino acids to their corresponding tRNAs",
+    "explanation": "Aminoacyl-tRNA synthetases are enzymes that catalyze the attachment of the correct amino acid to its corresponding tRNA molecule, a crucial step in translation."
+},
+{
+    "question": "Which of the following is NOT a component of the innate immune system?",
+    "options": ["Antibodies","Macrophages","Natural killer cells","Complement system"],
+    "answer": "Antibodies",
+    "explanation": "Antibodies are part of the adaptive immune system, which is characterized by its specificity and memory. Macrophages, natural killer cells, and the complement system are components of the innate immune system, which provides a rapid and non-specific response to pathogens."
+},
+{
+    "question": "What is the MOST likely consequence of a mutation that inactivates the p53 gene?",
+    "options": ["Uncontrolled cell growth and tumor formation","Increased DNA repair activity","Apoptosis","Increased sensitivity to chemotherapy"],
+    "answer": "Uncontrolled cell growth and tumor formation",
+    "explanation": "The p53 gene is a tumor suppressor gene that plays a critical role in regulating cell cycle arrest, DNA repair, and apoptosis. Inactivation of p53 can lead to uncontrolled cell growth and tumor formation."
+},
+{
+    "question": "Which of the following cellular structures is responsible for autophagy?",
+    "options": ["Endoplasmic reticulum","Lysosome","Golgi apparatus","Mitochondrion"],
+    "answer": "Lysosome",
+    "explanation": "Autophagy is a cellular process where the cell degrades and recycles its own components. This process primarily relies on lysosomes which contain enzymes to break down cellular debris and organelles."
+},
+{
+    "question": "What is the significance of frameshift mutations?",
+    "options": ["They result in the substitution of one amino acid for another","They can change the reading frame of a gene, leading to a completely different protein sequence","They have no effect on the protein sequence","They only affect the last amino acid in a protein"],
+    "answer": "They can change the reading frame of a gene, leading to a completely different protein sequence",
+    "explanation": "Frameshift mutations, caused by insertions or deletions of nucleotides that are not multiples of three, alter the reading frame of a gene, leading to a completely different protein sequence downstream of the mutation."
+}
+]

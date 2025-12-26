@@ -1,0 +1,182 @@
+[
+{
+    "question": "What is the Mona Lisa a painting of?",
+    "options": ["A woman","A landscape","A still life","A cat"],
+    "answer": "A woman",
+    "explanation": "The Mona Lisa is a portrait of a woman, Lisa del Giocondo, painted by Leonardo da Vinci."
+},
+{
+    "question": "Vincent van Gogh is famous for painting what?",
+    "options": ["Starry Night","The Scream","Water Lilies","Guernica"],
+    "answer": "Starry Night",
+    "explanation": "Starry Night is one of Vincent van Gogh's most famous paintings."
+},
+{
+    "question": "What is a sculpture?",
+    "options": ["A three-dimensional art piece","A type of dance","A musical instrument","A kind of writing"],
+    "answer": "A three-dimensional art piece",
+    "explanation": "A sculpture is a three-dimensional art piece, often made from materials like stone, wood, or metal."
+},
+{
+    "question": "What is the primary tool used for drawing?",
+    "options": ["Pencil","Paintbrush","Chisel","Camera"],
+    "answer": "Pencil",
+    "explanation": "A pencil is the most common and basic tool for drawing."
+},
+{
+    "question": "What is the art of creating pictures using small pieces of colored glass, stone, or tile?",
+    "options": ["Mosaic","Fresco","Collage","Tapestry"],
+    "answer": "Mosaic",
+    "explanation": "Mosaic is the art of creating images with an assemblage of small pieces of colored glass, stone, or other materials."
+},
+{
+    "question": "Which color is created by mixing red and blue?",
+    "options": ["Purple","Green","Orange","Yellow"],
+    "answer": "Purple",
+    "explanation": "Red and blue mix to create the color purple."
+},
+{
+    "question": "What is a landscape painting?",
+    "options": ["A painting of nature","A painting of people","A painting of food","A painting of buildings"],
+    "answer": "A painting of nature",
+    "explanation": "A landscape painting depicts natural scenery, such as mountains, forests, or bodies of water."
+},
+{
+    "question": "What is the name for a painting of inanimate objects?",
+    "options": ["Still life","Portrait","Landscape","Abstract"],
+    "answer": "Still life",
+    "explanation": "A still life is a painting or drawing of inanimate objects, such as fruits, flowers, or household items."
+},
+{
+    "question": "What art movement is associated with Andy Warhol?",
+    "options": ["Pop Art","Impressionism","Cubism","Surrealism"],
+    "answer": "Pop Art",
+    "explanation": "Andy Warhol was a leading figure in the Pop Art movement."
+},
+{
+    "question": "What is the name of the famous leaning tower in Italy?",
+    "options": ["Leaning Tower of Pisa","Eiffel Tower","Big Ben","Colosseum"],
+    "answer": "Leaning Tower of Pisa",
+    "explanation": "The Leaning Tower of Pisa is a famous architectural landmark in Italy known for its unintended tilt."
+},
+{
+    "question": "What do you call art made using paper?",
+    "options": ["Papercraft","Woodcraft","Metalcraft","Glasscraft"],
+    "answer": "Papercraft",
+    "explanation": "Papercraft is the art of creating objects from paper."
+},
+{
+    "question": "What is a sketch?",
+    "options": ["A rough drawing","A finished painting","A type of sculpture","A photograph"],
+    "answer": "A rough drawing",
+    "explanation": "A sketch is a rough or preliminary drawing, often used to explore ideas or plan a more detailed work."
+},
+{
+    "question": "What type of art is photography?",
+    "options": ["Visual Art","Performance Art","Culinary Art","Literary Art"],
+    "answer": "Visual Art",
+    "explanation": "Photography is a form of visual art that captures images using a camera."
+},
+{
+    "question": "What is the name for art that does not depict recognizable objects?",
+    "options": ["Abstract Art","Realism","Impressionism","Surrealism"],
+    "answer": "Abstract Art",
+    "explanation": "Abstract art does not attempt to represent external reality, but seeks to achieve its effect using shapes, forms, colors, and textures."
+},
+{
+    "question": "Which artist painted the Sistine Chapel ceiling?",
+    "options": ["Michelangelo","Leonardo da Vinci","Raphael","Donatello"],
+    "answer": "Michelangelo",
+    "explanation": "Michelangelo painted the ceiling of the Sistine Chapel in Vatican City."
+},
+{
+    "question": "What is a palette used for in painting?",
+    "options": ["Mixing paints","Storing brushes","Displaying paintings","Cleaning canvases"],
+    "answer": "Mixing paints",
+    "explanation": "A palette is a flat surface used by painters to hold and mix their paints."
+},
+{
+    "question": "What is pottery?",
+    "options": ["Art made from clay","Art made from wood","Art made from metal","Art made from glass"],
+    "answer": "Art made from clay",
+    "explanation": "Pottery is the art of making objects, such as dishes or vases, from clay."
+},
+{
+    "question": "What is a self-portrait?",
+    "options": ["A painting of the artist","A painting of a landscape","A painting of food","A painting of a friend"],
+    "answer": "A painting of the artist",
+    "explanation": "A self-portrait is a representation of an artist, drawn or painted by that artist."
+},
+{
+    "question": "What is the Golden Gate Bridge?",
+    "options": ["A suspension bridge","A type of painting","A famous statue","A historical monument"],
+    "answer": "A suspension bridge",
+    "explanation": "The Golden Gate Bridge is a famous suspension bridge in San Francisco, California."
+},
+{
+    "question": "What is the color of the sky on a clear day?",
+    "options": ["Blue","Green","Red","Yellow"],
+    "answer": "Blue",
+    "explanation": "The sky appears blue due to the scattering of sunlight in the atmosphere."
+},
+{
+    "question": "What is the primary material used in stained glass art?",
+    "options": ["Colored glass","Wood","Metal","Plastic"],
+    "answer": "Colored glass",
+    "explanation": "Stained glass art uses pieces of colored glass to create designs and pictures."
+},
+{
+    "question": "What is a mural?",
+    "options": ["A large painting on a wall","A small sculpture","A type of dance","A musical composition"],
+    "answer": "A large painting on a wall",
+    "explanation": "A mural is a painting applied directly to a wall or ceiling surface."
+},
+{
+    "question": "Which of these is a primary color?",
+    "options": ["Red","Purple","Green","Orange"],
+    "answer": "Red",
+    "explanation": "Red, blue, and yellow are the primary colors."
+},
+{
+    "question": "What is calligraphy?",
+    "options": ["Decorative handwriting","A type of sculpture","A painting technique","A musical style"],
+    "answer": "Decorative handwriting",
+    "explanation": "Calligraphy is the art of beautiful or elegant handwriting."
+},
+{
+    "question": "What is the Taj Mahal?",
+    "options": ["A mausoleum","A palace","A temple","A museum"],
+    "answer": "A mausoleum",
+    "explanation": "The Taj Mahal is an ivory-white marble mausoleum in India."
+},
+{
+    "question": "What is a viewfinder on a camera used for?",
+    "options": ["Composing a shot","Adjusting focus","Setting exposure","Zooming"],
+    "answer": "Composing a shot",
+    "explanation": "The viewfinder allows the photographer to see and compose the image before taking the picture."
+},
+{
+    "question": "What is the process of making prints using a carved block?",
+    "options": ["Woodcut","Etching","Lithography","Screen printing"],
+    "answer": "Woodcut",
+    "explanation": "Woodcut is a relief printing technique where an image is carved into a block of wood."
+},
+{
+    "question": "What tool is used to apply paint to a canvas?",
+    "options": ["Paintbrush","Chisel","Hammer","Screwdriver"],
+    "answer": "Paintbrush",
+    "explanation": "A paintbrush is commonly used to apply paint to a canvas or other surfaces."
+},
+{
+    "question": "What is the Colosseum?",
+    "options": ["An amphitheater","A museum","A palace","A church"],
+    "answer": "An amphitheater",
+    "explanation": "The Colosseum is a large amphitheater in Rome, Italy."
+},
+{
+    "question": "Which material is commonly used for sculpting?",
+    "options": ["Clay","Paper","Fabric","Water"],
+    "answer": "Clay",
+    "explanation": "Clay is a popular material for sculpting because it is easily shaped and can be fired to harden."
+}
+]
